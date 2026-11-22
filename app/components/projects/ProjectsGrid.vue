@@ -38,11 +38,11 @@
       </div>
     </div>
     <div v-else-if="full" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 mt-6 sm:gap-10">
-      <ProjectSingle v-for="project in filteredProjects" :key="project.id"
+      <FeaturedWorkCard v-for="project in filteredProjects" :key="project.id"
         :project="project" />
     </div>
     <div v-else class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 mt-6 sm:gap-10">
-      <ProjectSingle v-for="project in getShortList" :key="project.id" :project="project" />
+      <FeaturedWorkCard v-for="project in getShortList" :key="project.id" :project="project" />
     </div>
   </section>
 </template>
@@ -51,7 +51,7 @@
 import { ref, computed, defineProps, watch } from 'vue';
 import { useRouter, useRoute } from 'vue-router';
 import ProjectsFilter from './ProjectsFilter.vue';
-import ProjectSingle from './ProjectSingle.vue';
+import FeaturedWorkCard from '@/components/home/2026/FeaturedWorkCard.vue';
 import settings from '@/configs';
 import { useI18n } from 'vue-i18n';
 

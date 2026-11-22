@@ -78,7 +78,6 @@ const PROJECT_IMAGE_URLS={
   mymviez: {
     img: '/images/projects/movie-db/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/movie-db/0.webp' },
       { id: 1, img: '/images/projects/movie-db/1.webp' },
       { id: 2, img: '/images/projects/movie-db/2.webp' },
       { id: 3, img: '/images/projects/movie-db/3.webp' },
@@ -92,7 +91,6 @@ const PROJECT_IMAGE_URLS={
   iauto: {
     img: '/images/projects/iauto/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/iauto/0.webp' },
       { id: 1, img: '/images/projects/iauto/1.webp' },
       { id: 2, img: '/images/projects/iauto/2.webp' },
       { id: 3, img: '/images/projects/iauto/3.webp' },
@@ -118,7 +116,6 @@ const PROJECT_IMAGE_URLS={
   eshop: {
     img: '/images/projects/eshop/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/eshop/0.webp' },
       { id: 1, img: '/images/projects/eshop/1.webp' },
       { id: 2, img: '/images/projects/eshop/2.webp' },
       { id: 3, img: '/images/projects/eshop/3.webp' },
@@ -150,7 +147,6 @@ const PROJECT_IMAGE_URLS={
   roxboro: {
     img: '/images/projects/roxboro/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/roxboro/0.webp' },
       { id: 1, img: '/images/projects/roxboro/1.webp' },
       { id: 2, img: '/images/projects/roxboro/2.webp' },
       { id: 3, img: '/images/projects/roxboro/3.webp' },
@@ -254,7 +250,6 @@ const PROJECT_IMAGE_URLS={
   orthoDental: {
     img: '/images/projects/orthoDental/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/orthoDental/0.webp' },
       { id: 1, img: '/images/projects/orthoDental/1.webp' },
       { id: 2, img: '/images/projects/orthoDental/2.webp' },
       { id: 3, img: '/images/projects/orthoDental/3.webp' },
@@ -263,7 +258,6 @@ const PROJECT_IMAGE_URLS={
   ta3limi: {
     img: '/images/projects/ta3limi/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/ta3limi/0.webp' },
       { id: 1, img: '/images/projects/ta3limi/1.webp' },
       { id: 2, img: '/images/projects/ta3limi/2.webp' },
       { id: 3, img: '/images/projects/ta3limi/3.webp' },
@@ -273,7 +267,6 @@ const PROJECT_IMAGE_URLS={
   mpa: {
     img: '/images/projects/mpa/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/mpa/0.webp' },
       { id: 1, img: '/images/projects/mpa/1.webp' },
       { id: 2, img: '/images/projects/mpa/2.webp' },
       { id: 3, img: '/images/projects/mpa/3.webp' },
@@ -282,7 +275,6 @@ const PROJECT_IMAGE_URLS={
   shifaacare: {
     img: '/images/projects/shifaacare/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/shifaacare/0.webp' },
       { id: 1, img: '/images/projects/shifaacare/1.webp' },
       { id: 2, img: '/images/projects/shifaacare/2.webp' },
       { id: 3, img: '/images/projects/shifaacare/3.webp' },
@@ -292,7 +284,6 @@ const PROJECT_IMAGE_URLS={
   nzidoo: {
     img: '/images/projects/nzidoo/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/nzidoo/0.webp' },
       { id: 1, img: '/images/projects/nzidoo/1.webp' },
       { id: 2, img: '/images/projects/nzidoo/2.webp' },
       { id: 3, img: '/images/projects/nzidoo/3.webp' },
@@ -315,7 +306,6 @@ const PROJECT_IMAGE_URLS={
   hrms: {
     img: '/images/projects/hrms/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/hrms/0.webp' },
       { id: 1, img: '/images/projects/hrms/1.webp' },
       { id: 2, img: '/images/projects/hrms/2.webp' },
       { id: 3, img: '/images/projects/hrms/3.webp' },
@@ -346,7 +336,6 @@ const PROJECT_IMAGE_URLS={
   printiha: {
     img: '/images/projects/printiha/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/printiha/0.webp' },
       { id: 1, img: '/images/projects/printiha/1.webp' },
       { id: 2, img: '/images/projects/printiha/2.webp' },
       { id: 3, img: '/images/projects/printiha/3.webp' },
@@ -371,7 +360,6 @@ const PROJECT_IMAGE_URLS={
   edupay: {
     img: '/images/projects/edupay/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/edupay/0.webp' },
       { id: 1, img: '/images/projects/edupay/1.webp' },
       { id: 2, img: '/images/projects/edupay/2.webp' },
       { id: 3, img: '/images/projects/edupay/3.webp' },
@@ -3161,7 +3149,7 @@ const allProjects=[
             title: "Creator Studio & Margin Analytics",
             badge: "Creator Experience",
             icon: "bi bi-palette",
-            img: "/images/projects/printiha/0.webp",
+            img: "/images/projects/printiha/2.webp",
             urlBar: "printiha.com/creator/analytics",
             reverse: false,
             points: [
@@ -3310,7 +3298,7 @@ const allProjects=[
         hook: "A mission-critical financial web app digitizing tuition fee collections, multi-tier debt tracking, and Algerian fiscal compliance for private educational institutions.",
         role: "Full-Stack Dev",
         date: "June 2026",
-        liveUrl: "https://edupay-documentation.vercel.app/",
+        liveUrl: "https://edupaydz.com",
         liveText: "View Documentation",
         slides: PROJECT_IMAGE_URLS.edupay.projectImages,
       },
@@ -3393,7 +3381,7 @@ const allProjects=[
             title: "Cashier Payment Terminal & Receipt Printing",
             badge: "Payment Counter",
             icon: "bi bi-credit-card-2-front",
-            img: "/images/projects/edupay/0.webp",
+            img: "/images/projects/edupay/7.webp",
             urlBar: "edupay.school/cashier/terminal",
             reverse: false,
             points: [
@@ -3416,7 +3404,7 @@ const allProjects=[
             title: "Executive Revenue & Debt Management",
             badge: "Financial Control",
             icon: "bi bi-pie-chart",
-            img: "/images/projects/edupay/1.webp",
+            img: "/images/projects/edupay/6.webp",
             urlBar: "edupay.school/admin/reports",
             reverse: true,
             points: [
@@ -3453,7 +3441,7 @@ const allProjects=[
         {
           id: 3,
           title: "Website",
-          details: "https://edupay-documentation.vercel.app/",
+          details: "https://edupaydz.com/",
         },
       ],
       objectivesHeading: "Objective",
@@ -3542,7 +3530,7 @@ const allProjects=[
       hook: "A real-time queue web app for medical clinics. It issues numbered tickets, routes patients to the right doctor and room, and calls them on a waiting room TV.",
       role: "Full-Stack Dev",
       date: "November 2026",
-      liveUrl: "#",
+      liveUrl: "https://tabourapi.edupaydz.com",
       liveText: "View Live Demo",
       slides: PROJECT_IMAGE_URLS.tabour.projectImages,
     },
@@ -3685,7 +3673,7 @@ const allProjects=[
       {
         id: 3,
         title: "Website",
-        details: "#",
+        details: "https://tabourapi.edupaydz.com",
       },
     ],
     objectivesHeading: "Objective",
