@@ -88,23 +88,7 @@ const PROJECT_IMAGE_URLS={
       { id: 7, img: '/images/projects/movie-db/7.webp' },
     ],
   },
-  tamtamtools: {
-    img: '/images/projects/tamtamtools/0.webp',
-    projectImages: [
-      { id: 0, img: '/images/projects/tamtamtools/0.webp' },
-      { id: 1, img: '/images/projects/tamtamtools/1.webp' },
-      { id: 2, img: '/images/projects/tamtamtools/2.webp' },
-      { id: 3, img: '/images/projects/tamtamtools/3.webp' },
-    ],
-  },
-  elearn: {
-    img: '/images/projects/Elearn/1.webp',
-    projectImages: [
-      { id: 1, img: '/images/projects/Elearn/1.webp' },
-      { id: 2, img: '/images/projects/Elearn/2.webp' },
-      { id: 3, img: '/images/projects/Elearn/3.webp' },
-    ],
-  },
+
   iauto: {
     img: '/images/projects/iauto/0.webp',
     projectImages: [
@@ -130,47 +114,7 @@ const PROJECT_IMAGE_URLS={
       { id: 19, img: '/images/projects/iauto/19.webp' },
     ],
   },
-  business: {
-    img: '/images/projects/Business/1.webp',
-    projectImages: [
-      { id: 1, img: '/images/projects/Business/1.webp' },
-      { id: 2, img: '/images/projects/Business/2.webp' },
-      { id: 3, img: '/images/projects/Business/3.webp' },
-    ],
-  },
-  blog: {
-    img: '/images/projects/Blog/0.webp',
-    projectImages: [
-      { id: 1, img: '/images/projects/Blog/0.webp' },
-      { id: 1, img: '/images/projects/Blog/1.webp' },
-      { id: 2, img: '/images/projects/Blog/2.webp' },
-      { id: 3, img: '/images/projects/Blog/3.webp' },
-    ],
-  },
-  clothesStore: {
-    img: '/images/projects/ClothesStore/1.webp',
-    projectImages: [
-      { id: 1, img: '/images/projects/ClothesStore/1.webp' },
-      { id: 2, img: '/images/projects/ClothesStore/2.webp' },
-      { id: 3, img: '/images/projects/ClothesStore/3.webp' },
-    ],
-  },
-  portfolio: {
-    img: '/images/projects/Portfolio/1.webp',
-    projectImages: [
-      { id: 1, img: '/images/projects/Portfolio/1.webp' },
-      { id: 2, img: '/images/projects/Portfolio/2.webp' },
-      { id: 3, img: '/images/projects/Portfolio/3.webp' },
-    ],
-  },
-  aiImageGen: {
-    img: '/images/projects/ImageGeneratorOpenAI/1.png',
-    projectImages: [
-      { id: 1, img: '/images/projects/ImageGeneratorOpenAI/1.png' },
-      { id: 2, img: '/images/projects/ImageGeneratorOpenAI/2.png' },
-      { id: 3, img: '/images/projects/ImageGeneratorOpenAI/3.png' },
-    ],
-  },
+
   eshop: {
     img: '/images/projects/eshop/0.webp',
     projectImages: [
@@ -201,40 +145,8 @@ const PROJECT_IMAGE_URLS={
       { id: 11, img: '/images/projects/PhonesStore/11.webp' },
     ],
   },
-  landingPage: {
-    img: '/images/projects/react-landing/0.webp',
-    projectImages: [
-      { id: 0, img: '/images/projects/react-landing/0.webp' },
-      { id: 1, img: '/images/projects/react-landing/1.webp' },
-      { id: 2, img: '/images/projects/react-landing/2.webp' },
-      { id: 3, img: '/images/projects/react-landing/3.webp' },
-      { id: 4, img: '/images/projects/react-landing/4.webp' },
-      { id: 5, img: '/images/projects/react-landing/5.webp' },
-    ],
-  },
-  infogate: {
-    img: '/images/projects/infogate/0.webp',
-    projectImages: [
-      { id: 0, img: '/images/projects/infogate/0.webp' },
-      { id: 1, img: '/images/projects/infogate/1.webp' },
-      { id: 2, img: '/images/projects/infogate/2.webp' },
-      { id: 3, img: '/images/projects/infogate/3.webp' },
-      { id: 4, img: '/images/projects/infogate/4.webp' },
-      { id: 5, img: '/images/projects/infogate/5.webp' },
-      { id: 6, img: '/images/projects/infogate/6.webp' },
-    ],
-  },
-  stockifly: {
-    img: '/images/projects/stockifly/0.webp',
-    projectImages: [
-      { id: 0, img: '/images/projects/stockifly/0.webp' },
-      { id: 1, img: '/images/projects/stockifly/1.webp' },
-      { id: 2, img: '/images/projects/stockifly/2.webp' },
-      { id: 3, img: '/images/projects/stockifly/3.webp' },
-      { id: 4, img: '/images/projects/stockifly/4.webp' },
-      { id: 5, img: '/images/projects/stockifly/5.webp' },
-    ],
-  },
+
+
   roxboro: {
     img: '/images/projects/roxboro/0.webp',
     projectImages: [
@@ -247,17 +159,7 @@ const PROJECT_IMAGE_URLS={
       { id: 6, img: '/images/projects/roxboro/6.webp' },
     ],
   },
-  garage: {
-    img: '/images/projects/garage/0.webp',
-    projectImages: [
-      { id: 0, img: '/images/projects/garage/0.webp' },
-      { id: 1, img: '/images/projects/garage/1.webp' },
-      { id: 2, img: '/images/projects/garage/2.webp' },
-      { id: 3, img: '/images/projects/garage/3.webp' },
-      { id: 4, img: '/images/projects/garage/4.webp' },
-      { id: 5, img: '/images/projects/garage/5.webp' },
-    ],
-  },
+
   alphanex: {
     img: '/images/projects/alphanex/0.webp',
     projectImages: [
@@ -268,26 +170,6 @@ const PROJECT_IMAGE_URLS={
     ],
   },
 
-  eventManagement: {
-    img: '/images/projects/event-management/0.webp',
-    projectImages: [
-      { id: 1, img: '/images/projects/event-management/1.webp' },
-      { id: 2, img: '/images/projects/event-management/2.webp' },
-      { id: 3, img: '/images/projects/event-management/3.webp' },
-      { id: 4, img: '/images/projects/event-management/4.webp' },
-      { id: 5, img: '/images/projects/event-management/5.webp' },
-      { id: 6, img: '/images/projects/event-management/6.webp' },
-      { id: 7, img: '/images/projects/event-management/7.webp' },
-      { id: 8, img: '/images/projects/event-management/8.webp' },
-      { id: 9, img: '/images/projects/event-management/9.webp' },
-      { id: 10, img: '/images/projects/event-management/10.webp' },
-      { id: 11, img: '/images/projects/event-management/11.webp' },
-      { id: 12, img: '/images/projects/event-management/12.webp' },
-      { id: 13, img: '/images/projects/event-management/13.webp' },
-      { id: 14, img: '/images/projects/event-management/14.webp' },
-      { id: 15, img: '/images/projects/event-management/15.webp' },
-    ],
-  },
   medicio: {
     img: '/images/projects/medicio/0.webp',
     projectImages: [
@@ -391,10 +273,10 @@ const PROJECT_IMAGE_URLS={
   mpa: {
     img: '/images/projects/mpa/0.webp',
     projectImages: [
-      { id: 0, img: '/images/projects/ta3limi/0.webp' },
-      { id: 1, img: '/images/projects/ta3limi/1.webp' },
-      { id: 2, img: '/images/projects/ta3limi/2.webp' },
-      { id: 3, img: '/images/projects/ta3limi/3.webp' },
+      { id: 0, img: '/images/projects/mpa/0.webp' },
+      { id: 1, img: '/images/projects/mpa/1.webp' },
+      { id: 2, img: '/images/projects/mpa/2.webp' },
+      { id: 3, img: '/images/projects/mpa/3.webp' },
     ],
   },
   shifaacare: {
@@ -476,6 +358,14 @@ const PROJECT_IMAGE_URLS={
       { id: 9, img: '/images/projects/printiha/9.webp' },
       { id: 10, img: '/images/projects/printiha/10.webp' },
       { id: 11, img: '/images/projects/printiha/11.webp' },
+    ],
+  },
+  tabour: {
+    img: '/images/projects/tabour/0.webp',
+    projectImages: [
+      { id: 0, img: '/images/projects/tabour/0.webp' },
+      { id: 1, img: '/images/projects/tabour/1.webp' },
+      { id: 2, img: '/images/projects/tabour/2.webp' },
     ],
   },
   edupay: {
@@ -736,201 +626,7 @@ const allProjects=[
       ],
     },
   },
-  {
-    id: 1,
-    title: 'tamtamtools - Business Website',
-    hide: true,
-    category: 'Laravel Application',
-    img: PROJECT_IMAGE_URLS.tamtamtools.img,
-    link: 'tamtamtools',
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.laravel },
-      { id: 2, ...SMALL_IMAGE_URLS.php },
-      { id: 3, ...SMALL_IMAGE_URLS.jquery },
-      { id: 4, ...SMALL_IMAGE_URLS.bootstrap },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "tamtamtools - Business Website",
-      singleProjectDate: "02 Apr 2023",
-      singleProjectTag: " Frontend / Backend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.tamtamtools.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "Tamtam tools Ltd",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "Campaign generation services",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "#",
-      },
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective1",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "Laravel",
-          "PHP",
-          "JavaScript",
-          "Jquery",
-          "CSS",
-          "HTML",
-          "Bootstrap",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details1A",
-      },
-      {
-        id: 2,
-        details: "details1B",
-      },
-      {
-        id: 3,
-        details: "details1C",
-      },
-      {
-        id: 4,
-        details: "details1D",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Instagram",
-        icon: "instagram",
-        url: "https://www.instagram.com/tamtamgestioncreativa",
-      },
-      {
-        id: 2,
-        name: "Facebook",
-        icon: "facebook",
-        url: "https://www.facebook.com/profile.php?id=100086499687468",
-      },
-      {
-        id: 3,
-        name: "LinkedIn",
-        icon: "linkedin",
-        url: "https://www.linkedin.com/company/tamtamtools",
-      },
-      ],
-    },
-  },
-
-  {
-    id: 2,
-    title: 'Elearn - Online Learning Platform',
-    hide: true,
-    category: 'Wordpress site',
-    link: 'Elearn',
-    img: PROJECT_IMAGE_URLS.elearn.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.wordpress },
-      { id: 2, ...SMALL_IMAGE_URLS.php },
-      { id: 3, ...SMALL_IMAGE_URLS.jquery },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Elearn - Online Learning Platform",
-      singleProjectDate: "16 Jan 2023",
-      singleProjectTag: "UI / Frontend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.elearn.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "eLearn",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "UI Design & Frontend Development",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "https://websitedemos.net/online-courses-02/",
-      },
-
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective2",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "HTML",
-          "CSS",
-          "JavaScript",
-          "Wordpress",
-          "PHP",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details2A",
-      },
-      {
-        id: 2,
-        details: "details2B",
-      },
-      {
-        id: 3,
-        details: "details2C",
-      },
-      {
-        id: 4,
-        details: "details2D",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "#",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "#",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "#",
-      },
-      {
-        id: 4,
-        name: "LinkedIn",
-        icon: "linkedin",
-        url: "#",
-      },
-      {
-        id: 5,
-        name: "Youtube",
-        icon: "youtube",
-        url: "#",
-      },
-      ],
-    },
-
-  },
-
+  
   {
     id: 3,
     title: 'iAuto Multi-Module Automotive SaaS Platform',
@@ -1169,520 +865,8 @@ const allProjects=[
       ],
     },
   },
-  {
-    id: 4,
-    title: 'Business - Wordpress site',
-    hide: true,
-    category: 'Wordpress site',
-    link: 'Business',
-    img: PROJECT_IMAGE_URLS.business.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.wordpress },
-      { id: 2, ...SMALL_IMAGE_URLS.php },
-      { id: 3, ...SMALL_IMAGE_URLS.jquery },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Business - Wordpress site",
-      singleProjectDate: "18 Sep 2017",
-      singleProjectTag: "UI / Frontend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.business.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "eBook",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "UI Design & Frontend Development",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "https://websitedemos.net/kathryn-ebook-author-02/",
-      },
-
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective4",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "Wordpress",
-          "PHP",
-          "HTML",
-          "CSS",
-          "JavaScript",
-          "jQuery",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details4A",
-      },
-      {
-        id: 2,
-        details: "details4B",
-      },
-      {
-        id: 3,
-        details: "details4C",
-      },
-      {
-        id: 4,
-        details: "details4D",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "#",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "#",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "#",
-      },
-      {
-        id: 4,
-        name: "LinkedIn",
-        icon: "linkedin",
-        url: "#",
-      },
-      {
-        id: 5,
-        name: "Youtube",
-        icon: "youtube",
-        url: "#",
-      },
-      ],
-    },
-
-  },
-  {
-    id: 5,
-    title: 'Saadaahnews - Blog website',
-    category: 'Vue App',
-    hide: false,
-    link: 'Blog',
-    img: PROJECT_IMAGE_URLS.blog.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.vue },
-      { id: 2, ...SMALL_IMAGE_URLS.api },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Saadaahnews - Blog website",
-      singleProjectDate: "08 Mar 2020",
-      singleProjectTag: " Frontend / Backend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.blog.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "Saadaah News",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "Blog Services",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "https://saadaahnews.com/",
-      },
-
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective5",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "Vue.js",
-          "JavaScript",
-          "TailwindCSS",
-          "HTML",
-          "CSS",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details5A",
-      },
-      {
-        id: 2,
-        details: "details5B",
-      },
-      {
-        id: 3,
-        details: "details5C",
-      },
-      {
-        id: 4,
-        details: "details5D",
-      },
-      {
-        id: 4,
-        details: "details5E",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "#",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "#",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "#",
-      },
-      {
-        id: 4,
-        name: "LinkedIn",
-        icon: "linkedin",
-        url: "#",
-      },
-      {
-        id: 5,
-        name: "Youtube",
-        icon: "youtube",
-        url: "#",
-      },
-      ],
-    },
-
-  },
-  {
-    id: 6,
-    title: 'DNK - Clothes Store',
-    hide: true,
-    category: 'Wordpress site',
-    link: 'ClothesStore',
-    img: PROJECT_IMAGE_URLS.clothesStore.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.wordpress },
-      { id: 2, ...SMALL_IMAGE_URLS.php },
-      { id: 3, ...SMALL_IMAGE_URLS.jquery },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "DNK - Clothes Store",
-      singleProjectDate: "24 Sep 2022",
-      singleProjectTag: "UI / Frontend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.clothesStore.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "Clothes Store",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "UI Design & Frontend Development",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "https://websitedemos.net/brandstore-02/",
-      },
-
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective6",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "Wordpress",
-          "PHP",
-          "HTML",
-          "CSS",
-          "JavaScript",
-          "jQuery",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details6A",
-      },
-      {
-        id: 2,
-        details: "details6B",
-      },
-      {
-        id: 3,
-        details: "details6C",
-      },
-      {
-        id: 4,
-        details: "detailsCD",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "#",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "#",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "#",
-      },
-      {
-        id: 4,
-        name: "LinkedIn",
-        icon: "linkedin",
-        url: "#",
-      },
-      {
-        id: 5,
-        name: "Youtube",
-        icon: "youtube",
-        url: "#",
-      },
-      ],
-    },
-
-  },
-  {
-    id: 7,
-    title: 'Mostefa - Portfolio website',
-    hide: true,
-    category: 'Vue App',
-    link: 'Portfolio',
-    img: PROJECT_IMAGE_URLS.portfolio.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.vue },
-      { id: 2, ...SMALL_IMAGE_URLS.tailwind },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Mostefa - Portfolio website",
-      singleProjectDate: "20 Mar 2023",
-      singleProjectTag: "UI / Frontend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.portfolio.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "Portfolio",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "UI Design & Frontend Development",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "https://webpress-annaba.netlify.app/",
-      },
-
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective7",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "Vue.js",
-          "HTML",
-          "CSS",
-          "JavaScript",
-          "TailwindCSS",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details7A",
-      },
-      {
-        id: 2,
-        details: "details7B",
-      },
-      {
-        id: 3,
-        details: "details7C",
-      },
-      {
-        id: 4,
-        details: "details7D",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "#",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "#",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "#",
-      },
-      {
-        id: 4,
-        name: "LinkedIn",
-        icon: "linkedin",
-        url: "#",
-      },
-      {
-        id: 5,
-        name: "Youtube",
-        icon: "youtube",
-        url: "#",
-      },
-      ],
-    },
-
-  },
-
-  {
-    id: 8,
-    title: 'Image Generator OpenAI',
-    hide: true,
-    category: 'Vue App',
-    img: PROJECT_IMAGE_URLS.aiImageGen.img,
-    link: 'ai-image-generation',
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.vue },
-      { id: 2, ...SMALL_IMAGE_URLS.api },
-      { id: 3, ...SMALL_IMAGE_URLS.bootstrap },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Image Generator OpenAI",
-      singleProjectDate: "02 Apr 2023",
-      singleProjectTag: "Frontend / API",
-    },
-    projectImages: PROJECT_IMAGE_URLS.aiImageGen.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "Image Generator",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "AI image generation",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "#",
-      },
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective8",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "Vue.js",
-          "API",
-          "JavaScript",
-          "TailwindCSS",
-          "CSS",
-          "HTML",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details8A",
-      },
-      {
-        id: 2,
-        details: "details8B",
-      },
-      {
-        id: 3,
-        details: "details8C",
-      },
-      {
-        id: 4,
-        details: "details8D",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "#",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "#",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "#",
-      },
-      {
-        id: 4,
-        name: "LinkedIn",
-        icon: "linkedin",
-        url: "#",
-      },
-      {
-        id: 5,
-        name: "Youtube",
-        icon: "youtube",
-        url: "#",
-      },
-      ],
-    },
-  },
+  
+ 
   {
     id: 9,
     title: 'eShop - Ecommerce smartphone Store',
@@ -2024,495 +1208,7 @@ const allProjects=[
     },
 
   },
-  {
-    id: 11,
-    title: 'Startup - Landing Page',
-    hide: false,
-    category: 'React App',
-    link: 'landing-page',
-    img: PROJECT_IMAGE_URLS.landingPage.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.next },
-      { id: 2, ...SMALL_IMAGE_URLS.react },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Startup - Landing Page",
-      singleProjectDate: "26 Aug 2023",
-      singleProjectTag: "UI / Frontend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.landingPage.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "Landing Page",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "Landing Page",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "https://landing-page-next-react.netlify.app/",
-      },
 
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective11",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "React",
-          "Next",
-          "HTML",
-          "CSS",
-          "JavaScript",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details11A",
-      },
-      {
-        id: 2,
-        details: "details11B",
-      },
-      {
-        id: 3,
-        details: "details11C",
-      },
-      {
-        id: 4,
-        details: "details11D",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "#",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "#",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "#",
-      },
-      {
-        id: 4,
-        name: "LinkedIn",
-        icon: "linkedin",
-        url: "#",
-      },
-      {
-        id: 5,
-        name: "Youtube",
-        icon: "youtube",
-        url: "#",
-      },
-      ],
-    },
-
-  },
-  {
-    id: 12,
-    title: 'Bash Gate - Landing Page',
-    hide: false,
-    category: 'React App',
-    link: 'infogate',
-    img: PROJECT_IMAGE_URLS.infogate.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.react },
-      { id: 2, ...SMALL_IMAGE_URLS.laravel },
-      { id: 3, ...SMALL_IMAGE_URLS.php },
-      { id: 4, ...SMALL_IMAGE_URLS.bootstrap },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Bash Gate - Landing Page",
-      singleProjectDate: "31 Dec 2023",
-      singleProjectTag: "UI / Frontend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.infogate.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "Bash Gate",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "Online Services",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "https://infogate.sa",
-      },
-
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective12",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "React",
-          "Laravel",
-          "PHP",
-          "Bootstrap",
-          "JavaScript",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details12A",
-      },
-      {
-        id: 2,
-        details: "details12B",
-      },
-      {
-        id: 3,
-        details: "details12C",
-      },
-      {
-        id: 4,
-        details: "details12D",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "https://twitter.com/BashGateSa",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "https://www.instagram.com/bashgatesa",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "https://www.facebook.com/bashgatesa",
-      },
-      {
-        id: 4,
-        name: "Whatsapp",
-        icon: "phone",
-        url: "https://api.whatsapp.com/send?phone=966503003675",
-      },
-      ],
-    },
-
-  },
-  {
-    id: 13,
-    title: 'Stockifly - Stock management system',
-    hide: true,
-    category: 'Laravel Vue Application',
-    link: 'stockifly',
-    img: PROJECT_IMAGE_URLS.stockifly.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.laravel },
-      { id: 2, ...SMALL_IMAGE_URLS.vue },
-      { id: 3, ...SMALL_IMAGE_URLS.php },
-      { id: 4, ...SMALL_IMAGE_URLS.bootstrap },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Stockifly - Stock management system",
-      singleProjectDate: "16 Oct 2022",
-      singleProjectTag: "UI / Frontend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.stockifly.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "Stockifly",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "Online Services",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "#",
-      },
-
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective13",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "Laravel",
-          "Vue",
-          "PHP",
-          "Bootstrap",
-          "JavaScript",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details13A",
-      },
-      {
-        id: 2,
-        details: "details13B",
-      },
-      {
-        id: 3,
-        details: "details13C",
-      },
-      {
-        id: 4,
-        details: "details13D",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "https://twitter.com",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "https://www.instagram.com",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "https://www.facebook.com",
-      },
-      {
-        id: 4,
-        name: "Whatsapp",
-        icon: "phone",
-        url: "https://api.whatsapp.com/",
-      },
-      ],
-    },
-
-  },
-  {
-    id: 14,
-    title: 'Roxboro - Content Management System',
-    hide: false,
-    category: 'Laravel Application',
-    link: 'roxboro',
-    img: PROJECT_IMAGE_URLS.roxboro.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.laravel },
-      { id: 2, ...SMALL_IMAGE_URLS.php },
-      { id: 3, ...SMALL_IMAGE_URLS.bootstrap },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Roxboro - Content Management System",
-      singleProjectDate: "03 Mar 2024",
-      singleProjectTag: "UI / Frontend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.roxboro.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "Roxboro",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "Online Services",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "https://roxboro.ca",
-      },
-
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective14",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "Laravel",
-          "PHP",
-          "Bootstrap",
-          "JavaScript",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details14A",
-      },
-      {
-        id: 2,
-        details: "details14B",
-      },
-      {
-        id: 3,
-        details: "details14C",
-      },
-      {
-        id: 4,
-        details: "details14D",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "https://twitter.com",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "https://www.instagram.com",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "https://www.facebook.com",
-      },
-      {
-        id: 4,
-        name: "Whatsapp",
-        icon: "phone",
-        url: "https://api.whatsapp.com/",
-      },
-      ],
-    },
-
-  },
-  {
-    id: 15,
-    title: 'Garage - Stock management SaaS',
-    hide: false,
-    category: 'Laravel Application',
-    link: 'garage',
-    img: PROJECT_IMAGE_URLS.garage.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.laravel },
-      { id: 2, ...SMALL_IMAGE_URLS.php },
-      { id: 3, ...SMALL_IMAGE_URLS.bootstrap },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Garage - Stock management SaaS",
-      singleProjectDate: "05 Dec 2023",
-      singleProjectTag: "UI / Frontend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.garage.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "Garage",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "Online Services",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "#",
-      },
-
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective15",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "Laravel",
-          "PHP",
-          "Bootstrap",
-          "JavaScript",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details15A",
-      },
-      {
-        id: 2,
-        details: "details15B",
-      },
-      {
-        id: 3,
-        details: "details15C",
-      },
-      {
-        id: 4,
-        details: "details15D",
-      },
-      {
-        id: 5,
-        details: "details15E",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "https://twitter.com",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "https://www.instagram.com",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "https://www.facebook.com",
-      },
-      {
-        id: 4,
-        name: "Whatsapp",
-        icon: "phone",
-        url: "https://api.whatsapp.com/",
-      },
-      ],
-    },
-
-  },
   {
     id: 16,
     title: 'Alphanex - Portfolio website',
@@ -2608,102 +1304,7 @@ const allProjects=[
     },
 
   },
-  {
-    id: 17,
-    title: 'Event Management - Management dashboard',
-    hide: false,
-    category: 'Laravel React Web App',
-    link: 'event-management',
-    img: PROJECT_IMAGE_URLS.eventManagement.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.react },
-      { id: 2, ...SMALL_IMAGE_URLS.laravel },
-      { id: 3, ...SMALL_IMAGE_URLS.php },
-      { id: 4, ...SMALL_IMAGE_URLS.tailwind },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Event Management - Management dashboard",
-      singleProjectDate: "22 Feb 2025",
-      singleProjectTag: "Backend / Frontend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.eventManagement.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "NewDay",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "Backend & Frontend Development",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "#",
-      },
-
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective17",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "React",
-          "Laravel",
-          "Tailwind CSS",
-          "PHP",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details17A",
-      },
-      {
-        id: 2,
-        details: "details17B",
-      },
-      {
-        id: 3,
-        details: "details17C",
-      },
-      {
-        id: 4,
-        details: "details17D",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "#",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "#",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "#",
-      },
-      {
-        id: 4,
-        name: "LinkedIn",
-        icon: "linkedin",
-        url: "#",
-      },
-      ],
-    },
-
-  },
+ 
   {
     id: 18,
     title: 'Medicio - Clinic Landing Page',
@@ -4915,6 +3516,240 @@ const allProjects=[
       ],
     },
   },
+  {
+  id: 34,
+  title: 'tabour - Smart Waiting Management System',
+  hide: false,
+  video: '/videos/tabour/0.mp4',
+  category: 'Laravel Filament Web App',
+  link: 'tabour',
+  img: PROJECT_IMAGE_URLS.tabour.img,
+  smallImages: [
+    { id: 1, ...SMALL_IMAGE_URLS.laravel },
+    { id: 1, ...SMALL_IMAGE_URLS.filament },
+    { id: 2, ...SMALL_IMAGE_URLS.php },
+    { id: 3, ...SMALL_IMAGE_URLS.tailwind },
+  ],
+  singleProjectHeader: {
+    singleProjectTitle: "tabour - Smart Waiting Management System",
+    singleProjectDate: "19 November 2026",
+    singleProjectTag: "Frontend/Backend",
+  },
+  projectImages: PROJECT_IMAGE_URLS.tabour.projectImages,
+  caseStudy: {
+    hero: {
+      title: "tabour - Smart Waiting Management System",
+      hook: "A real-time queue web app for medical clinics. It issues numbered tickets, routes patients to the right doctor and room, and calls them on a waiting room TV.",
+      role: "Full-Stack Dev",
+      date: "November 2026",
+      liveUrl: "#",
+      liveText: "View Live Demo",
+      slides: PROJECT_IMAGE_URLS.tabour.projectImages,
+    },
+    bentoGrid: {
+      heading: "Core Features Bento Grid",
+      subtitle: "Queue controls built for fast reception work, clear patient calls, and zero confusion in the waiting room.",
+      cards: [
+        {
+          id: 1,
+          title: "Smart Ticket Numbering",
+          description: "Issues sequential tickets per group and per day, with an automatic daily reset and optional priority tickets.",
+          icon: "bi bi-ticket-perforated",
+          badge: "Queue Engine",
+        },
+        {
+          id: 2,
+          title: "Waiting Room TV Display",
+          description: "A secured public screen shows the called ticket, the upcoming list, a clinic announcement, and plays a call sound.",
+          icon: "bi bi-tv",
+          badge: "Live Display",
+        },
+        {
+          id: 3,
+          title: "Doctor Line Workspace",
+          description: "Each doctor sees only their own line and moves a ticket from called to in service to done in one click.",
+          icon: "bi bi-person-badge",
+          badge: "My Line",
+        },
+        {
+          id: 4,
+          title: "Roles & Audit Trail",
+          description: "Admin, Secretary, and Doctor roles with scoped permissions. Every ticket change is logged with the user who made it.",
+          icon: "bi bi-shield-lock",
+          badge: "Security & Auditing",
+        },
+      ],
+    },
+    highlights: {
+      heading: "Key Technical Highlights",
+      subtitle: "Built for consistent numbering, strict access control, and a trilingual Arabic, French, and English interface.",
+      columns: [
+        {
+          id: "problem",
+          title: "The Problem (Challenge)",
+          summary: "Clinics ran waiting rooms on paper slips and shouted names, which caused disputes, long unclear waits, and no data on patient flow.",
+          points: [
+            "Patients could not tell when their turn was near.",
+            "Secretaries had no single view of every doctor's line.",
+            "Managers had no record of waiting times or consultation duration.",
+          ],
+        },
+        {
+          id: "solution",
+          title: "The Solution (Execution)",
+          summary: "A full-stack queue system covering reception, doctor consoles, and the public waiting room screen.",
+          points: [
+            "Queue desk where the secretary registers patients and creates tickets in seconds.",
+            "Tickets move through waiting, called, in service, and done with timestamps at each step.",
+            "Tickets can be reassigned to another doctor at call time.",
+          ],
+        },
+        {
+          id: "architecture",
+          title: "Technical Highlights",
+          summary: "Built with Laravel, Filament, and Tailwind CSS on a MySQL database.",
+          points: [
+            "Atomic ticket sequences keyed by date and group, so two desks never issue the same number.",
+          "Role and permission model built with Spatie, with a doctor linked to each doctor account.",
+            "Per-user language choice (Arabic, French, English) with right-to-left layout support.",
+          ],
+        },
+      ],
+    },
+    spotlight: {
+      heading: "Feature Spotlight",
+      subtitle: "Key reception, doctor, and waiting room workflows",
+      items: [
+        {
+          id: 1,
+          title: "Queue Desk & Ticket Calling",
+          badge: "Reception",
+          icon: "bi bi-person-lines-fill",
+          img: "/images/projects/tabour/0.webp",
+          urlBar: "tabour.test/admin/queue-desk",
+          reverse: false,
+          points: [
+            {
+              title: "Fast Patient Registration",
+              desc: "Find an existing patient by name or phone, or add a new one, then issue a ticket right away.",
+            },
+            {
+              title: "Group and Doctor Routing",
+              desc: "Each ticket goes to a doctor, a group, and a room, with a clear count of who is waiting.",
+            },
+            {
+              title: "One-Click Call",
+              desc: "Call the next ticket from the desk and update the waiting room screen at once.",
+            },
+          ],
+        },
+        {
+          id: 2,
+          title: "Doctor Line & Clinic Control",
+          badge: "Doctors & Admin",
+          icon: "bi bi-heart-pulse",
+          img: "/images/projects/tabour/1.webp",
+          urlBar: "tabour.test/admin/my-line",
+          reverse: true,
+          points: [
+            {
+              title: "Personal Doctor Line",
+              desc: "Doctors start and finish consultations from their own screen without seeing other lines.",
+            },
+            {
+              title: "Clinic Settings",
+              desc: "Set the clinic name, TV announcement, number of upcoming tickets, patient name display, and call sound.",
+            },
+            {
+              title: "Activity Log",
+              desc: "Admins review who created, called, or changed every ticket and when.",
+            },
+          ],
+        },
+      ],
+    },
+  },
+  projectInfo: {
+    clientHeading: "About Client",
+    companyInfos: [
+      {
+        id: 1,
+        title: "Name",
+        details: "tabour - Clinic Waiting Management System",
+      },
+      {
+        id: 2,
+        title: "Services",
+        details: "Web Design, Backend Development, UI/UX Design, Frontend Development",
+      },
+      {
+        id: 3,
+        title: "Website",
+        details: "#",
+      },
+    ],
+    objectivesHeading: "Objective",
+    objectivesDetails: "Replace paper slips and shouting with a digital queue. Give patients a clear turn number, give doctors a focused line, and give the clinic real data on waiting times.",
+    technologies: [
+      {
+        title: "Tools & Technologies",
+        techs: [
+          "Laravel",
+          "Filament",
+          "PHP",
+          "MySQL",
+          "Tailwind",
+        ],
+      },
+    ],
+    projectDetailsHeading: "Challenge",
+    projectDetails: [
+      {
+        id: 1,
+        details: "Issuing unique ticket numbers per group and per day while several desks work at the same time.",
+      },
+      {
+        id: 2,
+        details: "Keeping the waiting room TV in sync with every call, with a secured display link.",
+      },
+      {
+        id: 3,
+        details: "Limiting each role to the screens and actions it needs.",
+      },
+      {
+        id: 4,
+        details: "Supporting Arabic, French, and English with correct right-to-left layouts.",
+      },
+    ],
+    socialSharingsHeading: "Share This",
+    socialSharings: [
+      {
+        id: 1,
+        name: "Twitter",
+        icon: "twitter",
+        url: "#",
+      },
+      {
+        id: 2,
+        name: "Instagram",
+        icon: "instagram",
+        url: "#",
+      },
+      {
+        id: 3,
+        name: "Facebook",
+        icon: "facebook",
+        url: "#",
+      },
+      {
+        id: 4,
+        name: "LinkedIn",
+        icon: "linkedin",
+        url: "#",
+      },
+    ],
+  },
+},
 
 
 
