@@ -37,13 +37,22 @@ const cover34 = '/images/posts/find-freelance-clients-linkedin-laravel.webp';
 const cover35 = '/images/posts/docker-setup-laravel-apache-mysql.webp';
 const cover36 = '/images/posts/linkedin-beginners-guide-2026-ar.webp';
 const cover37 = '/images/posts/linkedin-posts-web-developers-engagement.webp';
-const cover38 = '/images/posts/not-found-image.webp';
-const cover39 = '/images/posts/not-found-image.webp';
-const cover40 = '/images/posts/not-found-image.webp';
-const cover41 = '/images/posts/not-found-image.webp';
-const cover42 = '/images/posts/not-found-image.webp';
-const cover43 = '/images/posts/not-found-image.webp';
-const cover44 = '/images/posts/not-found-image.webp';
+const cover38 = '/images/posts/laravel-rust-and-laravel-go-announcement.webp';
+const cover39 = '/images/posts/laravel-rust-vs-laravel-go-which-to-learn.webp';
+const cover40 = '/images/posts/is-laravel-php-dead.webp';
+const cover41 = '/images/posts/laravel-rust-benchmarks-explained.webp';
+const cover42 = '/images/posts/building-api-with-laravel-go-getting-started.webp';
+const cover43 = '/images/posts/laravel-go-inertia-vue-react.webp';
+const cover44 = '/images/posts/laravel-rust-for-php-developers.webp';
+const cover45 = '/images/posts/laravel-go-realtime-reverb-live-props.webp';
+const cover46 = '/images/posts/deploy-go-rust-rails-django-laravel-cloud.webp';
+const cover47 = '/images/posts/php-vs-go-vs-rust-decision-framework.webp';
+const cover48 = '/images/posts/not-found-image.webp';
+const cover49 = '/images/posts/not-found-image.webp';
+const cover50 = '/images/posts/not-found-image.webp';
+const cover51 = '/images/posts/not-found-image.webp';
+const cover52 = '/images/posts/not-found-image.webp';
+const cover53 = '/images/posts/not-found-image.webp';
 const not_found_image = '/images/posts/not-found-image.webp';
 const authorMostefaBoudjema = {
     name: 'Mostefa Boudjema',
@@ -63,13 +72,11 @@ const authorMostefaBoudjemaFR = {
 
 // Nuxt 3: Use runtime config for useAllPosts
 
-let postsList = [
-    {
+let postsList = [{
         id: 1,
         lang: 'en',
         title: 'Getting Started with Laravel 11: A Step-by-Step Guide',
-        summary:
-            'A beginner-friendly walkthrough to set up, configure, and run your first Laravel 11 application.',
+        summary: 'A beginner-friendly walkthrough to set up, configure, and run your first Laravel 11 application.',
         date: '2025-07-02',
         tags: ['laravel', 'php', 'getting started'],
         slug: 'getting-started-laravel-11',
@@ -79,10 +86,8 @@ let postsList = [
         published: true,
         category: 'Backend',
         updatedAt: '2025-07-02',
-        metaDescription:
-            'Learn how to install and run your first Laravel 11 project step-by-step.',
-        excerpt:
-            'Kickstart your Laravel 11 journey with this beginner-friendly guide to installation, configuration, and setup.',
+        metaDescription: 'Learn how to install and run your first Laravel 11 project step-by-step.',
+        excerpt: 'Kickstart your Laravel 11 journey with this beginner-friendly guide to installation, configuration, and setup.',
         content: `
     ## Introduction
     
@@ -266,8 +271,7 @@ let postsList = [
         id: 2,
         lang: 'en',
         title: 'Best Technology to Learn in 2025',
-        summary:
-            'Explore the top technologies you should master in 2025 to stay ahead in tech.',
+        summary: 'Explore the top technologies you should master in 2025 to stay ahead in tech.',
         date: '2025-07-05',
         tags: ['trending tech', 'career growth', 'web development'],
         slug: 'best-technology-to-learn-2025',
@@ -277,10 +281,8 @@ let postsList = [
         published: true,
         category: 'Tech Trends',
         updatedAt: '2025-07-05',
-        metaDescription:
-            'Discover the best technologies to learn in 2025 for developers and tech enthusiasts.',
-        excerpt:
-            'Top skills to stay ahead in the rapidly evolving tech industry.',
+        metaDescription: 'Discover the best technologies to learn in 2025 for developers and tech enthusiasts.',
+        excerpt: 'Top skills to stay ahead in the rapidly evolving tech industry.',
         content: `## Best Technologies to Learn in 2025
 
     Technology is evolving faster than ever, and staying updated is critical for every developer. Whether you're starting out or looking to upskill, here are the top tech trends to invest in for 2025.
@@ -358,8 +360,7 @@ let postsList = [
         id: 2,
         lang: 'ar',
         title: 'أفضل التقنيات لتعلمها في 2025',
-        summary:
-            'اكتشف أبرز التقنيات اللي لازم تتعلمها في 2025 باش تبقى دايمًا مواكب.',
+        summary: 'اكتشف أبرز التقنيات اللي لازم تتعلمها في 2025 باش تبقى دايمًا مواكب.',
         date: '2025-07-05',
         tags: ['تقنية حديثة', 'تطوير المهارات', 'تطوير الويب', 'laravel'],
         slug: 'best-technology-to-learn-2025-ar',
@@ -369,8 +370,7 @@ let postsList = [
         published: true,
         category: 'اتجاهات تقنية',
         updatedAt: '2025-07-05',
-        metaDescription:
-            'تعرف على أفضل التقنيات اللي لازم تتعلمها في 2025 كمطور أو هاوي للتكنولوجيا.',
+        metaDescription: 'تعرف على أفضل التقنيات اللي لازم تتعلمها في 2025 كمطور أو هاوي للتكنولوجيا.',
         excerpt: 'مهارات أساسية باش تبقى سابق في عالم التقنية المتطور.',
         content: `## أفضل التقنيات لتعلمها في 2025
 
@@ -449,8 +449,7 @@ _“العقل لا يتعب من التعلم.” – ليوناردو دا ف�
         id: 3,
         lang: 'en',
         title: 'Best Laravel-Related Technologies to Learn in 2025',
-        summary:
-            'Explore top Laravel-related tools and technologies that will boost your productivity and job prospects in 2025.',
+        summary: 'Explore top Laravel-related tools and technologies that will boost your productivity and job prospects in 2025.',
         date: '2025-07-07',
         tags: ['laravel', 'php', 'backend', 'productivity'],
         slug: 'best-laravel-related-tech-2025',
@@ -460,10 +459,8 @@ _“العقل لا يتعب من التعلم.” – ليوناردو دا ف�
         published: true,
         category: 'Backend',
         updatedAt: '2025-07-07',
-        metaDescription:
-            'Discover the top Laravel-related tools and technologies to learn in 2025 from Livewire and Filament to Octane and Vapor.',
-        excerpt:
-            'Master the Laravel ecosystem in 2025 with these powerful tools and frameworks.',
+        metaDescription: 'Discover the top Laravel-related tools and technologies to learn in 2025 from Livewire and Filament to Octane and Vapor.',
+        excerpt: 'Master the Laravel ecosystem in 2025 with these powerful tools and frameworks.',
         content: `
   ## Introduction
   
@@ -571,8 +568,7 @@ _“العقل لا يتعب من التعلم.” – ليوناردو دا ف�
         id: 3,
         lang: 'fr',
         title: 'Les Meilleures Technologies Liées à Laravel à Apprendre en 2025',
-        summary:
-            'Découvrez les meilleurs outils et technologies autour de Laravel qui boosteront votre productivité et vos opportunités en 2025.',
+        summary: 'Découvrez les meilleurs outils et technologies autour de Laravel qui boosteront votre productivité et vos opportunités en 2025.',
         date: '2025-07-07',
         tags: ['laravel', 'php', 'backend', 'productivité'],
         slug: 'meilleures-technos-laravel-2025',
@@ -582,10 +578,8 @@ _“العقل لا يتعب من التعلم.” – ليوناردو دا ف�
         published: true,
         category: 'Backend',
         updatedAt: '2025-07-07',
-        metaDescription:
-            'Découvrez les outils et technologies Laravel les plus puissants à maîtriser en 2025 Livewire, Filament, Octane, Vapor et plus encore.',
-        excerpt:
-            'Maîtrisez l’écosystème Laravel en 2025 avec ces outils et frameworks incontournables.',
+        metaDescription: 'Découvrez les outils et technologies Laravel les plus puissants à maîtriser en 2025 Livewire, Filament, Octane, Vapor et plus encore.',
+        excerpt: 'Maîtrisez l’écosystème Laravel en 2025 avec ces outils et frameworks incontournables.',
         content: `
 ## Introduction
 
@@ -683,8 +677,7 @@ Maîtriser Livewire, Filament, Octane et Vapor fera de vous un **développeur La
         id: 3,
         lang: 'ar',
         title: 'أهم التقنيات المرتبطة بلارافيل لي لازمك تتعلمها في 2025',
-        summary:
-            'شوف الأدوات والتقنيات لي مع لارافيل باش تزيد في الإنتاجية وتفتح بيبان جديدة في خدمتك كمطور.',
+        summary: 'شوف الأدوات والتقنيات لي مع لارافيل باش تزيد في الإنتاجية وتفتح بيبان جديدة في خدمتك كمطور.',
         date: '2025-07-07',
         tags: ['laravel', 'php', 'backend', 'إنتاجية'],
         slug: 'تقنيات-لارافيل-2025',
@@ -694,10 +687,8 @@ Maîtriser Livewire, Filament, Octane et Vapor fera de vous un **développeur La
         published: true,
         category: 'الخلفية',
         updatedAt: '2025-07-07',
-        metaDescription:
-            'تعرف على الأدوات والتقنيات المهمة لي تخليك قوي في لارافيل في عام 2025 كيف Livewire، Filament، Octane، Vapor، وغيرهم.',
-        excerpt:
-            'تحكم في منظومة لارافيل في 2025 بهذو الأدوات القوية وسهّل حياتك كمطور.',
+        metaDescription: 'تعرف على الأدوات والتقنيات المهمة لي تخليك قوي في لارافيل في عام 2025 كيف Livewire، Filament، Octane، Vapor، وغيرهم.',
+        excerpt: 'تحكم في منظومة لارافيل في 2025 بهذو الأدوات القوية وسهّل حياتك كمطور.',
         content: `
 ## المقدمة
 
@@ -794,8 +785,7 @@ Forge وVapor يخلوك تنشر التطبيقات بلا ما تدخل في �
         id: 4,
         lang: 'en',
         title: 'Top Remote Job Platforms for Full-Stack Developers (International-Friendly)',
-        summary:
-            'A curated list of the best remote job platforms that hire full-stack developers globally no entry fees, no location bias.',
+        summary: 'A curated list of the best remote job platforms that hire full-stack developers globally no entry fees, no location bias.',
         date: '2025-07-09',
         tags: [
             'remote work',
@@ -812,10 +802,8 @@ Forge وVapor يخلوك تنشر التطبيقات بلا ما تدخل في �
         published: true,
         category: 'Career',
         updatedAt: '2025-07-09',
-        metaDescription:
-            'Explore the top international-friendly remote job platforms for full-stack developers. Laravel, Vue, and React developers welcome.',
-        excerpt:
-            'Best remote job platforms for full-stack developers that support international applicants without fees. Includes curated dev boards and freelance sites.',
+        metaDescription: 'Explore the top international-friendly remote job platforms for full-stack developers. Laravel, Vue, and React developers welcome.',
+        excerpt: 'Best remote job platforms for full-stack developers that support international applicants without fees. Includes curated dev boards and freelance sites.',
         content: `
   ## Introduction
   
@@ -934,8 +922,7 @@ Forge وVapor يخلوك تنشر التطبيقات بلا ما تدخل في �
         id: 5,
         lang: 'en',
         title: 'Laravel Packages You Must Know as a Developer',
-        summary:
-            'Level up your Laravel development by using the best community-supported packages for performance, security, and productivity.',
+        summary: 'Level up your Laravel development by using the best community-supported packages for performance, security, and productivity.',
         date: '2025-07-13',
         tags: ['laravel', 'php', 'backend', 'tools', 'packages'],
         slug: 'laravel-packages-you-must-know',
@@ -945,10 +932,8 @@ Forge وVapor يخلوك تنشر التطبيقات بلا ما تدخل في �
         published: true,
         category: 'Backend',
         updatedAt: '2025-07-13',
-        metaDescription:
-            'Discover the top Laravel packages that every backend developer should know. Boost performance, security, and productivity in your projects.',
-        excerpt:
-            'A practical list of essential Laravel packages that solve real problems from debugging and security to file uploads and APIs.',
+        metaDescription: 'Discover the top Laravel packages that every backend developer should know. Boost performance, security, and productivity in your projects.',
+        excerpt: 'A practical list of essential Laravel packages that solve real problems from debugging and security to file uploads and APIs.',
         content: `
   ## Introduction
   
@@ -1090,8 +1075,7 @@ Forge وVapor يخلوك تنشر التطبيقات بلا ما تدخل في �
         id: 6,
         lang: 'en',
         title: 'Best MVC Frameworks Developers Should Know in 2025',
-        summary:
-            'Explore the top MVC frameworks used by developers in 2025 whether you’re building web apps, APIs, or full-stack projects.',
+        summary: 'Explore the top MVC frameworks used by developers in 2025 whether you’re building web apps, APIs, or full-stack projects.',
         date: '2025-07-15',
         tags: ['mvc', 'frameworks', 'laravel', 'backend', 'architecture'],
         slug: 'best-mvc-frameworks-2025',
@@ -1101,10 +1085,8 @@ Forge وVapor يخلوك تنشر التطبيقات بلا ما تدخل في �
         published: true,
         category: 'Architecture',
         updatedAt: '2025-07-15',
-        metaDescription:
-            'Discover the best MVC frameworks in 2025 including Laravel, Django, Rails, and more. A practical guide for modern web developers.',
-        excerpt:
-            'A curated list of top MVC frameworks developers should learn in 2025 from Laravel and Django to Rails and Spring Boot.',
+        metaDescription: 'Discover the best MVC frameworks in 2025 including Laravel, Django, Rails, and more. A practical guide for modern web developers.',
+        excerpt: 'A curated list of top MVC frameworks developers should learn in 2025 from Laravel and Django to Rails and Spring Boot.',
         content: `
   ## Introduction
   
@@ -1218,8 +1200,7 @@ Forge وVapor يخلوك تنشر التطبيقات بلا ما تدخل في �
         id: 6,
         lang: 'ar',
         title: 'أفضل أطر MVC لي لازمك تعرفهم كمطور في 2025',
-        summary:
-            'تعرف على أقوى أطر MVC المستخدمة من طرف المطورين في 2025 سواء كنت تبني تطبيقات ويب، APIs، ولا مشاريع Full Stack.',
+        summary: 'تعرف على أقوى أطر MVC المستخدمة من طرف المطورين في 2025 سواء كنت تبني تطبيقات ويب، APIs، ولا مشاريع Full Stack.',
         date: '2025-07-15',
         tags: [
             'mvc',
@@ -1235,10 +1216,8 @@ Forge وVapor يخلوك تنشر التطبيقات بلا ما تدخل في �
         published: true,
         category: 'الهندسة',
         updatedAt: '2025-07-15',
-        metaDescription:
-            'اكتشف أفضل أطر عمل MVC في 2025 مثل Laravel وDjango وRails وغيرها. دليل عملي للمطورين العصريين.',
-        excerpt:
-            'قائمة منتقاة لأهم أطر MVC لي يستحق كل مطور يتعلمها في 2025 من Laravel وDjango إلى Rails وSpring Boot.',
+        metaDescription: 'اكتشف أفضل أطر عمل MVC في 2025 مثل Laravel وDjango وRails وغيرها. دليل عملي للمطورين العصريين.',
+        excerpt: 'قائمة منتقاة لأهم أطر MVC لي يستحق كل مطور يتعلمها في 2025 من Laravel وDjango إلى Rails وSpring Boot.',
         content: `
 ## المقدمة
 
@@ -1348,8 +1327,7 @@ dotnet new mvc -n MyApp
         id: 7,
         lang: 'en',
         title: "Vue.js: A Beginner's Guide to Getting Started",
-        summary:
-            'Learn how to set up and start building with Vue.js, the popular JavaScript framework for creating interactive user interfaces.',
+        summary: 'Learn how to set up and start building with Vue.js, the popular JavaScript framework for creating interactive user interfaces.',
         date: '2025-06-17',
         tags: [
             'vuejs',
@@ -1365,10 +1343,8 @@ dotnet new mvc -n MyApp
         published: true,
         category: 'Frontend',
         updatedAt: '2025-06-17',
-        metaDescription:
-            'Learn how to get started with Vue.js in this beginner’s guide, including setup and creating your first app.',
-        excerpt:
-            'A beginner’s guide to Vue.js, helping you get started with this powerful JavaScript framework.',
+        metaDescription: 'Learn how to get started with Vue.js in this beginner’s guide, including setup and creating your first app.',
+        excerpt: 'A beginner’s guide to Vue.js, helping you get started with this powerful JavaScript framework.',
         content: `
   ## Introduction
   
@@ -1453,8 +1429,7 @@ dotnet new mvc -n MyApp
         id: 8,
         lang: 'en',
         title: 'Advanced Vue.js Features You Should Know',
-        summary:
-            'Explore advanced features in Vue.js that can help you scale your apps, from Vue Router to Vuex and dynamic components.',
+        summary: 'Explore advanced features in Vue.js that can help you scale your apps, from Vue Router to Vuex and dynamic components.',
         date: '2025-07-19',
         tags: ['vuejs', 'advanced', 'frontend', 'javascript', 'router', 'vuex'],
         slug: 'advanced-vuejs-features',
@@ -1464,10 +1439,8 @@ dotnet new mvc -n MyApp
         published: true,
         category: 'Frontend',
         updatedAt: '2025-07-19',
-        metaDescription:
-            'Explore advanced Vue.js features like Vue Router, Vuex, and dynamic components in this post.',
-        excerpt:
-            'Take your Vue.js skills to the next level with advanced techniques for routing, state management, and dynamic components.',
+        metaDescription: 'Explore advanced Vue.js features like Vue Router, Vuex, and dynamic components in this post.',
+        excerpt: 'Take your Vue.js skills to the next level with advanced techniques for routing, state management, and dynamic components.',
         content: `
 ## Introduction
 
@@ -1551,8 +1524,7 @@ Check out more guides on my blog:
         id: 9,
         lang: 'en',
         title: 'React for Beginners: A Quick Start Guide',
-        summary:
-            'Learn how to get started with React and build your first interactive web app.',
+        summary: 'Learn how to get started with React and build your first interactive web app.',
         date: '2025-05-21',
         tags: ['react', 'javascript', 'frontend', 'getting started'],
         slug: 'react-for-beginners',
@@ -1562,10 +1534,8 @@ Check out more guides on my blog:
         published: true,
         category: 'Frontend',
         updatedAt: '2025-05-21',
-        metaDescription:
-            'A beginner’s guide to getting started with React, including components and state management.',
-        excerpt:
-            'Learn how to build your first interactive web app with React in this quick start guide.',
+        metaDescription: 'A beginner’s guide to getting started with React, including components and state management.',
+        excerpt: 'Learn how to build your first interactive web app with React in this quick start guide.',
         content: `
 ## Introduction
 
@@ -1642,8 +1612,7 @@ Check out more on my blog:
         id: 10,
         lang: 'en',
         title: 'Advanced React: Optimizing Performance and Advanced Patterns',
-        summary:
-            'Dive deeper into React with performance optimization techniques, hooks, and advanced patterns.',
+        summary: 'Dive deeper into React with performance optimization techniques, hooks, and advanced patterns.',
         date: '2025-07-23',
         tags: ['react', 'performance', 'javascript', 'advanced', 'react hooks'],
         slug: 'advanced-react-performance-patterns',
@@ -1653,10 +1622,8 @@ Check out more on my blog:
         published: true,
         category: 'Frontend',
         updatedAt: '2025-07-23',
-        metaDescription:
-            'Learn advanced React patterns and performance optimization techniques in this detailed guide.',
-        excerpt:
-            'Take your React skills to the next level with these performance optimizations and advanced patterns.',
+        metaDescription: 'Learn advanced React patterns and performance optimization techniques in this detailed guide.',
+        excerpt: 'Take your React skills to the next level with these performance optimizations and advanced patterns.',
         content: `
 ## Introduction
 
@@ -1724,8 +1691,7 @@ Visit my blog for in-depth React tutorials:
         id: 11,
         lang: 'en',
         title: '7 Algorithm Patterns Every Developer Should Master for Interviews',
-        summary:
-            'Learn the most common algorithmic patterns that appear in coding interviews. Mastering these will help you solve 80% of LeetCode-style problems.',
+        summary: 'Learn the most common algorithmic patterns that appear in coding interviews. Mastering these will help you solve 80% of LeetCode-style problems.',
         date: '2025-07-25',
         tags: [
             'algorithms',
@@ -1742,10 +1708,8 @@ Visit my blog for in-depth React tutorials:
         published: true,
         category: 'Career',
         updatedAt: '2025-07-25',
-        metaDescription:
-            'Master the 7 algorithm patterns most commonly used in developer interviews with examples and practical tips.',
-        excerpt:
-            'Stop solving random LeetCode questions. Focus on these 7 algorithm patterns that show up in most dev interviews.',
+        metaDescription: 'Master the 7 algorithm patterns most commonly used in developer interviews with examples and practical tips.',
+        excerpt: 'Stop solving random LeetCode questions. Focus on these 7 algorithm patterns that show up in most dev interviews.',
         content: `
 ## Introduction
 
@@ -1846,8 +1810,7 @@ Check out the blog for focused guides and coding patterns:
         id: 12,
         lang: 'en',
         title: 'Laravel: Advanced Tips and Techniques for Power Users',
-        summary:
-            'Take your Laravel skills to the next level with these advanced tips and techniques.',
+        summary: 'Take your Laravel skills to the next level with these advanced tips and techniques.',
         date: '2025-04-27',
         tags: ['laravel', 'php', 'backend', 'advanced', 'tips'],
         slug: 'laravel-advanced-tips',
@@ -1857,10 +1820,8 @@ Check out the blog for focused guides and coding patterns:
         published: true,
         category: 'Backend',
         updatedAt: '2025-04-27',
-        metaDescription:
-            'Advanced Laravel tips and techniques for experienced developers, covering Artisan commands, broadcasting, and policies.',
-        excerpt:
-            'Take your Laravel skills to the next level with these advanced tips and techniques for power users.',
+        metaDescription: 'Advanced Laravel tips and techniques for experienced developers, covering Artisan commands, broadcasting, and policies.',
+        excerpt: 'Take your Laravel skills to the next level with these advanced tips and techniques for power users.',
         content: `
 ## Introduction
 
@@ -1925,8 +1886,7 @@ Visit my blog for more advanced Laravel tutorials:
         id: 13,
         lang: 'en',
         title: 'Top Web Development Interview Questions (And How to Answer Them Right)',
-        summary:
-            'Get ready for your next frontend, backend, or full-stack interview with this list of real web dev questions and the best ways to answer them.',
+        summary: 'Get ready for your next frontend, backend, or full-stack interview with this list of real web dev questions and the best ways to answer them.',
         date: '2025-07-29',
         tags: [
             'web development',
@@ -1944,10 +1904,8 @@ Visit my blog for more advanced Laravel tutorials:
         published: true,
         category: 'Career',
         updatedAt: '2025-07-29',
-        metaDescription:
-            'Be ready for your next web dev interview with these real questions and smart, no-fluff answers.',
-        excerpt:
-            'Get the top web dev interview questions and how to answer them clearly. Frontend, backend, and full-stack covered.',
+        metaDescription: 'Be ready for your next web dev interview with these real questions and smart, no-fluff answers.',
+        excerpt: 'Get the top web dev interview questions and how to answer them clearly. Frontend, backend, and full-stack covered.',
         content: `
 ## Introduction
 
@@ -2055,8 +2013,7 @@ Visit my blog for more real-world prep tips and example answers:
         id: 14,
         lang: 'en',
         title: 'Eager vs Lazy Loading in Laravel (Clear, Practical Guide)',
-        summary:
-            'Avoid N+1 query issues and speed up your Laravel app. Learn the difference between eager and lazy loading, with simple examples.',
+        summary: 'Avoid N+1 query issues and speed up your Laravel app. Learn the difference between eager and lazy loading, with simple examples.',
         date: '2025-07-31',
         tags: [
             'laravel',
@@ -2073,10 +2030,8 @@ Visit my blog for more real-world prep tips and example answers:
         published: true,
         category: 'Laravel',
         updatedAt: '2025-07-31',
-        metaDescription:
-            'Learn the difference between eager and lazy loading in Laravel, how to avoid N+1 problems, and when to use each technique for better app performance.',
-        excerpt:
-            'Speed up your Laravel app by mastering the difference between eager and lazy loading. Avoid N+1 queries with clear examples.',
+        metaDescription: 'Learn the difference between eager and lazy loading in Laravel, how to avoid N+1 problems, and when to use each technique for better app performance.',
+        excerpt: 'Speed up your Laravel app by mastering the difference between eager and lazy loading. Avoid N+1 queries with clear examples.',
         content: `
   ## Introduction
   
@@ -2173,8 +2128,7 @@ Visit my blog for more real-world prep tips and example answers:
         id: 15,
         lang: 'en',
         title: 'Laravel Pulse vs Telescope: Best Monitoring Tool for Production',
-        summary:
-            'Confused between Laravel Pulse and Telescope? This post compares both tools and helps you decide which one fits your app’s needs.',
+        summary: 'Confused between Laravel Pulse and Telescope? This post compares both tools and helps you decide which one fits your app’s needs.',
         date: '2025-08-01',
         tags: [
             'laravel',
@@ -2192,10 +2146,8 @@ Visit my blog for more real-world prep tips and example answers:
         published: true,
         category: 'Laravel',
         updatedAt: '2025-08-01',
-        metaDescription:
-            'Laravel Pulse vs Telescope which one is better for production? Learn the key differences, use cases, and when to use each.',
-        excerpt:
-            'Compare Laravel Pulse and Telescope. See which one is better for monitoring your Laravel app in development vs production.',
+        metaDescription: 'Laravel Pulse vs Telescope which one is better for production? Learn the key differences, use cases, and when to use each.',
+        excerpt: 'Compare Laravel Pulse and Telescope. See which one is better for monitoring your Laravel app in development vs production.',
         content: `
   ## Introduction
   
@@ -2314,8 +2266,7 @@ Visit my blog for more real-world prep tips and example answers:
         id: 16,
         lang: 'en',
         title: 'How to Find People That Need a New Website or a Redesign',
-        summary:
-            'Struggling to find web dev clients? Here’s a straight-to-the-point guide to help you identify and reach people who need a new website or a redesign.',
+        summary: 'Struggling to find web dev clients? Here’s a straight-to-the-point guide to help you identify and reach people who need a new website or a redesign.',
         date: '2027-08-02',
         tags: [
             'web development',
@@ -2331,10 +2282,8 @@ Visit my blog for more real-world prep tips and example answers:
         published: true,
         category: 'Freelance',
         updatedAt: '2027-08-02',
-        metaDescription:
-            'Learn practical strategies to find people or businesses that need a new website or a redesign. Perfect for freelance web developers looking to get more clients.',
-        excerpt:
-            'If you’re a web developer looking for more clients, here’s how to find businesses that desperately need a website redesign and how to pitch them.',
+        metaDescription: 'Learn practical strategies to find people or businesses that need a new website or a redesign. Perfect for freelance web developers looking to get more clients.',
+        excerpt: 'If you’re a web developer looking for more clients, here’s how to find businesses that desperately need a website redesign and how to pitch them.',
         content: `
   ## 🔎 How to Find People Who Need a New Website or Redesign
   
@@ -2506,8 +2455,7 @@ Visit my blog for more real-world prep tips and example answers:
         id: 16,
         lang: 'ar',
         title: 'كيف تلقى ناس يحتاجو موقع جديد ولا إعادة تصميم',
-        summary:
-            'تعبان باش تلقى كليان في الويب ديف؟ هاك دليل مباشر باش تعرف وتوصل للناس اللي يحتاجو موقع جديد ولا إعادة تصميم.',
+        summary: 'تعبان باش تلقى كليان في الويب ديف؟ هاك دليل مباشر باش تعرف وتوصل للناس اللي يحتاجو موقع جديد ولا إعادة تصميم.',
         date: '2027-08-02',
         tags: ['تطوير مواقع', 'فريلانس', 'ماركيتينغ', 'بورتفوليو', 'كليان'],
         slug: 'find-website-clients-ar',
@@ -2517,10 +2465,8 @@ Visit my blog for more real-world prep tips and example answers:
         published: true,
         category: 'فريلانس',
         updatedAt: '2027-08-02',
-        metaDescription:
-            'استراتيجيات عملية باش تلقى ناس ولا شركات تحتاج موقع جديد ولا إعادة تصميم. مثالية للمطورين الفريلانس اللي حابين يجيبو كليان أكثر.',
-        excerpt:
-            'إذا كنت مطور مواقع وتحب تجيب كليان جدد، هاك كيف تلقى شركات ولا محلات تحتاج ضروري إعادة تصميم وكيف تعرض عليهم الخدمة.',
+        metaDescription: 'استراتيجيات عملية باش تلقى ناس ولا شركات تحتاج موقع جديد ولا إعادة تصميم. مثالية للمطورين الفريلانس اللي حابين يجيبو كليان أكثر.',
+        excerpt: 'إذا كنت مطور مواقع وتحب تجيب كليان جدد، هاك كيف تلقى شركات ولا محلات تحتاج ضروري إعادة تصميم وكيف تعرض عليهم الخدمة.',
         content: `
   ## 🔎 كيف تلقى ناس يحتاجو موقع جديد ولا إعادة تصميم
   
@@ -2692,8 +2638,7 @@ Visit my blog for more real-world prep tips and example answers:
         id: 17,
         lang: 'en',
         title: 'Laravel Filament: Powerful Admin Panels Made Easy',
-        summary:
-            'Need a modern admin panel fast? Laravel Filament gives you beautiful dashboards, resource management, and more with zero boilerplate. Here’s how to get started and when to use it.',
+        summary: 'Need a modern admin panel fast? Laravel Filament gives you beautiful dashboards, resource management, and more with zero boilerplate. Here’s how to get started and when to use it.',
         date: '2025-08-05',
         tags: ['laravel', 'filament', 'php', 'admin panel', 'dashboard'],
         slug: 'laravel-filament-guide',
@@ -2703,10 +2648,8 @@ Visit my blog for more real-world prep tips and example answers:
         published: true,
         category: 'Laravel',
         updatedAt: '2025-08-05',
-        metaDescription:
-            'A complete beginner-to-advanced guide on Laravel Filament. Learn how to install, integrate with existing projects, and use it to build powerful admin panels fast.',
-        excerpt:
-            'Laravel Filament makes building admin dashboards ridiculously fast. In this guide, you’ll learn how to install it, use it with your current Laravel project, and the best use cases where it shines.',
+        metaDescription: 'A complete beginner-to-advanced guide on Laravel Filament. Learn how to install, integrate with existing projects, and use it to build powerful admin panels fast.',
+        excerpt: 'Laravel Filament makes building admin dashboards ridiculously fast. In this guide, you’ll learn how to install it, use it with your current Laravel project, and the best use cases where it shines.',
         content: `
   ## 🚀 What is Laravel Filament?
   
@@ -2889,8 +2832,7 @@ Visit my blog for more real-world prep tips and example answers:
         id: 18,
         lang: 'en',
         title: 'Laravel Nova: Setup, Integration & Best Use Cases',
-        summary:
-            'Laravel Nova is a sleek admin panel for Laravel. Learn how to set it up, use it effectively, and decide when it’s the right tool for your project.',
+        summary: 'Laravel Nova is a sleek admin panel for Laravel. Learn how to set it up, use it effectively, and decide when it’s the right tool for your project.',
         date: '2025-08-03',
         tags: ['laravel', 'nova', 'admin panel', 'dashboard', 'backend'],
         slug: 'laravel-nova-guide',
@@ -2900,10 +2842,8 @@ Visit my blog for more real-world prep tips and example answers:
         published: true,
         category: 'Laravel',
         updatedAt: '2025-08-03',
-        metaDescription:
-            'Everything you need to know about Laravel Nova: what it is, how to install it, integrate it into existing projects, and when you should use it.',
-        excerpt:
-            'Laravel Nova is a powerful admin panel that saves dev time. In this guide, learn how to install Nova, use it, and know when it’s the right tool for your Laravel project.',
+        metaDescription: 'Everything you need to know about Laravel Nova: what it is, how to install it, integrate it into existing projects, and when you should use it.',
+        excerpt: 'Laravel Nova is a powerful admin panel that saves dev time. In this guide, learn how to install Nova, use it, and know when it’s the right tool for your Laravel project.',
         content: `
   ## ⚙️ What Is Laravel Nova?
   
@@ -3073,8 +3013,7 @@ Visit my blog for more real-world prep tips and example answers:
         id: 19,
         lang: 'en',
         title: 'Laravel Multi-Tenancy: How to Get Started and When to Use It',
-        summary:
-            'Building a SaaS app? Laravel multi-tenancy might be what you need. Learn the core concepts, how to set it up, and when it actually makes sense to use.',
+        summary: 'Building a SaaS app? Laravel multi-tenancy might be what you need. Learn the core concepts, how to set it up, and when it actually makes sense to use.',
         date: '2025-08-04',
         tags: ['laravel', 'multi-tenancy', 'saas', 'architecture', 'database'],
         slug: 'laravel-multi-tenancy-guide',
@@ -3084,10 +3023,8 @@ Visit my blog for more real-world prep tips and example answers:
         published: true,
         category: 'Laravel',
         updatedAt: '2025-08-04',
-        metaDescription:
-            'Learn how to set up multi-tenancy in Laravel using practical packages and clean architecture. Understand the different tenancy types and when you should (or shouldn’t) use them.',
-        excerpt:
-            'Thinking about building a SaaS or client-facing app with isolated data? Laravel multi-tenancy is what you’re looking for. This guide walks you through setup, strategy, and best use cases.',
+        metaDescription: 'Learn how to set up multi-tenancy in Laravel using practical packages and clean architecture. Understand the different tenancy types and when you should (or shouldn’t) use them.',
+        excerpt: 'Thinking about building a SaaS or client-facing app with isolated data? Laravel multi-tenancy is what you’re looking for. This guide walks you through setup, strategy, and best use cases.',
         content: `
   ## 🏢 What Is Multi-Tenancy?
   
@@ -3270,8 +3207,7 @@ Visit my blog for more real-world prep tips and example answers:
         id: 20,
         lang: 'en',
         title: 'What Is the Advantage of DTO (Over Model Instances)?',
-        summary:
-            'DTOs can make your Laravel app cleaner, more testable, and easier to scale. Here’s when and why to use Data Transfer Objects instead of Eloquent models directly.',
+        summary: 'DTOs can make your Laravel app cleaner, more testable, and easier to scale. Here’s when and why to use Data Transfer Objects instead of Eloquent models directly.',
         date: '2025-08-06',
         tags: [
             'laravel',
@@ -3287,10 +3223,8 @@ Visit my blog for more real-world prep tips and example answers:
         published: true,
         category: 'Laravel',
         updatedAt: '2025-08-06',
-        metaDescription:
-            'Learn what DTOs are in Laravel, why they matter, and how they improve maintainability, testability, and decoupling over using raw model instances.',
-        excerpt:
-            'Stop passing around Eloquent models like candy. Use DTOs to make your Laravel app more predictable, testable, and future-proof. Here’s the what, why, and how.',
+        metaDescription: 'Learn what DTOs are in Laravel, why they matter, and how they improve maintainability, testability, and decoupling over using raw model instances.',
+        excerpt: 'Stop passing around Eloquent models like candy. Use DTOs to make your Laravel app more predictable, testable, and future-proof. Here’s the what, why, and how.',
         content: `
   ## 📦 What Is a DTO?
   
@@ -3477,8 +3411,7 @@ Visit my blog for more real-world prep tips and example answers:
         id: 21,
         lang: 'en',
         title: 'Firebase vs Supabase: Which One Should You Use?',
-        summary:
-            'Both Firebase and Supabase offer backend-as-a-service tools but they take very different approaches. Here’s a no-fluff comparison to help you choose.',
+        summary: 'Both Firebase and Supabase offer backend-as-a-service tools but they take very different approaches. Here’s a no-fluff comparison to help you choose.',
         date: '2025-08-07',
         tags: ['firebase', 'supabase', 'backend', 'baas', 'databases'],
         slug: 'firebase-vs-supabase',
@@ -3488,10 +3421,8 @@ Visit my blog for more real-world prep tips and example answers:
         published: true,
         category: 'Backend',
         updatedAt: '2025-08-07',
-        metaDescription:
-            'A practical comparison of Firebase and Supabase for developers. Learn the key differences, when to choose one over the other, and which stacks they work best with.',
-        excerpt:
-            'Firebase vs Supabase which one fits your project better? We break down auth, databases, pricing, real-time features, and more. No fluff, just the facts.',
+        metaDescription: 'A practical comparison of Firebase and Supabase for developers. Learn the key differences, when to choose one over the other, and which stacks they work best with.',
+        excerpt: 'Firebase vs Supabase which one fits your project better? We break down auth, databases, pricing, real-time features, and more. No fluff, just the facts.',
         content: `
   ## ⚔️ Firebase vs Supabase: The Showdown
   
@@ -3715,8 +3646,7 @@ Visit my blog for more real-world prep tips and example answers:
         id: 22,
         lang: 'en',
         title: 'Laravel Service Container vs Service Provider: What’s the Difference?',
-        summary:
-            'Still confused between Laravel’s Service Container and Service Providers? This post clears it up with real examples and explains how they work together.',
+        summary: 'Still confused between Laravel’s Service Container and Service Providers? This post clears it up with real examples and explains how they work together.',
         date: '2025-08-08',
         tags: [
             'laravel',
@@ -3732,10 +3662,8 @@ Visit my blog for more real-world prep tips and example answers:
         published: true,
         category: 'Laravel',
         updatedAt: '2025-08-08',
-        metaDescription:
-            'Learn the real difference between Laravel’s service container and service providers. Understand how they work together with examples and practical use cases.',
-        excerpt:
-            'Service Container? Service Provider? If these two concepts confuse you in Laravel, this article will finally clear things up with simple examples and real use cases.',
+        metaDescription: 'Learn the real difference between Laravel’s service container and service providers. Understand how they work together with examples and practical use cases.',
+        excerpt: 'Service Container? Service Provider? If these two concepts confuse you in Laravel, this article will finally clear things up with simple examples and real use cases.',
         content: `
 ## 🧠 Service Container vs Service Provider What’s the Deal?
 
@@ -3920,8 +3848,7 @@ https://mostefa-boudjema.vercel.app/blog
         id: 23,
         lang: 'en',
         title: '20 Core JavaScript Concepts That Will Instantly Make You a More Confident Developer',
-        summary:
-            'Still guessing your way through JS? Learn these 20 core concepts and start coding with real confidence. Each concept is explained with clarity and zero fluff.',
+        summary: 'Still guessing your way through JS? Learn these 20 core concepts and start coding with real confidence. Each concept is explained with clarity and zero fluff.',
         date: '2025-08-09',
         tags: [
             'javascript',
@@ -3937,10 +3864,8 @@ https://mostefa-boudjema.vercel.app/blog
         published: true,
         category: 'JavaScript',
         updatedAt: '2025-08-09',
-        metaDescription:
-            'Master JavaScript by understanding these 20 fundamental concepts closures, hoisting, scope, promises, async/await, this, event loop, and more.',
-        excerpt:
-            'JavaScript is full of “gotchas” but once you understand these 20 core concepts, things will finally start making sense. Let’s break them down.',
+        metaDescription: 'Master JavaScript by understanding these 20 fundamental concepts closures, hoisting, scope, promises, async/await, this, event loop, and more.',
+        excerpt: 'JavaScript is full of “gotchas” but once you understand these 20 core concepts, things will finally start making sense. Let’s break them down.',
         content: `
 ## 💡 20 Core JavaScript Concepts Every Dev Should Know
 
@@ -4249,8 +4174,7 @@ https://mostefa-boudjema.vercel.app/blog
         id: 23,
         lang: 'fr',
         title: '20 concepts JavaScript essentiels pour devenir un développeur plus confiant',
-        summary:
-            'Tu tâtonnes encore avec JavaScript ? Apprends ces 20 concepts clés et code enfin avec assurance. Explications claires, sans blabla.',
+        summary: 'Tu tâtonnes encore avec JavaScript ? Apprends ces 20 concepts clés et code enfin avec assurance. Explications claires, sans blabla.',
         date: '2025-08-09',
         tags: [
             'javascript',
@@ -4266,10 +4190,8 @@ https://mostefa-boudjema.vercel.app/blog
         published: true,
         category: 'JavaScript',
         updatedAt: '2025-08-09',
-        metaDescription:
-            'Maîtrise JavaScript en comprenant ces 20 concepts fondamentaux : closures, hoisting, scope, promesses, async/await, this, event loop, etc.',
-        excerpt:
-            'JavaScript est plein de pièges mais dès que tu comprends ces 20 concepts de base, tout devient plus clair. Voici l’essentiel à connaître.',
+        metaDescription: 'Maîtrise JavaScript en comprenant ces 20 concepts fondamentaux : closures, hoisting, scope, promesses, async/await, this, event loop, etc.',
+        excerpt: 'JavaScript est plein de pièges mais dès que tu comprends ces 20 concepts de base, tout devient plus clair. Voici l’essentiel à connaître.',
         content: `
 ## 💡 20 Concepts JavaScript Essentiels à Connaître
 
@@ -4573,8 +4495,7 @@ https://mostefa-boudjema.vercel.app/fr/blog
         id: 23,
         lang: 'ar',
         title: '20 مفهوم لازم تكون فاهمهم في JavaScript',
-        summary:
-            'ما تبقاش ديما تعوّل على StackOverflow! تعلّم هاد المفاهيم وتولي تفهم كود JavaScript بعينيك.',
+        summary: 'ما تبقاش ديما تعوّل على StackOverflow! تعلّم هاد المفاهيم وتولي تفهم كود JavaScript بعينيك.',
         date: '2025-08-09',
         tags: [
             'javascript',
@@ -4589,10 +4510,8 @@ https://mostefa-boudjema.vercel.app/fr/blog
         published: true,
         category: 'JavaScript',
         updatedAt: '2025-08-09',
-        metaDescription:
-            'تعرّف على أهم 20 مفهوم في JavaScript مثل closures، hoisting، scope، promises، async/await، this، event loop وغيرها. شرح مبسط مع أمثلة.',
-        excerpt:
-            'JavaScript تقدر تبانلك معقدة فالأول، بصح كي تفهم هاد المفاهيم، كلش يولي ساهل.',
+        metaDescription: 'تعرّف على أهم 20 مفهوم في JavaScript مثل closures، hoisting، scope، promises، async/await، this، event loop وغيرها. شرح مبسط مع أمثلة.',
+        excerpt: 'JavaScript تقدر تبانلك معقدة فالأول، بصح كي تفهم هاد المفاهيم، كلش يولي ساهل.',
         content: `
 ## 💡 20 مفهوم لازمك تفهمهم في JavaScript
 
@@ -4850,8 +4769,7 @@ user?.address?.city
         id: 24,
         lang: 'en',
         title: '25 Laravel Interview Questions to Help You Land Remote Backend Jobs',
-        summary:
-            'Interviewing for a Laravel backend role? These 25 project-manager-style questions will help you prepare and answer with clarity and confidence.',
+        summary: 'Interviewing for a Laravel backend role? These 25 project-manager-style questions will help you prepare and answer with clarity and confidence.',
         date: '2027-04-10',
         tags: [
             'laravel',
@@ -4867,10 +4785,8 @@ user?.address?.city
         published: true,
         category: 'Laravel',
         updatedAt: '2027-04-11',
-        metaDescription:
-            'Nail your Laravel backend interview with these 25 clear and concise questions and answers, tailored for remote job discussions with project managers.',
-        excerpt:
-            'Preparing for a Laravel backend job interview with a project manager? These 25 questions cover everything from collaboration to Laravel practices, with quick-fire answers.',
+        metaDescription: 'Nail your Laravel backend interview with these 25 clear and concise questions and answers, tailored for remote job discussions with project managers.',
+        excerpt: 'Preparing for a Laravel backend job interview with a project manager? These 25 questions cover everything from collaboration to Laravel practices, with quick-fire answers.',
         content: `
 ## 🚀 25 Laravel Interview Questions (With Quick Answers)
 
@@ -5033,8 +4949,7 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         id: 25,
         lang: 'en',
         title: 'PHP 8.5: New Features Every Backend Dev Should Know',
-        summary:
-            'Explore the top new features in PHP 8.5, including the pipe operator, array helpers, fatal error backtraces, and more.',
+        summary: 'Explore the top new features in PHP 8.5, including the pipe operator, array helpers, fatal error backtraces, and more.',
         date: '2025-07-28',
         tags: ['php', 'backend', 'updates', 'release', 'developer'],
         slug: 'php-8-5-new-features',
@@ -5044,10 +4959,8 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         published: true,
         category: 'Backend',
         updatedAt: '2025-07-28',
-        metaDescription:
-            'Discover what’s new in PHP 8.5: pipe operator, new array functions, fatal error stack traces, and useful improvements for Laravel and backend developers.',
-        excerpt:
-            'Explore the most practical new features in PHP 8.5 that make your backend development faster, safer, and more expressive.',
+        metaDescription: 'Discover what’s new in PHP 8.5: pipe operator, new array functions, fatal error stack traces, and useful improvements for Laravel and backend developers.',
+        excerpt: 'Explore the most practical new features in PHP 8.5 that make your backend development faster, safer, and more expressive.',
         content: `
   ## 🚀 What’s New in PHP 8.5
   
@@ -5188,8 +5101,7 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         id: 26,
         lang: 'en',
         title: 'Local US Businesses That Need a Website (But Often Don’t Have One)',
-        summary:
-            'Discover which types of local businesses across the US still lack proper websites and how this creates a huge opportunity for web developers.',
+        summary: 'Discover which types of local businesses across the US still lack proper websites and how this creates a huge opportunity for web developers.',
         date: '2027-07-31',
         tags: ['local', 'business', 'websites', 'freelancing', 'opportunities'],
         slug: 'us-local-businesses-need-websites',
@@ -5199,10 +5111,8 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         published: true,
         category: 'Freelancing',
         updatedAt: '2027-07-31',
-        metaDescription:
-            'Many US local businesses like plumbers, salons, and clinics still operate without a proper website. Learn which sectors to target for freelance web dev gigs.',
-        excerpt:
-            'Here’s a clear list of local business types in the US that need websites but often still don’t have one. Perfect for freelance devs looking for high-impact clients.',
+        metaDescription: 'Many US local businesses like plumbers, salons, and clinics still operate without a proper website. Learn which sectors to target for freelance web dev gigs.',
+        excerpt: 'Here’s a clear list of local business types in the US that need websites but often still don’t have one. Perfect for freelance devs looking for high-impact clients.',
         content: `
   ## 🧭 Overview
   
@@ -5320,8 +5230,7 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         id: 27,
         lang: 'en',
         title: 'Local Businesses in Annaba That Desperately Need a Website',
-        summary:
-            'A breakdown of which businesses in Annaba, Algeria still lack websites and why it’s a huge opportunity for web developers.',
+        summary: 'A breakdown of which businesses in Annaba, Algeria still lack websites and why it’s a huge opportunity for web developers.',
         date: '2027-07-31',
         tags: ['algeria', 'business', 'annaba', 'websites', 'opportunity'],
         slug: 'annaba-businesses-need-websites',
@@ -5331,10 +5240,8 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         published: true,
         category: 'Freelancing',
         updatedAt: '2027-07-31',
-        metaDescription:
-            'Explore the sectors in Annaba, Algeria where small businesses still lack websites from computer shops to cafés and how you can target them as a web developer.',
-        excerpt:
-            "Web developers in Algeria especially in Annaba are sitting on a goldmine. These business sectors need websites, and fast. Here's your list of who to target and why.",
+        metaDescription: 'Explore the sectors in Annaba, Algeria where small businesses still lack websites from computer shops to cafés and how you can target them as a web developer.',
+        excerpt: "Web developers in Algeria especially in Annaba are sitting on a goldmine. These business sectors need websites, and fast. Here's your list of who to target and why.",
         content: `
   ## 🔍 Businesses in Annaba That Still Need a Website
   
@@ -5409,8 +5316,7 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         id: 28,
         lang: 'en',
         title: 'Which Businesses in Algeria Still Need a Website?',
-        summary:
-            "Thousands of Algerian businesses still operate without a proper website. Here's where the biggest opportunities are for developers.",
+        summary: "Thousands of Algerian businesses still operate without a proper website. Here's where the biggest opportunities are for developers.",
         date: '2027-07-31',
         tags: ['algeria', 'business', 'webdev', 'opportunity', 'freelancing'],
         slug: 'algeria-businesses-need-websites',
@@ -5420,10 +5326,8 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         published: true,
         category: 'Freelancing',
         updatedAt: '2027-07-31',
-        metaDescription:
-            'Algeria is full of local businesses that lack proper websites. Discover which sectors are most in need and how web developers can tap into them.',
-        excerpt:
-            'From insurance agencies to artisans and freelancers many Algerian businesses still have no website. Here’s a focused breakdown of who to target and why it’s worth it.',
+        metaDescription: 'Algeria is full of local businesses that lack proper websites. Discover which sectors are most in need and how web developers can tap into them.',
+        excerpt: 'From insurance agencies to artisans and freelancers many Algerian businesses still have no website. Here’s a focused breakdown of who to target and why it’s worth it.',
         content: `
   ## 🇩🇿 What Kind of Businesses in Algeria Still Need a Website?
   
@@ -5521,8 +5425,7 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         id: 28,
         lang: 'ar',
         title: 'شكون المحلات في الجزائر اللي مازال ماعندهومش موقع ويب؟',
-        summary:
-            'آلاف المحلات الجزائرية مازالو يخدمو بلا مواقع ويب. هنا تلقى القطاعات اللي فيها أكبر فرص للمطورين.',
+        summary: 'آلاف المحلات الجزائرية مازالو يخدمو بلا مواقع ويب. هنا تلقى القطاعات اللي فيها أكبر فرص للمطورين.',
         date: '2027-07-31',
         tags: ['الجزائر', 'أعمال', 'مطورين', 'فرصة', 'فريلانس'],
         slug: 'algeria-businesses-need-websites-ar',
@@ -5532,10 +5435,8 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         published: true,
         category: 'Freelancing',
         updatedAt: '2027-07-31',
-        metaDescription:
-            'الجزائر مازال فيها بزاف من المحلات بلا مواقع. إكتشف القطاعات اللي فيها الطلب كبير، وكيفاش كمطور تقدر تستغل الفرصة.',
-        excerpt:
-            'من وكالات التأمين للحرفيين والفريلانسرز بزاف من المحلات في الجزائر مازال ماعندهمش موقع. هاك التفاصيل: شكون تستهدف، وعلاش هذي فرصة كبيرة.',
+        metaDescription: 'الجزائر مازال فيها بزاف من المحلات بلا مواقع. إكتشف القطاعات اللي فيها الطلب كبير، وكيفاش كمطور تقدر تستغل الفرصة.',
+        excerpt: 'من وكالات التأمين للحرفيين والفريلانسرز بزاف من المحلات في الجزائر مازال ماعندهمش موقع. هاك التفاصيل: شكون تستهدف، وعلاش هذي فرصة كبيرة.',
         content: `
   ## 🇩🇿 شكون المحلات في الجزائر اللي مازال ما عندهمش موقع؟
   
@@ -5633,8 +5534,7 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         id: 27,
         lang: 'ar',
         title: 'شكون المحلات في عنابة اللي مازال ماعندهومش موقع ويب؟',
-        summary:
-            'تفصيل على المحلات في عنابة، الجزائر، اللي مازال ماعندهومش مواقع ويب وعلاش هاذي فرصة كبيرة للمطورين.',
+        summary: 'تفصيل على المحلات في عنابة، الجزائر، اللي مازال ماعندهومش مواقع ويب وعلاش هاذي فرصة كبيرة للمطورين.',
         date: '2027-07-31',
         tags: ['الجزائر', 'أعمال', 'عنابة', 'مواقع', 'فرصة'],
         slug: 'annaba-businesses-need-websites-ar',
@@ -5644,10 +5544,8 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         published: true,
         category: 'Freelancing',
         updatedAt: '2027-07-31',
-        metaDescription:
-            'إكتشف القطاعات في عنابة وين المحلات الصغار مازال ماعندهومش مواقع من محلات إلكترونيات حتى الكافيهات وكيفاش تستهدفهم كمطور ويب.',
-        excerpt:
-            'مطورين الويب في الجزائر، خصوصاً في عنابة، راهي قدامهم منجم ذهب. هاذي القطاعات تحتاج مواقع، وبالسرعة. شوف معايا شكون تستهدف وعلاش.',
+        metaDescription: 'إكتشف القطاعات في عنابة وين المحلات الصغار مازال ماعندهومش مواقع من محلات إلكترونيات حتى الكافيهات وكيفاش تستهدفهم كمطور ويب.',
+        excerpt: 'مطورين الويب في الجزائر، خصوصاً في عنابة، راهي قدامهم منجم ذهب. هاذي القطاعات تحتاج مواقع، وبالسرعة. شوف معايا شكون تستهدف وعلاش.',
         content: `
   ## 🔍 محلات في عنابة مازال ماعندهومش موقع
   
@@ -5723,8 +5621,7 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         id: 29,
         lang: 'en',
         title: 'Top 7 Developer Tools Used in 2025',
-        summary:
-            'A practical breakdown of the most used developer tools in 2025 from coding editors and API testers to design and deployment tools.',
+        summary: 'A practical breakdown of the most used developer tools in 2025 from coding editors and API testers to design and deployment tools.',
         date: '2025-08-02',
         tags: ['developer tools', '2025', 'programming', 'tech', 'software'],
         slug: 'top-developer-tools-2025',
@@ -5734,10 +5631,8 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         published: true,
         category: 'Tech',
         updatedAt: '2025-08-02',
-        metaDescription:
-            'Check out the 7 most popular tools developers are using in 2025, including VS Code, GitHub, Docker, and more. Stay updated with the modern dev stack.',
-        excerpt:
-            "Whether you're coding, testing APIs, or managing containers, these are the must-have tools developers rely on in 2025. Here's what you should be using.",
+        metaDescription: 'Check out the 7 most popular tools developers are using in 2025, including VS Code, GitHub, Docker, and more. Stay updated with the modern dev stack.',
+        excerpt: "Whether you're coding, testing APIs, or managing containers, these are the must-have tools developers rely on in 2025. Here's what you should be using.",
         content: `
   ## 🚀 Top 7 Developer Tools in 2025
   
@@ -5809,8 +5704,7 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         id: 30,
         lang: 'en',
         title: 'Most In-Demand Landing Page Types in 2025 (Global & Algeria)',
-        summary:
-            'A practical look at the landing page types businesses are actively investing in worldwide and in Algeria. Use this insight to target the right clients.',
+        summary: 'A practical look at the landing page types businesses are actively investing in worldwide and in Algeria. Use this insight to target the right clients.',
         date: '2027-08-05',
         tags: [
             'landing pages',
@@ -5826,10 +5720,8 @@ Visit: [mostefa-boudjema.vercel.app/blog](https://mostefa-boudjema.vercel.app/bl
         published: true,
         category: 'Web Design',
         updatedAt: '2027-08-05',
-        metaDescription:
-            'Explore the most requested landing page types in 2025 globally and in Algeria. Know what clients are looking for and how to pitch effectively.',
-        excerpt:
-            'Whether you’re building pages for SaaS startups or local Algerian clinics, these are the landing pages businesses are paying for in 2025. Here’s the list.',
+        metaDescription: 'Explore the most requested landing page types in 2025 globally and in Algeria. Know what clients are looking for and how to pitch effectively.',
+        excerpt: 'Whether you’re building pages for SaaS startups or local Algerian clinics, these are the landing pages businesses are paying for in 2025. Here’s the list.',
         content: `
 ## 🌟 Most In-Demand Landing Pages in 2025
 
@@ -5986,8 +5878,7 @@ Need help building reusable landing page templates for these niches? Let's build
         id: 31,
         lang: 'ar',
         title: 'كيفاش تعرض خدماتك في تطوير المواقع وجه لوجه (دليل 2025)',
-        summary:
-            'واش هي أفضل طريقة تهدر مع الناس وتعرض عليهم خدمة إنشاء موقع؟ هاد الدليل يعلمك كيفاش تقنع الزبون وجه لوجه وتخرج بخدمة.',
+        summary: 'واش هي أفضل طريقة تهدر مع الناس وتعرض عليهم خدمة إنشاء موقع؟ هاد الدليل يعلمك كيفاش تقنع الزبون وجه لوجه وتخرج بخدمة.',
         date: '2027-08-05',
         tags: ['فريلانس', 'خدمة المواقع', 'الجزائر', 'كيف تبيع', 'مطوّر ويب'],
         slug: 'web-dev-pitch-2025-dz',
@@ -5997,10 +5888,8 @@ Need help building reusable landing page templates for these niches? Let's build
         published: true,
         category: 'Freelancing',
         updatedAt: '2027-08-05',
-        metaDescription:
-            'حاب تزيد عدد الزبائن وتخدم أكثر كمطوّر ويب؟ هاك طريقة مجرّبة وفعالة كيفاش تعرض خدمتك للناس وجه لوجه وتخليهم مهتمّين.',
-        excerpt:
-            'ما تحتاجش إشهار فايسبوك ولا موقع ضخم باش تجيب الزبائن. خذ تليفونك، خدم شوية كروت، وروح دق على البيبان. هكا تبدأ.',
+        metaDescription: 'حاب تزيد عدد الزبائن وتخدم أكثر كمطوّر ويب؟ هاك طريقة مجرّبة وفعالة كيفاش تعرض خدمتك للناس وجه لوجه وتخليهم مهتمّين.',
+        excerpt: 'ما تحتاجش إشهار فايسبوك ولا موقع ضخم باش تجيب الزبائن. خذ تليفونك، خدم شوية كروت، وروح دق على البيبان. هكا تبدأ.',
         content: `
 ## 🚪 كيفاش تعرض خدمة تطوير المواقع وجه لوجه في 2025
 
@@ -6093,8 +5982,7 @@ Need help building reusable landing page templates for these niches? Let's build
         id: 32,
         lang: 'en',
         title: 'Jobs That Need a Website in 2025',
-        summary:
-            'From freelancers to local clinics, here’s a breakdown of professions where having a website is no longer optional but essential for growth.',
+        summary: 'From freelancers to local clinics, here’s a breakdown of professions where having a website is no longer optional but essential for growth.',
         date: '2025-08-28',
         tags: ['websites', 'freelance', 'algeria', 'jobs', 'small business'],
         slug: 'jobs-that-need-website-2025',
@@ -6104,10 +5992,8 @@ Need help building reusable landing page templates for these niches? Let's build
         published: true,
         category: 'Web Design',
         updatedAt: '2025-08-28',
-        metaDescription:
-            'Discover the jobs and professions that absolutely require a website in 2025 globally and in Algeria. Target the right clients by knowing who needs you most.',
-        excerpt:
-            'Whether it’s a doctor, a freelancer, or a local shop owner, some jobs simply can’t thrive without a website. Here’s the list of professions where websites make the biggest impact in 2025.',
+        metaDescription: 'Discover the jobs and professions that absolutely require a website in 2025 globally and in Algeria. Target the right clients by knowing who needs you most.',
+        excerpt: 'Whether it’s a doctor, a freelancer, or a local shop owner, some jobs simply can’t thrive without a website. Here’s the list of professions where websites make the biggest impact in 2025.',
         content: `
 ## 🌐 Why Certain Jobs Need a Website
 
@@ -6256,8 +6142,7 @@ Bottom line: If the profession depends on trust, credibility, or lead generation
         id: 32,
         lang: 'ar',
         title: 'الوظائف التي تحتاج موقع إلكتروني في 2025',
-        summary:
-            'من المستقلين إلى العيادات المحلية، هذه نظرة عملية على المهن التي أصبح وجود موقع إلكتروني فيها ضرورة للنمو.',
+        summary: 'من المستقلين إلى العيادات المحلية، هذه نظرة عملية على المهن التي أصبح وجود موقع إلكتروني فيها ضرورة للنمو.',
         date: '2025-08-28',
         tags: [
             'مواقع إلكترونية',
@@ -6273,10 +6158,8 @@ Bottom line: If the profession depends on trust, credibility, or lead generation
         published: true,
         category: 'تصميم مواقع',
         updatedAt: '2025-08-28',
-        metaDescription:
-            'اكتشف الوظائف والمهن التي تحتاج فعليًا إلى موقع إلكتروني في 2025، سواء عالميًا أو في الجزائر. استهدف العملاء الصح عبر معرفة من يحتاجك أكثر.',
-        excerpt:
-            'سواء طبيب، فريلانسير أو صاحب متجر محلي، هناك مهن لا يمكنها النجاح بدون موقع إلكتروني. هذه قائمة بالوظائف الأكثر حاجة لمواقع في 2025.',
+        metaDescription: 'اكتشف الوظائف والمهن التي تحتاج فعليًا إلى موقع إلكتروني في 2025، سواء عالميًا أو في الجزائر. استهدف العملاء الصح عبر معرفة من يحتاجك أكثر.',
+        excerpt: 'سواء طبيب، فريلانسير أو صاحب متجر محلي، هناك مهن لا يمكنها النجاح بدون موقع إلكتروني. هذه قائمة بالوظائف الأكثر حاجة لمواقع في 2025.',
         content: `
 ## 🌐 لماذا بعض المهن تحتاج موقع؟
 
@@ -6425,8 +6308,7 @@ Bottom line: If the profession depends on trust, credibility, or lead generation
         id: 33,
         lang: 'en',
         title: 'How Modern Clinic Management Systems Are Built in 2026',
-        summary:
-            'A practical look at the architecture, features, and technologies behind modern clinic management platforms.',
+        summary: 'A practical look at the architecture, features, and technologies behind modern clinic management platforms.',
         date: '2025-09-02',
         tags: [
             'Laravel',
@@ -6442,10 +6324,8 @@ Bottom line: If the profession depends on trust, credibility, or lead generation
         published: true,
         category: 'System Development',
         updatedAt: '2026-05-07',
-        metaDescription:
-            'Explore how modern clinic management systems are built in 2026 using Laravel, Nuxt, and scalable healthcare-focused architecture.',
-        excerpt:
-            'Clinic management systems are no longer simple CRUD apps. Here’s what a modern medical platform looks like in 2026.',
+        metaDescription: 'Explore how modern clinic management systems are built in 2026 using Laravel, Nuxt, and scalable healthcare-focused architecture.',
+        excerpt: 'Clinic management systems are no longer simple CRUD apps. Here’s what a modern medical platform looks like in 2026.',
         content: `
 ## 🩺 Why Clinics Need Modern Systems
 
@@ -6583,8 +6463,7 @@ With technologies like Laravel and Nuxt, developers can build robust healthcare 
         id: 33,
         lang: 'ar',
         title: 'كيف تبني نظام إدارة عيادة حديث في 2026',
-        summary:
-            'نظرة عملية على أهم المكونات التي يحتاجها أي نظام طبي حديث لإدارة المرضى، المواعيد، والفواتير بكفاءة.',
+        summary: 'نظرة عملية على أهم المكونات التي يحتاجها أي نظام طبي حديث لإدارة المرضى، المواعيد، والفواتير بكفاءة.',
         date: '2025-09-02',
         tags: ['Laravel', 'Nuxt', 'أنظمة طبية', 'إدارة عيادات', 'تطوير ويب'],
         slug: 'modern-clinic-management-system-2026-ar',
@@ -6594,10 +6473,8 @@ With technologies like Laravel and Nuxt, developers can build robust healthcare 
         published: true,
         category: 'تطوير الأنظمة',
         updatedAt: '2026-05-07',
-        metaDescription:
-            'تعرف على المكونات الأساسية لبناء نظام إدارة عيادات حديث باستخدام Laravel و Nuxt، مع إدارة المرضى، المواعيد، والوصفات الطبية.',
-        excerpt:
-            'أنظمة إدارة العيادات لم تعد مجرد CRUD بسيط. هذه نظرة على كيف يتم بناء منصة طبية حديثة وقابلة للتوسع في 2026.',
+        metaDescription: 'تعرف على المكونات الأساسية لبناء نظام إدارة عيادات حديث باستخدام Laravel و Nuxt، مع إدارة المرضى، المواعيد، والوصفات الطبية.',
+        excerpt: 'أنظمة إدارة العيادات لم تعد مجرد CRUD بسيط. هذه نظرة على كيف يتم بناء منصة طبية حديثة وقابلة للتوسع في 2026.',
         content: `
 ## 🩺 لماذا تحتاج العيادات إلى أنظمة حديثة؟
 
@@ -6732,8 +6609,7 @@ With technologies like Laravel and Nuxt, developers can build robust healthcare 
         id: 34,
         lang: 'en',
         title: 'How to Find Freelance Clients on LinkedIn as a Laravel Developer',
-        summary:
-            'A straight-to-the-point guide for Laravel developers to land freelance work using LinkedIn covering profile optimization, networking, content strategy, and outreach.',
+        summary: 'A straight-to-the-point guide for Laravel developers to land freelance work using LinkedIn covering profile optimization, networking, content strategy, and outreach.',
         date: '2025-09-17',
         tags: [
             'freelance',
@@ -6749,10 +6625,8 @@ With technologies like Laravel and Nuxt, developers can build robust healthcare 
         published: true,
         category: 'Freelancing',
         updatedAt: '2025-09-17',
-        metaDescription:
-            'Practical steps for Laravel developers to get freelance clients on LinkedIn: optimize your profile, grow your network, post valuable content, and reach out effectively.',
-        excerpt:
-            'Want freelance Laravel projects? Here’s a pragmatic LinkedIn playbook to attract and convert clients from sharpening your profile to sending smart outreach messages.',
+        metaDescription: 'Practical steps for Laravel developers to get freelance clients on LinkedIn: optimize your profile, grow your network, post valuable content, and reach out effectively.',
+        excerpt: 'Want freelance Laravel projects? Here’s a pragmatic LinkedIn playbook to attract and convert clients from sharpening your profile to sending smart outreach messages.',
         content: `
 ## 🚀 Overview
 
@@ -6829,8 +6703,7 @@ Do this consistently, and projects will start finding you.
         id: 35,
         lang: 'en',
         title: 'How to Set Up Docker for a Laravel Project (Apache & MySQL)',
-        summary:
-            'Step-by-step guide to containerize a Laravel app with Docker using Apache and MySQL. Covers Dockerfile creation, docker-compose setup, environment configuration, and common fixes.',
+        summary: 'Step-by-step guide to containerize a Laravel app with Docker using Apache and MySQL. Covers Dockerfile creation, docker-compose setup, environment configuration, and common fixes.',
         date: '2025-09-26',
         tags: ['laravel', 'docker', 'apache', 'mysql', 'devops'],
         slug: 'docker-setup-laravel-apache-mysql',
@@ -6840,10 +6713,8 @@ Do this consistently, and projects will start finding you.
         published: true,
         category: 'Web Development',
         updatedAt: '2027-09-26',
-        metaDescription:
-            'Learn how to run Laravel inside Docker with Apache and MySQL. This practical guide shows you how to write the Dockerfile, configure docker-compose, set environment variables, and troubleshoot common errors.',
-        excerpt:
-            'A clear, no-fluff tutorial on Dockerizing Laravel with Apache and MySQL. From Dockerfile to docker-compose and database configuration, this guide gets your app running in containers fast.',
+        metaDescription: 'Learn how to run Laravel inside Docker with Apache and MySQL. This practical guide shows you how to write the Dockerfile, configure docker-compose, set environment variables, and troubleshoot common errors.',
+        excerpt: 'A clear, no-fluff tutorial on Dockerizing Laravel with Apache and MySQL. From Dockerfile to docker-compose and database configuration, this guide gets your app running in containers fast.',
         content: `
 ## 🚀 Overview
 
@@ -6983,8 +6854,7 @@ You now have a fully Dockerized Laravel app running Apache & MySQL ready for loc
         id: 36,
         lang: 'ar',
         title: 'الدليل الشامل للمبتدئين على لينكدإن في 2026',
-        summary:
-            'خطة عملية لبناء حضور قوي على لينكدإن خطوة بخطوة، من الصفر إلى جذب العملاء والفرص المهنية بشكل مستمر.',
+        summary: 'خطة عملية لبناء حضور قوي على لينكدإن خطوة بخطوة، من الصفر إلى جذب العملاء والفرص المهنية بشكل مستمر.',
         date: '2026-05-05',
         tags: [
             'لينكدإن',
@@ -7000,10 +6870,8 @@ You now have a fully Dockerized Laravel app running Apache & MySQL ready for loc
         published: true,
         category: 'التسويق الشخصي',
         updatedAt: '2026-05-05',
-        metaDescription:
-            'تعلم كيف تبني حساب لينكدإن قوي في 2026 عبر استراتيجية مجربة للنشر، التعليقات، بناء العلاقات وتحويل المتابعين إلى عملاء.',
-        excerpt:
-            'إذا كنت تريد استخدام لينكدإن لجذب فرص عمل أو عملاء حقيقيين، فهذا الدليل العملي يشرح لك ما يجب فعله يوميًا وأسبوعيًا لتحقيق نتائج فعلية.',
+        metaDescription: 'تعلم كيف تبني حساب لينكدإن قوي في 2026 عبر استراتيجية مجربة للنشر، التعليقات، بناء العلاقات وتحويل المتابعين إلى عملاء.',
+        excerpt: 'إذا كنت تريد استخدام لينكدإن لجذب فرص عمل أو عملاء حقيقيين، فهذا الدليل العملي يشرح لك ما يجب فعله يوميًا وأسبوعيًا لتحقيق نتائج فعلية.',
         content: `
 
 ## 🚀 لماذا لينكدإن مهم اليوم؟
@@ -7160,8 +7028,7 @@ You now have a fully Dockerized Laravel app running Apache & MySQL ready for loc
         id: 37,
         lang: 'en',
         title: 'Which LinkedIn Posts Web Developers Should Target for Profile Views & Engagement',
-        summary:
-            'A practical breakdown of the types of LinkedIn posts web developers should comment on to increase visibility, engagement, and profile clicks.',
+        summary: 'A practical breakdown of the types of LinkedIn posts web developers should comment on to increase visibility, engagement, and profile clicks.',
         date: '2026-05-06',
         tags: [
             'LinkedIn',
@@ -7177,10 +7044,8 @@ You now have a fully Dockerized Laravel app running Apache & MySQL ready for loc
         published: true,
         category: 'Career Growth',
         updatedAt: '2026-05-06',
-        metaDescription:
-            'Discover the exact types of LinkedIn posts web developers should target to boost profile views, attract recruiters, and increase engagement in 2026.',
-        excerpt:
-            'If you’re a web developer, commenting randomly on LinkedIn won’t help. Here are the exact post types that actually drive profile views and engagement.',
+        metaDescription: 'Discover the exact types of LinkedIn posts web developers should target to boost profile views, attract recruiters, and increase engagement in 2026.',
+        excerpt: 'If you’re a web developer, commenting randomly on LinkedIn won’t help. Here are the exact post types that actually drive profile views and engagement.',
         content: `
 ## 🚀 Why targeting matters on LinkedIn
 
@@ -7305,6 +7170,2637 @@ That’s where:
 
 `,
     },
+    {
+        id: 38,
+        lang: 'ar',
+        title: 'Laravel Rust و Laravel Go: كل ما أُعلن عنه وماذا يعني لمطوري PHP',
+        summary: 'ملخص واضح لإعلان Laravel عن إطاري عمل جديدين بلغتي Rust و Go، وتوسّع Laravel Cloud، وما الذي يتغيّر (وما الذي لا يتغيّر) لمطوري Laravel PHP.',
+        date: '2026-12-08',
+        tags: [
+            'Laravel',
+            'Laravel Rust',
+            'Laravel Go',
+            'PHP',
+            'أخبار التقنية',
+        ],
+        slug: 'laravel-rust-and-laravel-go-announcement-ar',
+        author: authorMostefaBoudjema,
+        coverImage: cover38,
+        readingTime: '5 دقائق قراءة',
+        published: true,
+        category: 'تطوير الويب',
+        updatedAt: '2026-12-08',
+        metaDescription: 'تعرف على إعلان Laravel Rust و Laravel Go بنسخة بيتا، وتوسّع Laravel Cloud لدعم Rails وDjango وGo وRust، وماذا يعني ذلك لمطوري Laravel PHP.',
+        excerpt: 'في أيام قليلة أعلنت Laravel عن إطاري عمل جديدين خارج PHP. إليك الخلاصة السريعة: ما هما، وما الجديد في Laravel Cloud، وهل يجب أن تقلق إن كنت تعمل بـ PHP؟',
+        content: `
+
+## 🚀 ماذا حدث بالضبط؟
+
+في بداية ديسمبر 2026 أعلنت Laravel عن خطوة كبيرة: الخروج من عالم PHP.
+
+✅ **Laravel Rust:** إطار عمل مفتوح المصدر بلغة Rust، متاح الآن بنسخة **بيتا**.
+✅ **Laravel Go:** إطار عمل كامل (Full-Stack) بلغة Go، صدرت أول نسخة بيتا منه بعد Laravel Rust بيوم واحد.
+✅ **Laravel Cloud:** أصبحت تشغّل تطبيقات Rails وDjango وGo وRust، بالإضافة إلى Laravel وSymfony وNode وغيرها.
+
+---
+
+## 🦀 ما هو Laravel Rust؟
+
+هو إطار عمل يقدّم لمطوري Rust نفس تجربة "البطاريات المرفقة" التي اعتاد عليها مطورو Laravel: بدل أن تقضي أولى ساعات المشروع في ربط الـ Router والـ ORM والـ Queue والمصادقة، تبدأ مباشرة في بناء الميزة الأولى.
+
+📌 تقول Laravel إنه صُمّم من الصفر ولم يُنقل سطرًا بسطر من Laravel PHP، وإنه ينتج **ملفًا تنفيذيًا واحدًا** يعمل بدون مفسّر (Interpreter) وبدون دورة إقلاع.
+
+---
+
+## 🐹 ما هو Laravel Go؟
+
+إطار عمل مبني مباشرة على مكتبة net/http القياسية في Go وعلى الـ goroutines، **بدون أي إطار ويب خارجي** تحته. يتضمن:
+
+- التوجيه (Routing) والـ Middleware
+- الجلسات والمصادقة
+- نماذج قاعدة البيانات
+- الطوابير والبريد
+- سير العمل (Workflows)
+- أدوات الاختبار
+
+ويدعم Inertia.js مع React وVue وSvelte.
+
+---
+
+## ☁️ ما الجديد في Laravel Cloud؟
+
+تقول Laravel إن الفرق اليوم تخلط بين أكثر من إطار عمل في المنتج الواحد، لذلك أصبحت المنصة تكتشف إطار عملك تلقائيًا بعد رفع المستودع وتملأ أوامر البناء والتشغيل. كما أُضيف خادم **Cloud MCP** يسمح لوكلاء البرمجة بإدارة تطبيقاتك ونشراتك.
+
+---
+
+## 🐘 وماذا عن Laravel PHP؟
+
+🔴 **لا شيء يتغيّر.** Laravel PHP يبقى مدعومًا بالكامل، وحصل في نفس الإعلان على أداتين مفتوحتي المصدر للعمل مع وكلاء الذكاء الاصطناعي: Agent Kit وConverse.
+
+---
+
+## ⚠️ تنبيه مهم
+
+كلا الإطارين في **مرحلة بيتا**. توقّع حوافّ خشنة وتغييرات كاسرة قبل الإصدار 1.0. جرّبهما في مشاريع تجريبية أولًا.
+
+---
+
+## 📚 المصادر
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- laravel.com/blog/introducing-laravel-for-go
+- laravel.com/go
+`,
+    },
+    {
+        id: 39,
+        lang: 'ar',
+        title: 'Laravel Rust أم Laravel Go: أيهما تتعلم أولًا؟',
+        summary: 'مقارنة عملية بين إطاري Laravel الجديدين من حيث الفلسفة والصيغة وسرعة التعلم، مع توصية حسب خلفيتك كمطور.',
+        date: '2026-12-09',
+        tags: [
+            'Laravel Rust',
+            'Laravel Go',
+            'Rust',
+            'Go',
+            'مقارنة',
+        ],
+        slug: 'laravel-rust-vs-laravel-go-which-to-learn-ar',
+        author: authorMostefaBoudjema,
+        coverImage: cover39,
+        readingTime: '6 دقائق قراءة',
+        published: true,
+        category: 'تطوير الويب',
+        updatedAt: '2026-12-09',
+        metaDescription: 'مقارنة بين Laravel Rust وLaravel Go: الفلسفة، الصيغة، منحنى التعلم، ومتى تختار كل واحد منهما كمطور Laravel PHP.',
+        excerpt: 'إطاران جديدان من Laravel وسؤال واحد: أيهما أبدأ به؟ نقارن بينهما بهدوء ونعطيك إطارًا للقرار.',
+        content: `
+
+## 🤔 لماذا إطاران وليس واحدًا؟
+
+أوضح Taylor Otwell أن Go وRust يقدّمان قفزة كبيرة في الأداء مقارنة بـ Laravel PHP، لكن كل لغة لها شخصية مختلفة، ولذلك جاء Laravel Go بتوازن مختلف عن Laravel Rust.
+
+---
+
+## ⚖️ المقارنة السريعة
+
+| الجانب | Laravel Rust | Laravel Go |
+|--------|--------------|------------|
+| الحالة | بيتا، مفتوح المصدر | بيتا |
+| الفلسفة | تصميم من الصفر، مع قدر من "السحر" في الصيغة | Go اصطلاحي 100% دون محاولة تحويلها إلى شيء آخر |
+| الأساس | ملف تنفيذي واحد بلا مفسّر | مكتبة net/http القياسية وgoroutines |
+| التعلم | منحنى أصعب (الملكية والاستعارة) | منحنى أسهل وصيغة بسيطة |
+| زمن البناء | أطول عادة | سريع |
+
+📌 تصف Laravel الفرق بأن Go تتنازل عن جزء من "سحر" Rust مقابل سرعة تجميع عالية واستهلاك أقل للمساحة وصيغة بسيطة.
+
+---
+
+## 🧭 متى تختار Laravel Go؟
+
+✅ تريد الوصول لتطبيق يعمل بسرعة
+✅ فريقك متنوع ولا يملك خبرة Rust
+✅ تبني تطبيقًا مع واجهة Vue أو React عبر Inertia
+✅ تفضّل صيغة مباشرة يسهل قراءتها
+
+## 🧭 متى تختار Laravel Rust؟
+
+✅ تريد ضمانات أكثر وقت التجميع
+✅ لديك خبرة أو رغبة حقيقية في تعلم Rust
+✅ تبني خدمة حساسة للأداء والموثوقية
+
+---
+
+## 💡 توصيتي كمطور Laravel PHP
+
+هذا رأي شخصي وليس معلومة رسمية: إن كنت قادمًا من PHP فابدأ بـ **Laravel Go**. الصيغة أبسط، وزمن الدخول إلى أول تطبيق أقصر، وستتعلم المفاهيم نفسها (التوجيه، النماذج، الطوابير) بسرعة أكبر. اترك Rust لمرحلة لاحقة عندما تحتاج فعلًا لما تقدمه.
+
+---
+
+## ⚠️ تذكير
+
+الإطاران في مرحلة بيتا. لا تبنِ عليهما نظام إنتاج حساسًا قبل أن تختبرهما جيدًا.
+
+## 📚 المصادر
+
+- laravel.com/blog/introducing-laravel-for-go
+- laravel.com/rust
+`,
+    },
+    {
+        id: 40,
+        lang: 'ar',
+        title: 'هل مات Laravel PHP؟ لماذا الإجابة هي لا',
+        summary: 'مع إطلاق Laravel Rust وLaravel Go ظهر قلق كبير عند مطوري PHP. نفكّك المخاوف ونوضّح ما قالته Laravel فعلًا.',
+        date: '2026-12-10',
+        tags: [
+            'Laravel',
+            'PHP',
+            'مستقبل PHP',
+            'Laravel Rust',
+            'Laravel Go',
+        ],
+        slug: 'is-laravel-php-dead-ar',
+        author: authorMostefaBoudjema,
+        coverImage: cover40,
+        readingTime: '5 دقائق قراءة',
+        published: true,
+        category: 'تطوير الويب',
+        updatedAt: '2026-12-10',
+        metaDescription: 'هل ينتهي Laravel PHP بعد إطلاق Laravel Rust وLaravel Go؟ نوضح الحقائق، وما قالته Laravel، وكيف تحمي مسارك المهني كمطور.',
+        excerpt: 'عنوان الأخبار يوحي بأن Laravel تترك PHP. الحقيقة أبسط من ذلك. هذا ما يجب أن تعرفه قبل أن تقلق.',
+        content: `
+
+## 😨 المخاوف الشائعة
+
+بعد إعلان Laravel Rust وLaravel Go بدأ السؤال ينتشر بين المطورين: هل سيُهمَل PHP؟ هل أتعلم لغة جديدة الآن؟
+
+دعنا نفصل بين الانطباع والمعلومة.
+
+---
+
+## ✅ ما قالته Laravel صراحة
+
+📌 **Laravel PHP مدعوم ومُصان بالكامل.** وفي نفس يوم الإعلان حصل على أداتين مفتوحتي المصدر هما Agent Kit وConverse لتشغيل وكلاء الذكاء الاصطناعي.
+
+📌 فكرة الإعلان أن فرقًا كثيرة، ومنها فرق Laravel نفسها وعملاؤها، تكتب Go وRust بجانب PHP، والهدف هو نقل **نفس الفلسفة** إلى هذه اللغات، وليس استبدال PHP.
+
+---
+
+## 🧠 لماذا ما زال PHP منطقيًا؟
+
+- أغلب التطبيقات (لوحات تحكم، أنظمة إدارة، APIs عادية) لا تحتاج إلى أداء مضاعف
+- منظومة Laravel الحالية ناضجة: Filament، Livewire، Inertia، والحزم الجاهزة
+- سرعة التطوير في PHP عالية جدًا لمشاريع العملاء
+
+---
+
+## 📈 أين يفيدك التوسّع؟
+
+ظهور Go وRust داخل عائلة Laravel يعني أنك تستطيع في مشروع واحد أن تحتفظ بـ PHP للجزء الإداري، وتستخدم لغة أسرع للأجزاء الحساسة. والمفاهيم التي تعرفها (التوجيه، الـ Middleware، النماذج، الطوابير) ستبدو مألوفة.
+
+---
+
+## 🎯 ماذا تفعل الآن؟
+
+1. استمر في PHP، فلا يوجد ما يستدعي الاستعجال
+2. جرّب Laravel Go في مشروع جانبي لتكوين رأي شخصي
+3. تعلّم أساسيات Go كاستثمار منخفض التكلفة
+
+---
+
+## ✅ الخلاصة
+
+الإعلان **توسيع** لعائلة Laravel وليس نهاية لـ PHP. اسأل نفسك بدل ذلك: ما المشروع الذي يستفيد فعلًا من لغة أسرع؟
+
+## 📚 المصادر
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+`,
+    },
+    {
+        id: 41,
+        lang: 'ar',
+        title: 'قراءة أرقام Laravel Rust بدون مبالغة: ماذا تعني فعلًا؟',
+        summary: 'نحلّل أرقام الأداء المعلنة لـ Laravel Rust مقارنة بـ Rocket وBeego وRails وDjango وLaravel PHP، ونوضّح حدود هذه الأرقام.',
+        date: '2026-12-11',
+        tags: [
+            'Laravel Rust',
+            'الأداء',
+            'Benchmarks',
+            'Rust',
+            'PHP',
+        ],
+        slug: 'laravel-rust-benchmarks-explained-ar',
+        author: authorMostefaBoudjema,
+        coverImage: cover41,
+        readingTime: '6 دقائق قراءة',
+        published: true,
+        category: 'تطوير الويب',
+        updatedAt: '2026-12-11',
+        metaDescription: 'تحليل أرقام أداء Laravel Rust: 1,774 طلب في الثانية مقابل Rocket وBeego وRails وDjango، وهل تعني أن تترك PHP؟',
+        excerpt: 'الأرقام لافتة، لكن أي رقم بلا سياق قد يضللك. نشرح كيف تقرأ هذه النتائج وما الأسئلة التي يجب أن تطرحها.',
+        content: `
+
+## 📊 الأرقام المعلنة
+
+بحسب اختبارات أجرتها Laravel نفسها:
+
+| الإطار | اللغة | أقصى طلبات في الثانية | زمن الاستيقاظ بعد التوقف (ms) |
+|--------|-------|------------------------|-------------------------------|
+| Laravel Rust | Rust | 1,774 | 154 |
+| Rocket | Rust | 1,623 | 156 |
+| Beego | Go | 1,596 | 154 |
+| Rails | Ruby | 253 | 259 |
+| Django | Python | 183 | 350 |
+
+وتقول Laravel أيضًا إن Laravel Rust عالج **18 ضعف** أقصى طلبات في الثانية مقارنة بـ Laravel PHP على نفس التطبيق ونفس النسخة.
+
+---
+
+## 🔍 ماذا نفهم من الجدول؟
+
+✅ Laravel Rust يقع في نفس الحي مع أطر Rust وGo الراسخة مثل Rocket وBeego، وليس متفوقًا عليها بفارق ضخم
+✅ الفارق الكبير هو مع Rails وDjango وPHP، أي مع اللغات المفسَّرة
+✅ زمن الاستيقاظ بعد التوقف (Scale to Zero) جيد، وهذا مهم للتطبيقات الصغيرة التي تنام عند غياب الزوار
+
+---
+
+## ⚠️ الأسئلة التي يجب أن تطرحها
+
+🔴 **من أجرى الاختبار؟** هذه أرقام الشركة نفسها، وليست دراسة مستقلة.
+🔴 **ما نوع التطبيق؟** اختبار تطبيق بسيط لا يمثل بالضرورة تطبيقك.
+🔴 **أين عنق الزجاجة عندك؟** في أغلب تطبيقات الأعمال، تكون قاعدة البيانات أو الشبكة هي المشكلة وليست لغة الـ Backend.
+
+---
+
+## 💡 قاعدة عملية
+
+قبل أن تبدّل لغة بسبب الأداء:
+
+1. قِس تطبيقك الحالي وحدد أين يضيع الوقت
+2. حسّن الاستعلامات والكاش أولًا
+3. إن بقيت المشكلة في معالجة الطلبات نفسها، ففكّر في Go أو Rust
+
+---
+
+## ✅ الخلاصة
+
+الأرقام مشجعة وتستحق التجربة، لكنها نقطة بداية للاختبار وليست سببًا كافيًا لإعادة كتابة تطبيق يعمل جيدًا. أعد القياس على تطبيقك أنت.
+
+## 📚 المصادر
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- phparch.com (تغطية الإعلان)
+`,
+    },
+    {
+        id: 42,
+        lang: 'ar',
+        title: 'بناء API مع Laravel Go: الخطوات الأولى والبنية',
+        summary: 'جولة عملية في بنية مشروع Laravel Go وملفات التوجيه (Web وAPI) وأول Routes ومتطلبات التشغيل، لتبدأ API بسرعة.',
+        date: '2026-12-12',
+        tags: [
+            'Laravel Go',
+            'API',
+            'Go',
+            'Routing',
+            'تعليمي',
+        ],
+        slug: 'building-api-with-laravel-go-getting-started-ar',
+        author: authorMostefaBoudjema,
+        coverImage: cover42,
+        readingTime: '7 دقائق قراءة',
+        published: true,
+        category: 'تطوير الويب',
+        updatedAt: '2026-12-12',
+        metaDescription: 'دليل بداية لبناء API مع Laravel Go: المتطلبات، ملفات التوجيه، تعريف Routes، الـ Middleware، وربط قاعدة البيانات.',
+        excerpt: 'كيف تبدو بنية مشروع Laravel Go؟ وأين تضع Routes الخاصة بالـ API؟ هذه نقطة البداية.',
+        content: `
+
+## 🧰 المتطلبات
+
+حسب التوثيق الرسمي تحتاج إلى:
+
+- لغة **Go** بإصدار 1.27 أو أحدث
+- **Node.js** و**Git**
+
+📌 تذكير: Laravel Go في مرحلة بيتا، وقد تحدث تغييرات كاسرة قبل الإصدار 1.0.
+
+---
+
+## 🗂️ ملفات التوجيه
+
+تعيش الـ Routes في دالتين داخل حزمة routes هما **Web** و **API**، ويُمرَّران إلى Laravel من ملف bootstrap/app.go:
+
+\`\`\`go
+package bootstrap
+
+import (
+    laravel "go.laravel.com"
+
+    "app/routes"
+)
+
+func Options() laravel.Options {
+    return laravel.Options{
+        Routes: laravel.Routes{
+            Web:    routes.Web,
+            API:    routes.API,
+            Health: "/up",
+        },
+    }
+}
+\`\`\`
+
+لاحظ المسار Health على /up: نقطة جاهزة لمراقبة الصحة خلف Load Balancer.
+
+---
+
+## 🛣️ تعريف أول Routes
+
+الـ Route يربط مسارًا بدالة معالجة (Handler). المثال التالي من التوثيق (لدالة Web)، والشكل نفسه تتوقعه في دالة API:
+
+\`\`\`go
+func Web(route *routing.Router, cfg *config.Config) {
+    route.Get("/users", users.Index)
+    route.Get("/users/{user}", users.Show)
+    route.Post("/users", users.Store)
+}
+\`\`\`
+
+والـ Handler دالة تستقبل الطلب وتعيد استجابة:
+
+\`\`\`go
+route.Get("/greeting", func(r *web.Request) *web.Response {
+    return web.Text("Hello World")
+})
+\`\`\`
+
+📌 لإرجاع JSON راجع قسم الاستجابات (Responses) في التوثيق للحصول على الدالة المناسبة، فلا أريد أن أخمّن اسمها هنا.
+
+---
+
+## 🛡️ الـ Middleware
+
+يمكنك ربط Middleware بـ Route معيّن، مثل التحقق من توقيع Webhook:
+
+\`\`\`go
+route.Middleware(stripe.VerifySignature{}).Post("/webhooks/stripe", webhooks.Stripe)
+\`\`\`
+
+---
+
+## 🗄️ قاعدة البيانات
+
+يأتي المشروع مضبوطًا افتراضيًا على PostgreSQL، وتستطيع التبديل إلى SQLite أو MySQL باستبدال الـ Driver في bootstrap/app.go واستيراد الحزمة المناسبة (go.laravel.com/db/sqlite أو go.laravel.com/db/mysql).
+
+---
+
+## ✅ التحقق من المدخلات
+
+يصف Laravel Go البيانات القادمة (نماذج وJSON) كـ **Go structs** عادية مع وسوم json ودالة Rules، ويوفّر validation.Sometimes للتمييز بين حقل لم يُرسل وحقل أُرسل بقيمة null في طلبات PATCH.
+
+---
+
+## 🚀 البناء والتشغيل
+
+\`\`\`bash
+npm run build
+go build -o app .
+./app
+\`\`\`
+
+النتيجة ملف تنفيذي واحد جاهز للنشر.
+
+---
+
+## ✅ الخطوة التالية
+
+ابدأ بمورد واحد (مثل users)، واكتب له Index وShow وStore، ثم أضف التحقق والـ Middleware. نصيحتي أن تبني نسخة مصغّرة من API لديك قبل أن تقرر الانتقال.
+
+## 📚 المصادر
+
+- laravel.com/go/docs
+- laravel.com/go/docs/routing
+`,
+    },
+    {
+        id: 43,
+        lang: 'ar',
+        title: 'Laravel Go مع Inertia: واجهات Vue وReact على Backend بلغة Go',
+        summary: 'كيف يدعم Laravel Go مكتبة Inertia مع React وVue وSvelte، وما الإعداد الافتراضي، وكيف تعمل مع SSR.',
+        date: '2026-12-13',
+        tags: [
+            'Laravel Go',
+            'Inertia',
+            'Vue',
+            'React',
+            'Full-Stack',
+        ],
+        slug: 'laravel-go-inertia-vue-react-ar',
+        author: authorMostefaBoudjema,
+        coverImage: cover43,
+        readingTime: '6 دقائق قراءة',
+        published: true,
+        category: 'تطوير الويب',
+        updatedAt: '2026-12-13',
+        metaDescription: 'تعلم كيف يعمل Laravel Go مع Inertia وReact وVue: الإعداد الافتراضي، تعريف صفحات Inertia في Routes، والتصيير من جهة الخادم SSR.',
+        excerpt: 'تريد واجهة Vue أو React حديثة دون أن تبني API منفصلًا؟ Laravel Go يدعم Inertia من الصندوق.',
+        content: `
+
+## 🔌 ما هي Inertia ولماذا تهم؟
+
+Inertia تتيح لك بناء تطبيق صفحة واحدة (SPA) باستخدام Vue أو React دون بناء API منفصل: التوجيه والمصادقة وتحميل البيانات تبقى في الخادم، والمتصفح يستلم تطبيقًا كاملًا.
+
+وقد جاء Laravel Go مع Inertia **مدمجة**، ويدعم React وVue وSvelte.
+
+---
+
+## 🧱 الإعداد الافتراضي
+
+حسب التوثيق، التطبيق الجديد يأتي مجهزًا بـ:
+
+- Inertia
+- React مع TypeScript
+- Tailwind
+- Vite Plus
+
+📌 إن كنت من فريق Vue فراجع قسم اختيار الواجهة في التوثيق لمعرفة طريقة تفعيل Vue بدل React.
+
+---
+
+## 🛣️ صفحة Inertia من الـ Route مباشرة
+
+عندما تكون الصفحة ثابتة (لا تحتاج معالجة)، يمكن للـ Route أن يعرض مكوّن Inertia بنفسه:
+
+\`\`\`go
+route.Inertia("/pricing", "Pricing")
+\`\`\`
+
+أما إذا احتجت بيانات من قاعدة البيانات فيمكن أن تمرر نتائج الاستعلام إلى صفحة Inertia من الـ Handler، وهذه نقطة قوة: نماذج Go تعمل كـ structs عادية ويمكن تمريرها للصفحة.
+
+---
+
+## ⚡ التصيير من جهة الخادم (SSR)
+
+لتفعيل SSR:
+
+1. عيّن المتغير INERTIA_SSR=true
+2. ابنِ التطبيق بالأمر npm run build:ssr بدل npm run build
+3. شغّل الملف bootstrap/ssr/app.js عبر Node بجانب تطبيقك
+
+\`\`\`bash
+npm run build:ssr
+go build -o app .
+node bootstrap/ssr/app.js
+./app
+\`\`\`
+
+📌 يعني ذلك أن النشر سيتضمن عمليتين: ملف Go التنفيذي وعملية Node للـ SSR.
+
+---
+
+## 🧠 لماذا هذا المزيج جذاب؟
+
+✅ Backend سريع بلغة مترجمة
+✅ نفس تجربة Inertia التي تعرفها في Laravel PHP
+✅ فريق الواجهة يعمل كما اعتاد بـ Vue أو React
+✅ لا حاجة لطبقة API إضافية لتطبيقات الواجهة
+
+---
+
+## ⚠️ ملاحظات
+
+- ما زال الإطار في بيتا
+- راجع قسم Inertia في التوثيق لتفاصيل مشاركة البيانات المشتركة (Shared Props) والـ Forms
+
+## 📚 المصادر
+
+- laravel.com/go
+- laravel.com/go/docs/0.x/installation
+`,
+    },
+    {
+        id: 44,
+        lang: 'ar',
+        title: 'Laravel Rust لمطوري PHP: خريطة المفاهيم ومسار التعلم',
+        summary: 'ما الذي ينتقل معك من خبرتك في Laravel، وما الذي ستتعلمه من جديد في Rust، وخطة تعلم عملية قبل تجربة Laravel Rust.',
+        date: '2026-12-14',
+        tags: [
+            'Laravel Rust',
+            'Rust',
+            'تعلم Rust',
+            'PHP',
+            'مسار تعلم',
+        ],
+        slug: 'laravel-rust-for-php-developers-ar',
+        author: authorMostefaBoudjema,
+        coverImage: cover44,
+        readingTime: '7 دقائق قراءة',
+        published: true,
+        category: 'تطوير الويب',
+        updatedAt: '2026-12-14',
+        metaDescription: 'دليل لمطوري Laravel PHP للانتقال إلى Laravel Rust: المفاهيم المشتركة، ما يجب تعلمه في Rust، وخطة عملية من الصفر.',
+        excerpt: 'Rust لغة مختلفة جدًا عن PHP. هذه خريطة تساعدك على معرفة ما تعرفه أصلًا وما يجب أن تتعلمه.',
+        content: `
+
+## 🎯 الفكرة
+
+Laravel Rust موجّه بوضوح لمطوري Rust الذين يريدون تجربة Laravel، ولمطوري Laravel الذين انتقلوا إلى Rust ويفتقدون "طريقة Laravel". والسؤال: كيف ينتقل مطور PHP إليه؟
+
+---
+
+## ✅ ما تعرفه أصلًا
+
+المفاهيم التي تعلمتها في Laravel لن تضيع:
+
+- التوجيه (Routing) وفكرة الـ Controller والـ Middleware
+- النماذج وقواعد البيانات والعلاقات
+- الطوابير والمهام المجدولة
+- المصادقة والصلاحيات
+- ترتيب المشروع وفلسفة "ابدأ من الميزة"
+
+📌 تقول Laravel إن مشكلة Rust التي يحلها الإطار هي قضاء الساعات الأولى في ربط Router وORM وQueue ومصادقة بنفسك.
+
+---
+
+## 🦀 ما ستتعلمه من جديد
+
+هذه مفاهيم عامة في Rust ستواجهها حتمًا:
+
+1. **الملكية (Ownership) والاستعارة (Borrowing):** من يملك القيمة ومن يستعيرها، وهذا أكبر فرق عن PHP
+2. **الأنواع الصارمة:** كل شيء له نوع ويُتحقق منه وقت التجميع
+3. **Result وOption:** التعامل مع الأخطاء والقيم الفارغة بدل الاستثناءات وnull
+4. **الـ Traits:** تشبه الواجهات (Interfaces) لكن أقوى
+5. **البرمجة غير المتزامنة (async):** أساسية في تطبيقات الويب
+
+---
+
+## 🗺️ خطة تعلم من 4 أسابيع
+
+| الأسبوع | الهدف |
+|---------|-------|
+| 1 | أساسيات Rust: المتغيرات، الأنواع، الدوال، الملكية |
+| 2 | Result وOption والـ Traits ومعالجة الأخطاء |
+| 3 | async وبناء برنامج صغير يتعامل مع HTTP |
+| 4 | تجربة Laravel Rust في مشروع صغير وقراءة التوثيق |
+
+---
+
+## 🚀 كيف تبدأ مع الإطار
+
+- الحزمة منشورة على crates.io باسم laravel-rust
+- التوثيق والمعلومات على laravel.com/rust
+
+📌 الإطار جديد وبيتا، وتقول Laravel نفسها إن عليك توقع بعض الحوافّ الخشنة.
+
+---
+
+## ✅ الخلاصة
+
+لن تبدأ من الصفر: الفلسفة مألوفة، والجديد هو اللغة نفسها. ابدأ بالأساسيات ثم جرّب الإطار.
+
+## 📚 المصادر
+
+- laravel.com/rust
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+`,
+    },
+    {
+        id: 45,
+        lang: 'ar',
+        title: 'تطبيقات الوقت الحقيقي مع Laravel Go: البث وReverb وLive Props',
+        summary: 'كيف يوفّر Laravel Go بثّ الأحداث عبر WebSockets مع خادم Reverb مكتوب بـ Go، وقنوات خاصة وحضورية، وخاصية Live Props في Inertia.',
+        date: '2026-12-15',
+        tags: [
+            'Laravel Go',
+            'Reverb',
+            'WebSockets',
+            'الوقت الحقيقي',
+            'Inertia',
+        ],
+        slug: 'laravel-go-realtime-reverb-live-props-ar',
+        author: authorMostefaBoudjema,
+        coverImage: cover45,
+        readingTime: '6 دقائق قراءة',
+        published: true,
+        category: 'تطوير الويب',
+        updatedAt: '2026-12-15',
+        metaDescription: 'تعلم ميزات الوقت الحقيقي في Laravel Go: بث الأحداث، قنوات public وprivate وpresence، خادم Reverb، وLive Props مع Inertia.',
+        excerpt: 'إشعارات فورية، دردشة، لوحات تتحدث وحدها... كيف يتعامل Laravel Go مع الوقت الحقيقي دون أن تبني نظام WebSockets بنفسك.',
+        content: `
+
+## ⚡ الوقت الحقيقي بدون عناء
+
+من أكثر ما يرهق المطور بناء نظام WebSockets من الصفر. يحاول Laravel Go إزالة هذا العبء بثلاث قطع مترابطة.
+
+---
+
+## 📡 1. بث الأحداث (Broadcasting)
+
+يمكن لأي حدث (Event) أن يُبثّ عبر WebSockets. تنفّذ الدالة **BroadcastOn** على الـ struct الخاص بالحدث لتحدد القنوات، ويدعم الإطار:
+
+- قنوات **عامة** (Public)
+- قنوات **خاصة** (Private)
+- قنوات **حضورية** (Presence)
+
+ويتولى Laravel تفويض القنوات وتسليم الرسائل عبر Reverb وعبر الطابور (Queue). وتُفوَّض القنوات الخاصة والحضورية بنفس أدوات الطلب المستخدمة في معالجات HTTP.
+
+---
+
+## 🖥️ 2. خادم Reverb بلغة Go
+
+يتضمن الإطار خادم **Reverb** مكتوبًا بلغة Go:
+
+- محليًا: تشغّله بنفسك أثناء التطوير
+- للإنتاج: تنتقل إلى Reverb المُدار على Laravel Cloud
+
+---
+
+## 🌐 3. الواجهة الأمامية
+
+في React تشترك في القناة الخاصة وتتعامل مع الأحداث الواردة عبر الـ Hook المسمى **useEcho** من مكتبة Laravel Echo.
+
+---
+
+## 🔄 4. Live Props: صفحات تحدّث نفسها
+
+من أجمل الميزات: تربط حدث بث بخاصية (Prop) في صفحة Inertia باستخدام **inertia.Live**. وعندما يُطلق الحدث، تحدّث المتصفحات المتصلة تلك الخاصية وحدها تلقائيًا عبر WebSockets، دون كتابة كود WebSocket يدوي.
+
+---
+
+## 💡 أفكار تطبيقية لمشاريعك
+
+| الفكرة | الاستخدام |
+|--------|-----------|
+| لوحة طلبات | تحدّث الطلبات الجديدة فورًا |
+| إشعارات داخل التطبيق | قنوات خاصة لكل مستخدم |
+| غرفة دردشة | قنوات Presence لمعرفة المتصلين |
+| لوحة مزاد | تحديث السعر الأعلى لحظيًا |
+
+---
+
+## ⚠️ ملاحظات
+
+- ما زال الإطار في بيتا
+- راجع قسمي Broadcasting وLive Props في التوثيق للصيغة الدقيقة
+
+## 📚 المصادر
+
+- laravel.com/go
+- laravel.com/blog/introducing-laravel-for-go
+`,
+    },
+    {
+        id: 46,
+        lang: 'ar',
+        title: 'نشر تطبيقات Go وRust وRails وDjango على Laravel Cloud',
+        summary: 'دليل لفهم دعم Laravel Cloud الجديد متعدد اللغات: اكتشاف الإطار تلقائيًا، الطوابير، الدومينات، وخطوات نشر تطبيق Go.',
+        date: '2026-12-16',
+        tags: [
+            'Laravel Cloud',
+            'النشر',
+            'Go',
+            'Rust',
+            'DevOps',
+        ],
+        slug: 'deploy-go-rust-rails-django-laravel-cloud-ar',
+        author: authorMostefaBoudjema,
+        coverImage: cover46,
+        readingTime: '6 دقائق قراءة',
+        published: true,
+        category: 'تطوير الويب',
+        updatedAt: '2026-12-16',
+        metaDescription: 'تعرف على دعم Laravel Cloud الجديد لـ Go وRust وRails وDjango: الاكتشاف التلقائي، الطوابير، النشر، وCloud MCP.',
+        excerpt: 'Laravel Cloud لم تعد منصة PHP فقط. ما الأطر المدعومة، وكيف يعمل النشر، وما الذي يجب الانتباه له؟',
+        content: `
+
+## ☁️ Laravel Cloud تتجاوز PHP
+
+أصبحت Laravel Cloud تشغّل تطبيقات: Laravel وSymfony وRails وDjango وFastAPI وFlask وExpress وNestJS وHono وNext.js وNuxt وTanStack Start وGo وRust.
+
+📌 ترفع المستودع، فتكتشف المنصة الإطار وتملأ أوامر البناء والتشغيل تلقائيًا.
+
+---
+
+## 🧩 ما الذي تقدمه المنصة؟
+
+✅ موارد مُدارة وتحجيم تلقائي (Autoscaling) وعمّال (Workers) لكل إطار
+✅ تسجيل دومين من داخل المنصة أو ربط دومين تملكه، مع DNS وTLS
+✅ حدود إنفاق تُضبط لكل بيئة
+✅ بقاء المهام المجدولة والطوابير تعمل حتى عندما ينام التطبيق
+
+---
+
+## 📬 الطوابير: فرق مهم
+
+| الإطار | الطوابير |
+|--------|----------|
+| Laravel, Symfony, Rails, Laravel Rust | طوابير مُدارة تتوسع مع حجم الأعمال المتراكمة |
+| Python, Go, Node | تشغّل المهام الخلفية على Worker clusters |
+
+📌 يعني ذلك أن تطبيق Laravel Go يحتاج لتهيئة مختلفة للمهام الخلفية عن تطبيق Laravel Rust.
+
+---
+
+## 🐹 نشر تطبيق Laravel Go
+
+التوثيق يصف الخطوات المحلية للبناء:
+
+\`\`\`bash
+npm run build
+go build -o app .
+./app
+\`\`\`
+
+وبعدها توجّه خدمة المراقبة أو الـ Load Balancer إلى مسار الصحة /up. أما على Cloud فاتبع قسم النشر في التوثيق.
+
+---
+
+## 🤖 Cloud MCP
+
+ميزة جديدة تسمح لوكلاء البرمجة مثل Claude وCursor وChatGPT بالاطلاع على تطبيقاتك وبيئاتك ونشراتك وإدارتها نيابة عنك.
+
+⚠️ فكّر جيدًا في الصلاحيات التي تمنحها لأي وكيل قبل ربطه بنشراتك.
+
+---
+
+## 🏢 للفرق الحساسة
+
+ما زالت Laravel Private Cloud متاحة للفرق التي تحتاج عُقدًا مخصصة وعزلًا للامتثال.
+
+---
+
+## ✅ الخلاصة
+
+إن كنت تدير أكثر من إطار في منتج واحد، فهذا التوحيد قد يختصر عليك الكثير من عمل الـ DevOps. لكن قارن التكلفة والحدود مع خياراتك الحالية قبل الانتقال.
+
+## 📚 المصادر
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- laravel.com/go/docs
+`,
+    },
+    {
+        id: 47,
+        lang: 'ar',
+        title: 'متى تبقى على PHP ومتى تنتقل إلى Go أو Rust؟ إطار للقرار',
+        summary: 'إطار عملي يساعدك على اتخاذ قرار اللغة لمشروعك القادم، مع الحلول الهجينة وأسئلة يجب أن تجيب عنها قبل الانتقال.',
+        date: '2026-12-17',
+        tags: [
+            'Laravel',
+            'PHP',
+            'Go',
+            'Rust',
+            'معمارية البرمجيات',
+        ],
+        slug: 'php-vs-go-vs-rust-decision-framework-ar',
+        author: authorMostefaBoudjema,
+        coverImage: cover47,
+        readingTime: '7 دقائق قراءة',
+        published: true,
+        category: 'تطوير الويب',
+        updatedAt: '2026-12-17',
+        metaDescription: 'متى تستخدم Laravel PHP ومتى تنتقل إلى Laravel Go أو Laravel Rust؟ إطار قرار عملي وحلول هجينة للمشاريع.',
+        excerpt: 'الأسئلة الصحيحة أهم من اللغة الأسرع. هذا إطار بسيط للقرار، مع فكرة الدمج بين PHP وGo أو Rust.',
+        content: `
+
+## 🧭 ابدأ من المشكلة وليس من اللغة
+
+بعد إطلاق Laravel Rust وLaravel Go، يغريك الأداء. لكن اللغة وسيلة، والسؤال الأول دائمًا: ما المشكلة التي أحاول حلها؟
+
+هذا المقال رأيي الشخصي مبني على المعلومات المعلنة، وليس توصية رسمية من Laravel.
+
+---
+
+## ❓ 6 أسئلة قبل أن تقرر
+
+1. **هل الأداء هو عنق الزجاجة فعلًا؟** قِس أولًا، فقد تكون المشكلة في الاستعلامات أو الكاش
+2. **ما خبرة فريقك؟** تعلّم لغة جديدة له كلفة في الوقت والأخطاء
+3. **ما حجم الأحمال؟** كثير من التطبيقات لن تصل لحدود PHP أبدًا
+4. **هل تحتاج الوقت الحقيقي أو معالجة ثقيلة؟** هنا يتألق Go وRust
+5. **ما مدى نضج الحزم التي تعتمد عليها؟** منظومة PHP أنضج بكثير حاليًا
+6. **هل تتحمل مخاطر البيتا؟** كلا الإطارين جديد وقد يتغير قبل 1.0
+
+---
+
+## 📊 جدول قرار مبسط
+
+| الحالة | اقتراح |
+|--------|--------|
+| لوحات تحكم وأنظمة إدارة وتطبيقات CRUD | PHP مع Laravel |
+| API بحمل كبير أو زمن استجابة حساس | جرّب Laravel Go |
+| خدمة حساسة وتريد ضمانات أكثر وقت التجميع | جرّب Laravel Rust |
+| مشروع قائم يعمل جيدًا | لا تُعد كتابته دون سبب قوي |
+
+---
+
+## 🔀 الحل الهجين
+
+لا يجب أن تختار لغة واحدة. يمكنك:
+
+- إبقاء PHP للوحة الإدارة والمنطق التجاري المعقد
+- كتابة الخدمات الحساسة للأداء بـ Go أو Rust
+- نشر الجميع على منصة واحدة، وهذا ما تقترحه Laravel Cloud الجديدة
+
+⚠️ لكن الهجين يعني تعقيدًا أكبر في الصيانة، فلا تلجأ إليه إلا لسبب واضح.
+
+---
+
+## 🧪 كيف تجرّب بأمان؟
+
+1. اختر خدمة صغيرة منفصلة (Webhook مثلًا)
+2. أعد كتابتها بـ Laravel Go في مشروع تجريبي
+3. قارن الأداء والتعقيد مع النسخة الحالية
+4. قرّر بناءً على أرقامك أنت
+
+---
+
+## ✅ الخلاصة
+
+لا يوجد إطار "أفضل" مطلقًا. اختر الأداة التي تحل مشكلتك بأقل تعقيد، وجرّب الجديد بجرعات صغيرة.
+
+## 📚 المصادر
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- laravel.com/blog/introducing-laravel-for-go
+`,
+    },
+    {
+        id: 48,
+        lang: 'en',
+        title: 'Laravel Rust and Laravel Go: Everything Announced and What It Means for PHP Developers',
+        summary: 'A clear summary of Laravel’s announcement of two new frameworks for Rust and Go, the expansion of Laravel Cloud, and what changes (and what doesn’t) for Laravel PHP developers.',
+        date: '2026-12-08',
+        tags: [
+            'Laravel',
+            'Laravel Rust',
+            'Laravel Go',
+            'PHP',
+            'Tech News',
+        ],
+        slug: 'laravel-rust-and-laravel-go-announcement-en',
+        author: authorMostefaBoudjema,
+        coverImage: cover38,
+        readingTime: '5 min read',
+        published: true,
+        category: 'Web Development',
+        updatedAt: '2026-12-08',
+        metaDescription: 'Learn about the Laravel Rust and Laravel Go beta announcements, Laravel Cloud’s new support for Rails, Django, Go and Rust, and what it means for Laravel PHP developers.',
+        excerpt: 'In just a few days Laravel announced two new frameworks beyond PHP. Here is the quick rundown: what they are, what is new in Laravel Cloud, and whether PHP developers should worry.',
+        content: `
+
+## 🚀 What exactly happened?
+
+In early December 2026, Laravel made a big move: stepping outside the PHP world.
+
+✅ **Laravel Rust:** an open-source framework for Rust, available now in **beta**.
+✅ **Laravel Go:** a full-stack framework for Go, whose first beta shipped one day after Laravel Rust.
+✅ **Laravel Cloud:** it now runs Rails, Django, Go and Rust apps, alongside Laravel, Symfony, Node and others.
+
+---
+
+## 🦀 What is Laravel Rust?
+
+It is a framework that gives Rust developers the same "batteries included" experience Laravel developers are used to. Instead of spending the first hours of a project wiring together a router, an ORM, a queue and authentication, you start on your first feature right away.
+
+📌 Laravel says it was designed from scratch rather than ported line by line from Laravel PHP, and that it produces **a single binary** that runs with no interpreter and no boot cycle.
+
+---
+
+## 🐹 What is Laravel Go?
+
+A full-stack framework built directly on Go’s standard net/http package and goroutines, with **no third-party web framework** underneath. It includes:
+
+- Routing and middleware
+- Sessions and authentication
+- Database models
+- Queues and mail
+- Workflows
+- Testing helpers
+
+It also supports Inertia.js with React, Vue and Svelte.
+
+---
+
+## ☁️ What is new in Laravel Cloud?
+
+Laravel says teams now mix more than one framework in a single product, so the platform detects your framework after you push your repository and fills in the build and start commands. A new **Cloud MCP** server also lets coding agents manage your apps and deployments.
+
+---
+
+## 🐘 What about Laravel PHP?
+
+🔴 **Nothing changes.** Laravel PHP remains fully maintained and supported, and the same announcement gave it two new open-source tools for working with AI agents: Agent Kit and Converse.
+
+---
+
+## ⚠️ An important warning
+
+Both frameworks are in **beta**. Expect rough edges and breaking changes before 1.0. Try them on side projects first.
+
+---
+
+## 📚 Sources
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- laravel.com/blog/introducing-laravel-for-go
+- laravel.com/go
+`,
+    },
+    {
+        id: 49,
+        lang: 'en',
+        title: 'Laravel Rust vs Laravel Go: Which One Should You Learn First?',
+        summary: 'A practical comparison of Laravel’s two new frameworks in terms of philosophy, syntax and learning curve, with a recommendation based on your background.',
+        date: '2026-12-09',
+        tags: [
+            'Laravel Rust',
+            'Laravel Go',
+            'Rust',
+            'Go',
+            'Comparison',
+        ],
+        slug: 'laravel-rust-vs-laravel-go-which-to-learn-en',
+        author: authorMostefaBoudjema,
+        coverImage: cover39,
+        readingTime: '6 min read',
+        published: true,
+        category: 'Web Development',
+        updatedAt: '2026-12-09',
+        metaDescription: 'Laravel Rust vs Laravel Go compared: philosophy, syntax, learning curve, and when a Laravel PHP developer should pick each one.',
+        excerpt: 'Two new Laravel frameworks and one question: which one do I start with? We compare them calmly and give you a decision framework.',
+        content: `
+
+## 🤔 Why two frameworks instead of one?
+
+Taylor Otwell explained that Go and Rust both deliver a big jump in performance over Laravel PHP, but each language has its own personality, which is why Laravel Go takes a different balance than Laravel Rust.
+
+---
+
+## ⚖️ Quick comparison
+
+| Aspect | Laravel Rust | Laravel Go |
+|--------|--------------|------------|
+| Status | Beta, open source | Beta |
+| Philosophy | Designed from scratch, with some "magic" in the syntax | 100% idiomatic Go, no attempt to turn Go into something else |
+| Foundation | Single binary, no interpreter | Standard net/http library and goroutines |
+| Learning | Steeper curve (ownership and borrowing) | Gentler curve and simple syntax |
+| Build time | Usually longer | Fast |
+
+📌 Laravel describes the difference this way: Go gives up a bit of Rust’s "magic" in exchange for very fast compile times, low disk usage and simple syntax.
+
+---
+
+## 🧭 When to choose Laravel Go
+
+✅ You want a working application quickly
+✅ Your team is mixed and has no Rust experience
+✅ You are building an app with a Vue or React frontend through Inertia
+✅ You prefer straightforward syntax that is easy to read
+
+## 🧭 When to choose Laravel Rust
+
+✅ You want more guarantees at compile time
+✅ You have real experience with, or interest in, Rust
+✅ You are building a performance-sensitive or reliability-critical service
+
+---
+
+## 💡 My recommendation as a Laravel PHP developer
+
+This is a personal opinion, not official information: if you are coming from PHP, start with **Laravel Go**. The syntax is simpler, the time to a first working app is shorter, and you will pick up the same concepts (routing, models, queues) faster. Leave Rust for later, when you actually need what it offers.
+
+---
+
+## ⚠️ Reminder
+
+Both frameworks are in beta. Do not build a critical production system on them before testing thoroughly.
+
+## 📚 Sources
+
+- laravel.com/blog/introducing-laravel-for-go
+- laravel.com/rust
+`,
+    },
+    {
+        id: 50,
+        lang: 'en',
+        title: 'Is Laravel PHP Dead? Why the Answer Is No',
+        summary: 'With the launch of Laravel Rust and Laravel Go, many PHP developers are worried. We break down the concerns and clarify what Laravel actually said.',
+        date: '2026-12-10',
+        tags: [
+            'Laravel',
+            'PHP',
+            'Future of PHP',
+            'Laravel Rust',
+            'Laravel Go',
+        ],
+        slug: 'is-laravel-php-dead-en',
+        author: authorMostefaBoudjema,
+        coverImage: cover40,
+        readingTime: '5 min read',
+        published: true,
+        category: 'Web Development',
+        updatedAt: '2026-12-10',
+        metaDescription: 'Is Laravel PHP finished after Laravel Rust and Laravel Go? The facts, what Laravel said, and how to protect your career as a developer.',
+        excerpt: 'The headlines suggest Laravel is leaving PHP. The truth is simpler. Here is what you should know before you worry.',
+        content: `
+
+## 😨 The common fears
+
+After the Laravel Rust and Laravel Go announcements, a question started spreading among developers: will PHP be abandoned? Should I learn a new language right now?
+
+Let’s separate impression from information.
+
+---
+
+## ✅ What Laravel said explicitly
+
+📌 **Laravel PHP is fully maintained and supported.** On the very day of the announcement it also received two open-source tools, Agent Kit and Converse, for putting AI agents to work.
+
+📌 The idea behind the announcement is that many teams, including Laravel’s own teams and its customers, now write Go and Rust next to PHP. The goal is to bring the **same philosophy** to those languages, not to replace PHP.
+
+---
+
+## 🧠 Why PHP still makes sense
+
+- Most applications (dashboards, management systems, regular APIs) do not need multiplied performance
+- The current Laravel ecosystem is mature: Filament, Livewire, Inertia and plenty of ready-made packages
+- Development speed in PHP is very high for client projects
+
+---
+
+## 📈 Where the expansion helps you
+
+Having Go and Rust inside the Laravel family means that in a single project you can keep PHP for the admin side and use a faster language for the sensitive parts. The concepts you already know (routing, middleware, models, queues) will feel familiar.
+
+---
+
+## 🎯 What to do now
+
+1. Keep working in PHP, there is no reason to rush
+2. Try Laravel Go on a side project to form your own opinion
+3. Learn the basics of Go as a low-cost investment
+
+---
+
+## ✅ Conclusion
+
+The announcement is an **expansion** of the Laravel family, not the end of PHP. Ask yourself a better question: which project would actually benefit from a faster language?
+
+## 📚 Sources
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+`,
+    },
+    {
+        id: 51,
+        lang: 'en',
+        title: 'Reading the Laravel Rust Benchmarks Without the Hype: What Do They Really Mean?',
+        summary: 'We analyze the published performance numbers for Laravel Rust against Rocket, Beego, Rails, Django and Laravel PHP, and explain the limits of those numbers.',
+        date: '2026-12-11',
+        tags: [
+            'Laravel Rust',
+            'Performance',
+            'Benchmarks',
+            'Rust',
+            'PHP',
+        ],
+        slug: 'laravel-rust-benchmarks-explained-en',
+        author: authorMostefaBoudjema,
+        coverImage: cover41,
+        readingTime: '6 min read',
+        published: true,
+        category: 'Web Development',
+        updatedAt: '2026-12-11',
+        metaDescription: 'Laravel Rust benchmark analysis: 1,774 requests per second versus Rocket, Beego, Rails and Django, and does it mean you should leave PHP?',
+        excerpt: 'The numbers are eye-catching, but any number without context can mislead you. We explain how to read these results and which questions to ask.',
+        content: `
+
+## 📊 The published numbers
+
+According to tests run by Laravel itself:
+
+| Framework | Language | Peak requests per second | Wake time after scaling to zero (ms) |
+|-----------|----------|--------------------------|--------------------------------------|
+| Laravel Rust | Rust | 1,774 | 154 |
+| Rocket | Rust | 1,623 | 156 |
+| Beego | Go | 1,596 | 154 |
+| Rails | Ruby | 253 | 259 |
+| Django | Python | 183 | 350 |
+
+Laravel also says Laravel Rust handled **18 times** the peak requests per second of Laravel PHP on the same app and instance.
+
+---
+
+## 🔍 What can we take from the table?
+
+✅ Laravel Rust lands in the same neighborhood as established Rust and Go frameworks like Rocket and Beego, not far ahead of them
+✅ The big gap is against Rails, Django and PHP, in other words the interpreted languages
+✅ Wake time after scaling to zero is good, which matters for small apps that sleep when nobody is visiting
+
+---
+
+## ⚠️ Questions you should ask
+
+🔴 **Who ran the test?** These are the company’s own numbers, not an independent study.
+🔴 **What kind of app?** Testing a simple app does not necessarily represent yours.
+🔴 **Where is your bottleneck?** In most business apps, the database or the network is the problem, not the backend language.
+
+---
+
+## 💡 A practical rule
+
+Before switching languages for performance:
+
+1. Measure your current app and find where the time goes
+2. Optimize queries and caching first
+3. If the problem remains in request handling itself, then consider Go or Rust
+
+---
+
+## ✅ Conclusion
+
+The numbers are encouraging and worth trying, but they are a starting point for testing, not a sufficient reason to rewrite an app that works well. Re-measure on your own app.
+
+## 📚 Sources
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- phparch.com (coverage of the announcement)
+`,
+    },
+    {
+        id: 52,
+        lang: 'en',
+        title: 'Building an API with Laravel Go: First Steps and Project Structure',
+        summary: 'A practical tour of a Laravel Go project: the Web and API route files, your first routes and the requirements, so you can start an API quickly.',
+        date: '2026-12-12',
+        tags: [
+            'Laravel Go',
+            'API',
+            'Go',
+            'Routing',
+            'Tutorial',
+        ],
+        slug: 'building-api-with-laravel-go-getting-started-en',
+        author: authorMostefaBoudjema,
+        coverImage: cover42,
+        readingTime: '7 min read',
+        published: true,
+        category: 'Web Development',
+        updatedAt: '2026-12-12',
+        metaDescription: 'Getting started guide for building an API with Laravel Go: requirements, route files, defining routes, middleware and database setup.',
+        excerpt: 'What does a Laravel Go project look like, and where do your API routes go? This is your starting point.',
+        content: `
+
+## 🧰 Requirements
+
+According to the official documentation you need:
+
+- **Go** 1.27 or later
+- **Node.js** and **Git**
+
+📌 Reminder: Laravel Go is in beta, and breaking changes may occur before 1.0.
+
+---
+
+## 🗂️ The route files
+
+Routes live in two functions in the routes package, **Web** and **API**, which are passed to Laravel from bootstrap/app.go:
+
+\`\`\`go
+package bootstrap
+
+import (
+    laravel "go.laravel.com"
+
+    "app/routes"
+)
+
+func Options() laravel.Options {
+    return laravel.Options{
+        Routes: laravel.Routes{
+            Web:    routes.Web,
+            API:    routes.API,
+            Health: "/up",
+        },
+    }
+}
+\`\`\`
+
+Notice the Health route at /up: a ready-made endpoint for health monitoring behind a load balancer.
+
+---
+
+## 🛣️ Defining your first routes
+
+A route pairs a path with a handler function. The following example comes from the documentation (for the Web function), and you can expect the same shape in the API function:
+
+\`\`\`go
+func Web(route *routing.Router, cfg *config.Config) {
+    route.Get("/users", users.Index)
+    route.Get("/users/{user}", users.Show)
+    route.Post("/users", users.Store)
+}
+\`\`\`
+
+A handler is a function that receives the request and returns a response:
+
+\`\`\`go
+route.Get("/greeting", func(r *web.Request) *web.Response {
+    return web.Text("Hello World")
+})
+\`\`\`
+
+📌 To return JSON, check the Responses section of the documentation for the right helper. I would rather not guess its name here.
+
+---
+
+## 🛡️ Middleware
+
+You can attach middleware to a specific route, for example to verify a webhook signature:
+
+\`\`\`go
+route.Middleware(stripe.VerifySignature{}).Post("/webhooks/stripe", webhooks.Stripe)
+\`\`\`
+
+---
+
+## 🗄️ Database
+
+A new project is configured for PostgreSQL by default. You can switch to SQLite or MySQL by replacing the driver in bootstrap/app.go and importing the matching package (go.laravel.com/db/sqlite or go.laravel.com/db/mysql).
+
+---
+
+## ✅ Input validation
+
+Laravel Go describes incoming data (forms and JSON) as ordinary **Go structs** with json tags and a Rules method, and provides validation.Sometimes to tell apart a field that was omitted from one explicitly sent as null in PATCH requests.
+
+---
+
+## 🚀 Build and run
+
+\`\`\`bash
+npm run build
+go build -o app .
+./app
+\`\`\`
+
+The result is a single executable ready to deploy.
+
+---
+
+## ✅ Next step
+
+Start with one resource (such as users) and write its Index, Show and Store, then add validation and middleware. My advice is to build a small version of an existing API before deciding to migrate.
+
+## 📚 Sources
+
+- laravel.com/go/docs
+- laravel.com/go/docs/routing
+`,
+    },
+    {
+        id: 53,
+        lang: 'en',
+        title: 'Laravel Go with Inertia: Vue and React Frontends on a Go Backend',
+        summary: 'How Laravel Go supports Inertia with React, Vue and Svelte, what the default setup is, and how it works with SSR.',
+        date: '2026-12-13',
+        tags: [
+            'Laravel Go',
+            'Inertia',
+            'Vue',
+            'React',
+            'Full-Stack',
+        ],
+        slug: 'laravel-go-inertia-vue-react-en',
+        author: authorMostefaBoudjema,
+        coverImage: cover43,
+        readingTime: '6 min read',
+        published: true,
+        category: 'Web Development',
+        updatedAt: '2026-12-13',
+        metaDescription: 'Learn how Laravel Go works with Inertia, React and Vue: the default setup, defining Inertia pages in routes, and server-side rendering (SSR).',
+        excerpt: 'Want a modern Vue or React frontend without building a separate API? Laravel Go supports Inertia out of the box.',
+        content: `
+
+## 🔌 What is Inertia and why does it matter?
+
+Inertia lets you build a single-page app (SPA) with Vue or React without building a separate API: routing, authentication and data loading stay on the server, and the browser receives a complete app.
+
+Laravel Go ships with Inertia **built in**, and supports React, Vue and Svelte.
+
+---
+
+## 🧱 The default setup
+
+According to the documentation, a new app comes set up with:
+
+- Inertia
+- React with TypeScript
+- Tailwind
+- Vite Plus
+
+📌 If you are on the Vue side, check the frontend selection section of the documentation to see how to enable Vue instead of React.
+
+---
+
+## 🛣️ An Inertia page straight from the route
+
+When a page is static (needs no handler logic), the route can render an Inertia component by itself:
+
+\`\`\`go
+route.Inertia("/pricing", "Pricing")
+\`\`\`
+
+When you need data from the database, you can pass query results to an Inertia page from a handler. This is a real strength: Go models are plain structs and can be passed to the page.
+
+---
+
+## ⚡ Server-side rendering (SSR)
+
+To enable SSR:
+
+1. Set the INERTIA_SSR=true variable
+2. Build the app with npm run build:ssr instead of npm run build
+3. Run bootstrap/ssr/app.js with Node alongside your application
+
+\`\`\`bash
+npm run build:ssr
+go build -o app .
+node bootstrap/ssr/app.js
+./app
+\`\`\`
+
+📌 This means deployment will involve two processes: the Go binary and a Node process for SSR.
+
+---
+
+## 🧠 Why is this combination attractive?
+
+✅ A fast backend in a compiled language
+✅ The same Inertia experience you know from Laravel PHP
+✅ Your frontend team works as usual with Vue or React
+✅ No extra API layer needed for frontend-driven apps
+
+---
+
+## ⚠️ Notes
+
+- The framework is still in beta
+- Check the Inertia section of the documentation for shared props and forms
+
+## 📚 Sources
+
+- laravel.com/go
+- laravel.com/go/docs/0.x/installation
+`,
+    },
+    {
+        id: 54,
+        lang: 'en',
+        title: 'Laravel Rust for PHP Developers: A Concept Map and Learning Path',
+        summary: 'What carries over from your Laravel experience, what you will learn from scratch in Rust, and a practical learning plan before trying Laravel Rust.',
+        date: '2026-12-14',
+        tags: [
+            'Laravel Rust',
+            'Rust',
+            'Learn Rust',
+            'PHP',
+            'Learning Path',
+        ],
+        slug: 'laravel-rust-for-php-developers-en',
+        author: authorMostefaBoudjema,
+        coverImage: cover44,
+        readingTime: '7 min read',
+        published: true,
+        category: 'Web Development',
+        updatedAt: '2026-12-14',
+        metaDescription: 'A guide for Laravel PHP developers moving to Laravel Rust: shared concepts, what to learn in Rust, and a practical plan from scratch.',
+        excerpt: 'Rust is very different from PHP. This map helps you see what you already know and what you need to learn.',
+        content: `
+
+## 🎯 The idea
+
+Laravel Rust is clearly aimed at Rust developers who want the Laravel experience, and at Laravel developers who moved to Rust and miss "the Laravel way". So how does a PHP developer get there?
+
+---
+
+## ✅ What you already know
+
+The concepts you learned in Laravel will not go to waste:
+
+- Routing, and the idea of controllers and middleware
+- Models, databases and relationships
+- Queues and scheduled tasks
+- Authentication and authorization
+- Project layout and the "start from the feature" philosophy
+
+📌 Laravel says the Rust problem the framework solves is spending your first hours wiring together a router, an ORM, a queue and authentication yourself.
+
+---
+
+## 🦀 What you will learn from scratch
+
+These are general Rust concepts you will inevitably meet:
+
+1. **Ownership and borrowing:** who owns a value and who borrows it, the biggest difference from PHP
+2. **Strict types:** everything has a type, checked at compile time
+3. **Result and Option:** handling errors and empty values instead of exceptions and null
+4. **Traits:** similar to interfaces but more powerful
+5. **Asynchronous programming (async):** essential for web applications
+
+---
+
+## 🗺️ A 4-week learning plan
+
+| Week | Goal |
+|------|------|
+| 1 | Rust basics: variables, types, functions, ownership |
+| 2 | Result, Option, traits and error handling |
+| 3 | async, and a small program that talks HTTP |
+| 4 | Try Laravel Rust on a small project and read the docs |
+
+---
+
+## 🚀 How to start with the framework
+
+- The package is published on crates.io as laravel-rust
+- Documentation and information are at laravel.com/rust
+
+📌 The framework is new and in beta, and Laravel itself says to expect some rough edges.
+
+---
+
+## ✅ Conclusion
+
+You will not start from zero: the philosophy is familiar, and the new part is the language itself. Start with the basics, then try the framework.
+
+## 📚 Sources
+
+- laravel.com/rust
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+`,
+    },
+    {
+        id: 55,
+        lang: 'en',
+        title: 'Real-Time Apps with Laravel Go: Broadcasting, Reverb and Live Props',
+        summary: 'How Laravel Go provides event broadcasting over WebSockets with a Reverb server written in Go, private and presence channels, and Inertia Live Props.',
+        date: '2026-12-15',
+        tags: [
+            'Laravel Go',
+            'Reverb',
+            'WebSockets',
+            'Real-Time',
+            'Inertia',
+        ],
+        slug: 'laravel-go-realtime-reverb-live-props-en',
+        author: authorMostefaBoudjema,
+        coverImage: cover45,
+        readingTime: '6 min read',
+        published: true,
+        category: 'Web Development',
+        updatedAt: '2026-12-15',
+        metaDescription: 'Learn the real-time features of Laravel Go: event broadcasting, public, private and presence channels, the Reverb server, and Live Props with Inertia.',
+        excerpt: 'Instant notifications, chat, dashboards that update themselves... how Laravel Go handles real time without you building a WebSocket system yourself.',
+        content: `
+
+## ⚡ Real time without the pain
+
+Building a WebSocket system from scratch is one of the most draining jobs for a developer. Laravel Go tries to remove that burden with three connected pieces.
+
+---
+
+## 📡 1. Event broadcasting
+
+Any event can be broadcast over WebSockets. You implement the **BroadcastOn** method on the event struct to choose the channels, and the framework supports:
+
+- **Public** channels
+- **Private** channels
+- **Presence** channels
+
+Laravel handles channel authorization and Reverb delivery over your queue. Private and presence channels are authorized with the same request helpers used in HTTP handlers.
+
+---
+
+## 🖥️ 2. A Reverb server written in Go
+
+The framework includes a **Reverb** server written in Go:
+
+- Locally: you run it yourself during development
+- In production: you switch to managed Reverb on Laravel Cloud
+
+---
+
+## 🌐 3. The frontend
+
+In React you subscribe to the private channel and handle incoming events with the **useEcho** hook from Laravel Echo.
+
+---
+
+## 🔄 4. Live Props: pages that refresh themselves
+
+One of the nicest features: you attach a broadcast event to a prop on an Inertia page using **inertia.Live**. When the event fires, connected browsers automatically refresh just that prop over WebSockets, with no manual WebSocket code.
+
+---
+
+## 💡 Practical ideas for your projects
+
+| Idea | Use |
+|------|-----|
+| Orders dashboard | New orders appear instantly |
+| In-app notifications | A private channel per user |
+| Chat room | Presence channels to see who is online |
+| Auction board | Highest bid updates live |
+
+---
+
+## ⚠️ Notes
+
+- The framework is still in beta
+- Check the Broadcasting and Live Props sections of the documentation for the exact syntax
+
+## 📚 Sources
+
+- laravel.com/go
+- laravel.com/blog/introducing-laravel-for-go
+`,
+    },
+    {
+        id: 56,
+        lang: 'en',
+        title: 'Deploying Go, Rust, Rails and Django Apps on Laravel Cloud',
+        summary: 'A guide to Laravel Cloud’s new multi-language support: automatic framework detection, queues, domains, and the steps to deploy a Go app.',
+        date: '2026-12-16',
+        tags: [
+            'Laravel Cloud',
+            'Deployment',
+            'Go',
+            'Rust',
+            'DevOps',
+        ],
+        slug: 'deploy-go-rust-rails-django-laravel-cloud-en',
+        author: authorMostefaBoudjema,
+        coverImage: cover46,
+        readingTime: '6 min read',
+        published: true,
+        category: 'Web Development',
+        updatedAt: '2026-12-16',
+        metaDescription: 'Learn about Laravel Cloud’s new support for Go, Rust, Rails and Django: automatic detection, queues, deployment and Cloud MCP.',
+        excerpt: 'Laravel Cloud is no longer just a PHP platform. Which frameworks are supported, how does deployment work, and what should you watch out for?',
+        content: `
+
+## ☁️ Laravel Cloud goes beyond PHP
+
+Laravel Cloud now runs: Laravel, Symfony, Rails, Django, FastAPI, Flask, Express, NestJS, Hono, Next.js, Nuxt, TanStack Start, Go and Rust.
+
+📌 You push your repository, and the platform detects the framework and fills in the build and start commands automatically.
+
+---
+
+## 🧩 What does the platform offer?
+
+✅ Managed resources, autoscaling and workers for each framework
+✅ Domain registration from inside the platform, or bring a domain you own, with DNS and TLS handled
+✅ Spending limits set per environment
+✅ Scheduled jobs and queues keep running even while the app sleeps
+
+---
+
+## 📬 Queues: an important difference
+
+| Framework | Queues |
+|-----------|--------|
+| Laravel, Symfony, Rails, Laravel Rust | Managed queues that scale with the backlog |
+| Python, Go, Node | Background jobs run on worker clusters |
+
+📌 This means a Laravel Go app needs a different background-job setup than a Laravel Rust app.
+
+---
+
+## 🐹 Deploying a Laravel Go app
+
+The documentation describes the local build steps:
+
+\`\`\`bash
+npm run build
+go build -o app .
+./app
+\`\`\`
+
+Then point your monitoring service or load balancer at the /up health route. On Cloud, follow the deployment section of the documentation.
+
+---
+
+## 🤖 Cloud MCP
+
+A new feature that lets coding agents such as Claude, Cursor and ChatGPT view your apps, environments and deployments and manage them on your behalf.
+
+⚠️ Think carefully about the permissions you give any agent before connecting it to your deployments.
+
+---
+
+## 🏢 For sensitive teams
+
+Laravel Private Cloud is still available for teams that need dedicated nodes and isolation for compliance.
+
+---
+
+## ✅ Conclusion
+
+If you run more than one framework in a single product, this consolidation could save you a lot of DevOps work. But compare the cost and limits with your current options before moving.
+
+## 📚 Sources
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- laravel.com/go/docs
+`,
+    },
+    {
+        id: 57,
+        lang: 'en',
+        title: 'When to Stay on PHP and When to Move to Go or Rust: A Decision Framework',
+        summary: 'A practical framework to help you choose the language for your next project, with hybrid options and questions to answer before switching.',
+        date: '2026-12-17',
+        tags: [
+            'Laravel',
+            'PHP',
+            'Go',
+            'Rust',
+            'Software Architecture',
+        ],
+        slug: 'php-vs-go-vs-rust-decision-framework-en',
+        author: authorMostefaBoudjema,
+        coverImage: cover47,
+        readingTime: '7 min read',
+        published: true,
+        category: 'Web Development',
+        updatedAt: '2026-12-17',
+        metaDescription: 'When to use Laravel PHP and when to move to Laravel Go or Laravel Rust? A practical decision framework and hybrid approaches for your projects.',
+        excerpt: 'The right questions matter more than the faster language. A simple decision framework, plus the idea of combining PHP with Go or Rust.',
+        content: `
+
+## 🧭 Start from the problem, not the language
+
+After the launch of Laravel Rust and Laravel Go, performance is tempting. But a language is a means, and the first question is always: what problem am I trying to solve?
+
+This article is my personal opinion based on the published information, not an official Laravel recommendation.
+
+---
+
+## ❓ 6 questions before you decide
+
+1. **Is performance really the bottleneck?** Measure first, it may be queries or caching
+2. **What is your team’s experience?** Learning a new language costs time and mistakes
+3. **What is your load?** Many apps will never reach PHP’s limits
+4. **Do you need real time or heavy processing?** This is where Go and Rust shine
+5. **How mature are the packages you depend on?** The PHP ecosystem is far more mature today
+6. **Can you accept beta risk?** Both frameworks are new and may change before 1.0
+
+---
+
+## 📊 A simple decision table
+
+| Situation | Suggestion |
+|-----------|------------|
+| Dashboards, management systems, CRUD apps | PHP with Laravel |
+| High-load API or latency-sensitive service | Try Laravel Go |
+| Critical service where you want more compile-time guarantees | Try Laravel Rust |
+| An existing project that works well | Do not rewrite it without a strong reason |
+
+---
+
+## 🔀 The hybrid approach
+
+You do not have to pick a single language. You can:
+
+- Keep PHP for the admin panel and complex business logic
+- Write performance-sensitive services in Go or Rust
+- Deploy everything on one platform, which is what the new Laravel Cloud suggests
+
+⚠️ But hybrid means more maintenance complexity, so only use it for a clear reason.
+
+---
+
+## 🧪 How to experiment safely
+
+1. Pick a small, separate service (a webhook, for example)
+2. Rewrite it with Laravel Go in a test project
+3. Compare performance and complexity with the current version
+4. Decide based on your own numbers
+
+---
+
+## ✅ Conclusion
+
+There is no absolutely "best" framework. Choose the tool that solves your problem with the least complexity, and try the new one in small doses.
+
+## 📚 Sources
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- laravel.com/blog/introducing-laravel-for-go
+`,
+    },
+    {
+        id: 58,
+        lang: 'fr',
+        title: 'Laravel Rust et Laravel Go : tout ce qui a été annoncé et ce que cela change pour les développeurs PHP',
+        summary: 'Un résumé clair de l’annonce de Laravel : deux nouveaux frameworks pour Rust et Go, l’extension de Laravel Cloud, et ce qui change (ou non) pour les développeurs Laravel PHP.',
+        date: '2026-12-08',
+        tags: [
+            'Laravel',
+            'Laravel Rust',
+            'Laravel Go',
+            'PHP',
+            'Actualité tech',
+        ],
+        slug: 'laravel-rust-and-laravel-go-announcement-fr',
+        author: authorMostefaBoudjema,
+        coverImage: cover38,
+        readingTime: '5 min de lecture',
+        published: true,
+        category: 'Développement web',
+        updatedAt: '2026-12-08',
+        metaDescription: 'Découvrez les annonces bêta de Laravel Rust et Laravel Go, le nouveau support de Rails, Django, Go et Rust dans Laravel Cloud, et ce que cela implique pour les développeurs Laravel PHP.',
+        excerpt: 'En quelques jours, Laravel a annoncé deux nouveaux frameworks hors de PHP. L’essentiel en bref : ce qu’ils sont, les nouveautés de Laravel Cloud, et si les développeurs PHP doivent s’inquiéter.',
+        content: `
+
+## 🚀 Que s’est-il passé exactement ?
+
+Début décembre 2026, Laravel a fait un grand pas : sortir du monde PHP.
+
+✅ **Laravel Rust :** un framework open source pour Rust, disponible dès maintenant en **bêta**.
+✅ **Laravel Go :** un framework full-stack pour Go, dont la première bêta est sortie un jour après Laravel Rust.
+✅ **Laravel Cloud :** la plateforme exécute désormais des applications Rails, Django, Go et Rust, en plus de Laravel, Symfony, Node et d’autres.
+
+---
+
+## 🦀 Qu’est-ce que Laravel Rust ?
+
+C’est un framework qui offre aux développeurs Rust la même expérience « batteries incluses » que celle des développeurs Laravel. Au lieu de passer les premières heures d’un projet à assembler un routeur, un ORM, une file d’attente et l’authentification, vous démarrez directement sur votre première fonctionnalité.
+
+📌 Laravel indique qu’il a été conçu de zéro, et non porté ligne par ligne depuis Laravel PHP, et qu’il produit **un seul binaire** qui s’exécute sans interpréteur ni cycle de démarrage.
+
+---
+
+## 🐹 Qu’est-ce que Laravel Go ?
+
+Un framework full-stack construit directement sur le paquet standard net/http de Go et sur les goroutines, **sans framework web tiers** en dessous. Il inclut :
+
+- Routage et middleware
+- Sessions et authentification
+- Modèles de base de données
+- Files d’attente et e-mails
+- Workflows
+- Outils de test
+
+Il prend aussi en charge Inertia.js avec React, Vue et Svelte.
+
+---
+
+## ☁️ Quoi de neuf dans Laravel Cloud ?
+
+Laravel explique que les équipes mélangent désormais plusieurs frameworks dans un même produit : la plateforme détecte donc votre framework après le push du dépôt et renseigne les commandes de build et de démarrage. Un nouveau serveur **Cloud MCP** permet aussi à des agents de code de gérer vos applications et vos déploiements.
+
+---
+
+## 🐘 Et Laravel PHP ?
+
+🔴 **Rien ne change.** Laravel PHP reste entièrement maintenu et supporté, et la même annonce lui a apporté deux nouveaux outils open source pour travailler avec des agents IA : Agent Kit et Converse.
+
+---
+
+## ⚠️ Un avertissement important
+
+Les deux frameworks sont en **bêta**. Attendez-vous à des aspérités et à des changements incompatibles avant la 1.0. Essayez-les d’abord sur des projets secondaires.
+
+---
+
+## 📚 Sources
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- laravel.com/blog/introducing-laravel-for-go
+- laravel.com/go
+`,
+    },
+    {
+        id: 59,
+        lang: 'fr',
+        title: 'Laravel Rust ou Laravel Go : lequel apprendre en premier ?',
+        summary: 'Une comparaison pratique des deux nouveaux frameworks Laravel : philosophie, syntaxe et courbe d’apprentissage, avec une recommandation selon votre profil.',
+        date: '2026-12-09',
+        tags: [
+            'Laravel Rust',
+            'Laravel Go',
+            'Rust',
+            'Go',
+            'Comparatif',
+        ],
+        slug: 'laravel-rust-vs-laravel-go-which-to-learn-fr',
+        author: authorMostefaBoudjema,
+        coverImage: cover39,
+        readingTime: '6 min de lecture',
+        published: true,
+        category: 'Développement web',
+        updatedAt: '2026-12-09',
+        metaDescription: 'Laravel Rust contre Laravel Go : philosophie, syntaxe, courbe d’apprentissage, et quand un développeur Laravel PHP doit choisir l’un ou l’autre.',
+        excerpt: 'Deux nouveaux frameworks Laravel et une question : par lequel commencer ? Nous les comparons calmement et vous proposons une grille de décision.',
+        content: `
+
+## 🤔 Pourquoi deux frameworks et pas un seul ?
+
+Taylor Otwell a expliqué que Go et Rust apportent tous deux un gain de performance important par rapport à Laravel PHP, mais que chaque langage a sa personnalité, d’où un équilibre différent pour Laravel Go par rapport à Laravel Rust.
+
+---
+
+## ⚖️ Comparaison rapide
+
+| Aspect | Laravel Rust | Laravel Go |
+|--------|--------------|------------|
+| Statut | Bêta, open source | Bêta |
+| Philosophie | Conçu de zéro, avec une part de « magie » dans la syntaxe | Go idiomatique à 100 %, sans chercher à en faire autre chose |
+| Fondation | Binaire unique, sans interpréteur | Paquet standard net/http et goroutines |
+| Apprentissage | Courbe plus raide (propriété et emprunt) | Courbe plus douce, syntaxe simple |
+| Temps de compilation | Généralement plus long | Rapide |
+
+📌 Laravel décrit la différence ainsi : Go renonce à un peu de la « magie » de Rust en échange de compilations très rapides, d’un faible usage disque et d’une syntaxe simple.
+
+---
+
+## 🧭 Quand choisir Laravel Go
+
+✅ Vous voulez une application fonctionnelle rapidement
+✅ Votre équipe est mixte et n’a pas d’expérience Rust
+✅ Vous construisez une application avec un frontend Vue ou React via Inertia
+✅ Vous préférez une syntaxe directe et facile à lire
+
+## 🧭 Quand choisir Laravel Rust
+
+✅ Vous voulez davantage de garanties à la compilation
+✅ Vous avez une vraie expérience de Rust, ou une vraie envie de l’apprendre
+✅ Vous construisez un service sensible à la performance ou à la fiabilité
+
+---
+
+## 💡 Ma recommandation en tant que développeur Laravel PHP
+
+C’est un avis personnel, pas une information officielle : si vous venez de PHP, commencez par **Laravel Go**. La syntaxe est plus simple, le temps jusqu’à une première application est plus court, et vous retrouverez plus vite les mêmes concepts (routage, modèles, files d’attente). Gardez Rust pour plus tard, quand vous aurez réellement besoin de ce qu’il offre.
+
+---
+
+## ⚠️ Rappel
+
+Les deux frameworks sont en bêta. Ne construisez pas de système critique en production dessus avant de bien les tester.
+
+## 📚 Sources
+
+- laravel.com/blog/introducing-laravel-for-go
+- laravel.com/rust
+`,
+    },
+    {
+        id: 60,
+        lang: 'fr',
+        title: 'Laravel PHP est-il mort ? Pourquoi la réponse est non',
+        summary: 'Avec le lancement de Laravel Rust et Laravel Go, beaucoup de développeurs PHP s’inquiètent. Nous démêlons les craintes et rappelons ce que Laravel a réellement dit.',
+        date: '2026-12-10',
+        tags: [
+            'Laravel',
+            'PHP',
+            'Avenir de PHP',
+            'Laravel Rust',
+            'Laravel Go',
+        ],
+        slug: 'is-laravel-php-dead-fr',
+        author: authorMostefaBoudjema,
+        coverImage: cover40,
+        readingTime: '5 min de lecture',
+        published: true,
+        category: 'Développement web',
+        updatedAt: '2026-12-10',
+        metaDescription: 'Laravel PHP est-il fini après Laravel Rust et Laravel Go ? Les faits, ce que Laravel a dit, et comment protéger votre carrière de développeur.',
+        excerpt: 'Les gros titres laissent croire que Laravel quitte PHP. La vérité est plus simple. Voici ce qu’il faut savoir avant de s’inquiéter.',
+        content: `
+
+## 😨 Les craintes courantes
+
+Après les annonces de Laravel Rust et Laravel Go, une question circule chez les développeurs : PHP va-t-il être abandonné ? Dois-je apprendre un nouveau langage maintenant ?
+
+Séparons l’impression de l’information.
+
+---
+
+## ✅ Ce que Laravel a dit explicitement
+
+📌 **Laravel PHP est entièrement maintenu et supporté.** Le jour même de l’annonce, il a aussi reçu deux outils open source, Agent Kit et Converse, pour mettre des agents IA au travail.
+
+📌 L’idée de l’annonce est que de nombreuses équipes, dont celles de Laravel et ses clients, écrivent désormais du Go et du Rust à côté de PHP. Le but est d’apporter la **même philosophie** à ces langages, pas de remplacer PHP.
+
+---
+
+## 🧠 Pourquoi PHP reste pertinent
+
+- La plupart des applications (tableaux de bord, systèmes de gestion, API classiques) n’ont pas besoin de performances décuplées
+- L’écosystème Laravel actuel est mature : Filament, Livewire, Inertia et de nombreux paquets prêts à l’emploi
+- La vitesse de développement en PHP est très élevée pour les projets clients
+
+---
+
+## 📈 En quoi cette extension vous sert
+
+Avoir Go et Rust dans la famille Laravel signifie que, dans un même projet, vous pouvez garder PHP pour la partie administration et utiliser un langage plus rapide pour les parties sensibles. Les concepts que vous connaissez (routage, middleware, modèles, files d’attente) vous seront familiers.
+
+---
+
+## 🎯 Que faire maintenant
+
+1. Continuez en PHP, rien ne presse
+2. Essayez Laravel Go sur un projet secondaire pour vous forger votre propre avis
+3. Apprenez les bases de Go, un investissement à faible coût
+
+---
+
+## ✅ Conclusion
+
+L’annonce est une **extension** de la famille Laravel, pas la fin de PHP. Posez-vous plutôt cette question : quel projet profiterait réellement d’un langage plus rapide ?
+
+## 📚 Sources
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+`,
+    },
+    {
+        id: 61,
+        lang: 'fr',
+        title: 'Lire les benchmarks de Laravel Rust sans le battage : que signifient-ils vraiment ?',
+        summary: 'Nous analysons les chiffres de performance annoncés pour Laravel Rust face à Rocket, Beego, Rails, Django et Laravel PHP, et expliquons les limites de ces chiffres.',
+        date: '2026-12-11',
+        tags: [
+            'Laravel Rust',
+            'Performance',
+            'Benchmarks',
+            'Rust',
+            'PHP',
+        ],
+        slug: 'laravel-rust-benchmarks-explained-fr',
+        author: authorMostefaBoudjema,
+        coverImage: cover41,
+        readingTime: '6 min de lecture',
+        published: true,
+        category: 'Développement web',
+        updatedAt: '2026-12-11',
+        metaDescription: 'Analyse des benchmarks de Laravel Rust : 1 774 requêtes par seconde face à Rocket, Beego, Rails et Django. Faut-il quitter PHP pour autant ?',
+        excerpt: 'Les chiffres sont frappants, mais un chiffre sans contexte peut tromper. Nous expliquons comment lire ces résultats et quelles questions poser.',
+        content: `
+
+## 📊 Les chiffres annoncés
+
+Selon des tests réalisés par Laravel lui-même :
+
+| Framework | Langage | Requêtes par seconde (pic) | Temps de réveil après mise à zéro (ms) |
+|-----------|---------|----------------------------|----------------------------------------|
+| Laravel Rust | Rust | 1 774 | 154 |
+| Rocket | Rust | 1 623 | 156 |
+| Beego | Go | 1 596 | 154 |
+| Rails | Ruby | 253 | 259 |
+| Django | Python | 183 | 350 |
+
+Laravel affirme aussi que Laravel Rust a traité **18 fois** le pic de requêtes par seconde de Laravel PHP sur la même application et la même instance.
+
+---
+
+## 🔍 Que retenir du tableau ?
+
+✅ Laravel Rust se situe dans le même voisinage que des frameworks Rust et Go établis comme Rocket et Beego, sans les devancer de beaucoup
+✅ Le grand écart se fait face à Rails, Django et PHP, c’est-à-dire les langages interprétés
+✅ Le temps de réveil après mise à zéro est bon, ce qui compte pour les petites applications qui dorment quand personne ne les visite
+
+---
+
+## ⚠️ Les questions à poser
+
+🔴 **Qui a fait le test ?** Ce sont les chiffres de l’entreprise elle-même, pas une étude indépendante.
+🔴 **Quel type d’application ?** Tester une application simple ne représente pas forcément la vôtre.
+🔴 **Où est votre goulot d’étranglement ?** Dans la plupart des applications métier, c’est la base de données ou le réseau, pas le langage du backend.
+
+---
+
+## 💡 Une règle pratique
+
+Avant de changer de langage pour la performance :
+
+1. Mesurez votre application actuelle et repérez où part le temps
+2. Optimisez d’abord les requêtes et le cache
+3. Si le problème reste dans le traitement des requêtes lui-même, envisagez alors Go ou Rust
+
+---
+
+## ✅ Conclusion
+
+Les chiffres sont encourageants et méritent un essai, mais ils sont un point de départ pour tester, pas une raison suffisante de réécrire une application qui fonctionne bien. Refaites la mesure sur votre propre application.
+
+## 📚 Sources
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- phparch.com (couverture de l’annonce)
+`,
+    },
+    {
+        id: 62,
+        lang: 'fr',
+        title: 'Créer une API avec Laravel Go : premiers pas et structure du projet',
+        summary: 'Une visite pratique d’un projet Laravel Go : fichiers de routes Web et API, premières routes et prérequis, pour démarrer une API rapidement.',
+        date: '2026-12-12',
+        tags: [
+            'Laravel Go',
+            'API',
+            'Go',
+            'Routage',
+            'Tutoriel',
+        ],
+        slug: 'building-api-with-laravel-go-getting-started-fr',
+        author: authorMostefaBoudjema,
+        coverImage: cover42,
+        readingTime: '7 min de lecture',
+        published: true,
+        category: 'Développement web',
+        updatedAt: '2026-12-12',
+        metaDescription: 'Guide de démarrage pour créer une API avec Laravel Go : prérequis, fichiers de routes, définition des routes, middleware et base de données.',
+        excerpt: 'À quoi ressemble un projet Laravel Go, et où placer vos routes d’API ? Voici votre point de départ.',
+        content: `
+
+## 🧰 Prérequis
+
+D’après la documentation officielle, il vous faut :
+
+- **Go** version 1.27 ou supérieure
+- **Node.js** et **Git**
+
+📌 Rappel : Laravel Go est en bêta, et des changements incompatibles peuvent survenir avant la 1.0.
+
+---
+
+## 🗂️ Les fichiers de routes
+
+Les routes vivent dans deux fonctions du paquet routes, **Web** et **API**, transmises à Laravel depuis bootstrap/app.go :
+
+\`\`\`go
+package bootstrap
+
+import (
+    laravel "go.laravel.com"
+
+    "app/routes"
+)
+
+func Options() laravel.Options {
+    return laravel.Options{
+        Routes: laravel.Routes{
+            Web:    routes.Web,
+            API:    routes.API,
+            Health: "/up",
+        },
+    }
+}
+\`\`\`
+
+Remarquez la route Health sur /up : un point d’accès prêt à l’emploi pour la supervision derrière un répartiteur de charge.
+
+---
+
+## 🛣️ Définir vos premières routes
+
+Une route associe un chemin à une fonction de traitement (handler). L’exemple suivant vient de la documentation (pour la fonction Web), et vous pouvez vous attendre à la même forme dans la fonction API :
+
+\`\`\`go
+func Web(route *routing.Router, cfg *config.Config) {
+    route.Get("/users", users.Index)
+    route.Get("/users/{user}", users.Show)
+    route.Post("/users", users.Store)
+}
+\`\`\`
+
+Un handler est une fonction qui reçoit la requête et renvoie une réponse :
+
+\`\`\`go
+route.Get("/greeting", func(r *web.Request) *web.Response {
+    return web.Text("Hello World")
+})
+\`\`\`
+
+📌 Pour renvoyer du JSON, consultez la section Réponses de la documentation pour trouver la bonne fonction. Je préfère ne pas deviner son nom ici.
+
+---
+
+## 🛡️ Middleware
+
+Vous pouvez attacher un middleware à une route précise, par exemple pour vérifier la signature d’un webhook :
+
+\`\`\`go
+route.Middleware(stripe.VerifySignature{}).Post("/webhooks/stripe", webhooks.Stripe)
+\`\`\`
+
+---
+
+## 🗄️ Base de données
+
+Un nouveau projet est configuré par défaut pour PostgreSQL. Vous pouvez passer à SQLite ou MySQL en remplaçant le pilote dans bootstrap/app.go et en important le paquet correspondant (go.laravel.com/db/sqlite ou go.laravel.com/db/mysql).
+
+---
+
+## ✅ Validation des entrées
+
+Laravel Go décrit les données entrantes (formulaires et JSON) sous forme de **structs Go** ordinaires avec des balises json et une méthode Rules, et fournit validation.Sometimes pour distinguer un champ omis d’un champ envoyé explicitement à null dans les requêtes PATCH.
+
+---
+
+## 🚀 Compiler et lancer
+
+\`\`\`bash
+npm run build
+go build -o app .
+./app
+\`\`\`
+
+Le résultat est un exécutable unique prêt à être déployé.
+
+---
+
+## ✅ Étape suivante
+
+Commencez par une seule ressource (par exemple users) et écrivez ses actions Index, Show et Store, puis ajoutez validation et middleware. Mon conseil : construisez une version réduite d’une API existante avant de décider de migrer.
+
+## 📚 Sources
+
+- laravel.com/go/docs
+- laravel.com/go/docs/routing
+`,
+    },
+    {
+        id: 63,
+        lang: 'fr',
+        title: 'Laravel Go avec Inertia : des frontends Vue et React sur un backend Go',
+        summary: 'Comment Laravel Go prend en charge Inertia avec React, Vue et Svelte, quelle est la configuration par défaut, et comment cela fonctionne avec le SSR.',
+        date: '2026-12-13',
+        tags: [
+            'Laravel Go',
+            'Inertia',
+            'Vue',
+            'React',
+            'Full-Stack',
+        ],
+        slug: 'laravel-go-inertia-vue-react-fr',
+        author: authorMostefaBoudjema,
+        coverImage: cover43,
+        readingTime: '6 min de lecture',
+        published: true,
+        category: 'Développement web',
+        updatedAt: '2026-12-13',
+        metaDescription: 'Découvrez comment Laravel Go fonctionne avec Inertia, React et Vue : configuration par défaut, pages Inertia dans les routes et rendu côté serveur (SSR).',
+        excerpt: 'Vous voulez un frontend Vue ou React moderne sans construire d’API séparée ? Laravel Go prend en charge Inertia nativement.',
+        content: `
+
+## 🔌 Qu’est-ce qu’Inertia et pourquoi est-ce important ?
+
+Inertia permet de construire une application monopage (SPA) avec Vue ou React sans API séparée : le routage, l’authentification et le chargement des données restent côté serveur, et le navigateur reçoit une application complète.
+
+Laravel Go est livré avec Inertia **intégré**, et prend en charge React, Vue et Svelte.
+
+---
+
+## 🧱 La configuration par défaut
+
+D’après la documentation, une nouvelle application est préparée avec :
+
+- Inertia
+- React avec TypeScript
+- Tailwind
+- Vite Plus
+
+📌 Si vous êtes plutôt Vue, consultez la section sur le choix du frontend dans la documentation pour savoir comment activer Vue à la place de React.
+
+---
+
+## 🛣️ Une page Inertia directement depuis la route
+
+Quand la page est statique (aucune logique de traitement), la route peut afficher elle-même un composant Inertia :
+
+\`\`\`go
+route.Inertia("/pricing", "Pricing")
+\`\`\`
+
+Quand vous avez besoin de données de la base, vous pouvez transmettre les résultats d’une requête à une page Inertia depuis un handler. C’est un vrai point fort : les modèles Go sont de simples structs et peuvent être passés à la page.
+
+---
+
+## ⚡ Rendu côté serveur (SSR)
+
+Pour activer le SSR :
+
+1. Définissez la variable INERTIA_SSR=true
+2. Compilez avec npm run build:ssr au lieu de npm run build
+3. Lancez bootstrap/ssr/app.js avec Node à côté de votre application
+
+\`\`\`bash
+npm run build:ssr
+go build -o app .
+node bootstrap/ssr/app.js
+./app
+\`\`\`
+
+📌 Cela signifie que le déploiement comprendra deux processus : le binaire Go et un processus Node pour le SSR.
+
+---
+
+## 🧠 Pourquoi cette combinaison séduit
+
+✅ Un backend rapide dans un langage compilé
+✅ La même expérience Inertia que vous connaissez avec Laravel PHP
+✅ Votre équipe frontend travaille comme d’habitude avec Vue ou React
+✅ Pas de couche d’API supplémentaire pour les applications pilotées par le frontend
+
+---
+
+## ⚠️ Remarques
+
+- Le framework est toujours en bêta
+- Consultez la section Inertia de la documentation pour les props partagées et les formulaires
+
+## 📚 Sources
+
+- laravel.com/go
+- laravel.com/go/docs/0.x/installation
+`,
+    },
+    {
+        id: 64,
+        lang: 'fr',
+        title: 'Laravel Rust pour les développeurs PHP : carte des concepts et parcours d’apprentissage',
+        summary: 'Ce qui se transpose de votre expérience Laravel, ce que vous apprendrez de zéro en Rust, et un plan d’apprentissage pratique avant d’essayer Laravel Rust.',
+        date: '2026-12-14',
+        tags: [
+            'Laravel Rust',
+            'Rust',
+            'Apprendre Rust',
+            'PHP',
+            'Parcours d’apprentissage',
+        ],
+        slug: 'laravel-rust-for-php-developers-fr',
+        author: authorMostefaBoudjema,
+        coverImage: cover44,
+        readingTime: '7 min de lecture',
+        published: true,
+        category: 'Développement web',
+        updatedAt: '2026-12-14',
+        metaDescription: 'Guide pour les développeurs Laravel PHP qui passent à Laravel Rust : concepts communs, ce qu’il faut apprendre en Rust et plan pratique depuis zéro.',
+        excerpt: 'Rust est très différent de PHP. Cette carte vous aide à voir ce que vous savez déjà et ce qu’il vous reste à apprendre.',
+        content: `
+
+## 🎯 L’idée
+
+Laravel Rust s’adresse clairement aux développeurs Rust qui veulent l’expérience Laravel, et aux développeurs Laravel passés à Rust à qui « la manière Laravel » manque. Alors, comment un développeur PHP y arrive-t-il ?
+
+---
+
+## ✅ Ce que vous savez déjà
+
+Les concepts appris avec Laravel ne seront pas perdus :
+
+- Le routage, et l’idée de contrôleurs et de middleware
+- Les modèles, les bases de données et les relations
+- Les files d’attente et les tâches planifiées
+- L’authentification et les autorisations
+- L’organisation du projet et la philosophie « partir de la fonctionnalité »
+
+📌 Laravel dit que le problème Rust que le framework résout, c’est de passer vos premières heures à assembler vous-même un routeur, un ORM, une file d’attente et l’authentification.
+
+---
+
+## 🦀 Ce que vous apprendrez de zéro
+
+Ce sont des concepts généraux de Rust que vous rencontrerez forcément :
+
+1. **Propriété (ownership) et emprunt (borrowing) :** qui possède une valeur et qui l’emprunte, la plus grande différence avec PHP
+2. **Types stricts :** tout a un type, vérifié à la compilation
+3. **Result et Option :** gérer les erreurs et les valeurs vides au lieu des exceptions et de null
+4. **Traits :** proches des interfaces, mais plus puissants
+5. **Programmation asynchrone (async) :** essentielle pour les applications web
+
+---
+
+## 🗺️ Un plan d’apprentissage sur 4 semaines
+
+| Semaine | Objectif |
+|---------|----------|
+| 1 | Bases de Rust : variables, types, fonctions, propriété |
+| 2 | Result, Option, traits et gestion des erreurs |
+| 3 | async, et un petit programme qui parle HTTP |
+| 4 | Essayer Laravel Rust sur un petit projet et lire la documentation |
+
+---
+
+## 🚀 Comment démarrer avec le framework
+
+- Le paquet est publié sur crates.io sous le nom laravel-rust
+- La documentation et les informations sont sur laravel.com/rust
+
+📌 Le framework est nouveau et en bêta, et Laravel lui-même précise qu’il faut s’attendre à quelques aspérités.
+
+---
+
+## ✅ Conclusion
+
+Vous ne partirez pas de zéro : la philosophie vous est familière, et la nouveauté, c’est le langage lui-même. Commencez par les bases, puis essayez le framework.
+
+## 📚 Sources
+
+- laravel.com/rust
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+`,
+    },
+    {
+        id: 65,
+        lang: 'fr',
+        title: 'Applications temps réel avec Laravel Go : diffusion, Reverb et Live Props',
+        summary: 'Comment Laravel Go fournit la diffusion d’événements via WebSockets avec un serveur Reverb écrit en Go, des canaux privés et de présence, et les Live Props d’Inertia.',
+        date: '2026-12-15',
+        tags: [
+            'Laravel Go',
+            'Reverb',
+            'WebSockets',
+            'Temps réel',
+            'Inertia',
+        ],
+        slug: 'laravel-go-realtime-reverb-live-props-fr',
+        author: authorMostefaBoudjema,
+        coverImage: cover45,
+        readingTime: '6 min de lecture',
+        published: true,
+        category: 'Développement web',
+        updatedAt: '2026-12-15',
+        metaDescription: 'Découvrez les fonctions temps réel de Laravel Go : diffusion d’événements, canaux publics, privés et de présence, serveur Reverb et Live Props avec Inertia.',
+        excerpt: 'Notifications instantanées, chat, tableaux de bord qui se mettent à jour seuls... comment Laravel Go gère le temps réel sans que vous construisiez un système WebSocket vous-même.',
+        content: `
+
+## ⚡ Le temps réel sans la galère
+
+Construire un système WebSocket de zéro est l’une des tâches les plus épuisantes pour un développeur. Laravel Go cherche à supprimer cette charge avec trois pièces reliées entre elles.
+
+---
+
+## 📡 1. Diffusion d’événements (Broadcasting)
+
+N’importe quel événement peut être diffusé via WebSockets. Vous implémentez la méthode **BroadcastOn** sur le struct de l’événement pour choisir les canaux, et le framework prend en charge :
+
+- Les canaux **publics**
+- Les canaux **privés**
+- Les canaux de **présence**
+
+Laravel gère l’autorisation des canaux et la livraison via Reverb au travers de votre file d’attente. Les canaux privés et de présence sont autorisés avec les mêmes outils de requête que ceux des handlers HTTP.
+
+---
+
+## 🖥️ 2. Un serveur Reverb écrit en Go
+
+Le framework inclut un serveur **Reverb** écrit en Go :
+
+- En local : vous le lancez vous-même pendant le développement
+- En production : vous passez à Reverb managé sur Laravel Cloud
+
+---
+
+## 🌐 3. Le frontend
+
+En React, vous vous abonnez au canal privé et traitez les événements entrants avec le hook **useEcho** de Laravel Echo.
+
+---
+
+## 🔄 4. Live Props : des pages qui se rafraîchissent seules
+
+L’une des plus belles fonctionnalités : vous rattachez un événement de diffusion à une prop d’une page Inertia avec **inertia.Live**. Quand l’événement se déclenche, les navigateurs connectés rafraîchissent automatiquement cette seule prop via WebSockets, sans code WebSocket manuel.
+
+---
+
+## 💡 Idées concrètes pour vos projets
+
+| Idée | Usage |
+|------|-------|
+| Tableau de bord des commandes | Les nouvelles commandes apparaissent instantanément |
+| Notifications dans l’application | Un canal privé par utilisateur |
+| Salon de discussion | Canaux de présence pour voir qui est en ligne |
+| Tableau d’enchères | La meilleure offre se met à jour en direct |
+
+---
+
+## ⚠️ Remarques
+
+- Le framework est toujours en bêta
+- Consultez les sections Broadcasting et Live Props de la documentation pour la syntaxe exacte
+
+## 📚 Sources
+
+- laravel.com/go
+- laravel.com/blog/introducing-laravel-for-go
+`,
+    },
+    {
+        id: 66,
+        lang: 'fr',
+        title: 'Déployer des applications Go, Rust, Rails et Django sur Laravel Cloud',
+        summary: 'Un guide du nouveau support multi-langages de Laravel Cloud : détection automatique du framework, files d’attente, domaines, et étapes pour déployer une application Go.',
+        date: '2026-12-16',
+        tags: [
+            'Laravel Cloud',
+            'Déploiement',
+            'Go',
+            'Rust',
+            'DevOps',
+        ],
+        slug: 'deploy-go-rust-rails-django-laravel-cloud-fr',
+        author: authorMostefaBoudjema,
+        coverImage: cover46,
+        readingTime: '6 min de lecture',
+        published: true,
+        category: 'Développement web',
+        updatedAt: '2026-12-16',
+        metaDescription: 'Découvrez le nouveau support de Laravel Cloud pour Go, Rust, Rails et Django : détection automatique, files d’attente, déploiement et Cloud MCP.',
+        excerpt: 'Laravel Cloud n’est plus une plateforme réservée à PHP. Quels frameworks sont pris en charge, comment se passe le déploiement, et à quoi faire attention ?',
+        content: `
+
+## ☁️ Laravel Cloud dépasse PHP
+
+Laravel Cloud exécute désormais : Laravel, Symfony, Rails, Django, FastAPI, Flask, Express, NestJS, Hono, Next.js, Nuxt, TanStack Start, Go et Rust.
+
+📌 Vous poussez votre dépôt, et la plateforme détecte le framework et renseigne automatiquement les commandes de build et de démarrage.
+
+---
+
+## 🧩 Que propose la plateforme ?
+
+✅ Ressources managées, mise à l’échelle automatique et workers pour chaque framework
+✅ Achat de domaine depuis la plateforme, ou domaine que vous possédez déjà, avec DNS et TLS gérés
+✅ Limites de dépenses définies par environnement
+✅ Les tâches planifiées et les files d’attente continuent de tourner même quand l’application dort
+
+---
+
+## 📬 Files d’attente : une différence importante
+
+| Framework | Files d’attente |
+|-----------|-----------------|
+| Laravel, Symfony, Rails, Laravel Rust | Files managées qui s’adaptent au retard accumulé |
+| Python, Go, Node | Les tâches en arrière-plan tournent sur des clusters de workers |
+
+📌 Cela signifie qu’une application Laravel Go demande une configuration des tâches en arrière-plan différente d’une application Laravel Rust.
+
+---
+
+## 🐹 Déployer une application Laravel Go
+
+La documentation décrit les étapes de build en local :
+
+\`\`\`bash
+npm run build
+go build -o app .
+./app
+\`\`\`
+
+Pointez ensuite votre service de supervision ou votre répartiteur de charge vers la route de santé /up. Sur Cloud, suivez la section déploiement de la documentation.
+
+---
+
+## 🤖 Cloud MCP
+
+Une nouvelle fonctionnalité qui permet à des agents de code comme Claude, Cursor et ChatGPT de consulter vos applications, environnements et déploiements, et de les gérer en votre nom.
+
+⚠️ Réfléchissez bien aux permissions que vous donnez à un agent avant de le connecter à vos déploiements.
+
+---
+
+## 🏢 Pour les équipes sensibles
+
+Laravel Private Cloud reste disponible pour les équipes qui ont besoin de nœuds dédiés et d’une isolation pour la conformité.
+
+---
+
+## ✅ Conclusion
+
+Si vous exploitez plusieurs frameworks dans un même produit, cette consolidation peut vous faire gagner beaucoup de travail DevOps. Mais comparez le coût et les limites avec vos solutions actuelles avant de migrer.
+
+## 📚 Sources
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- laravel.com/go/docs
+`,
+    },
+    {
+        id: 67,
+        lang: 'fr',
+        title: 'Rester sur PHP ou passer à Go ou Rust ? Une grille de décision',
+        summary: 'Une grille pratique pour choisir le langage de votre prochain projet, avec des approches hybrides et les questions à se poser avant de changer.',
+        date: '2026-12-17',
+        tags: [
+            'Laravel',
+            'PHP',
+            'Go',
+            'Rust',
+            'Architecture logicielle',
+        ],
+        slug: 'php-vs-go-vs-rust-decision-framework-fr',
+        author: authorMostefaBoudjema,
+        coverImage: cover47,
+        readingTime: '7 min de lecture',
+        published: true,
+        category: 'Développement web',
+        updatedAt: '2026-12-17',
+        metaDescription: 'Quand utiliser Laravel PHP et quand passer à Laravel Go ou Laravel Rust ? Une grille de décision pratique et des approches hybrides pour vos projets.',
+        excerpt: 'Les bonnes questions comptent plus que le langage le plus rapide. Une grille de décision simple, et l’idée de combiner PHP avec Go ou Rust.',
+        content: `
+
+## 🧭 Partez du problème, pas du langage
+
+Après le lancement de Laravel Rust et Laravel Go, la performance est tentante. Mais un langage n’est qu’un moyen, et la première question reste toujours : quel problème suis-je en train de résoudre ?
+
+Cet article est mon avis personnel, fondé sur les informations publiées, et non une recommandation officielle de Laravel.
+
+---
+
+## ❓ 6 questions avant de décider
+
+1. **La performance est-elle vraiment le goulot d’étranglement ?** Mesurez d’abord, cela peut venir des requêtes ou du cache
+2. **Quelle est l’expérience de votre équipe ?** Apprendre un nouveau langage coûte du temps et des erreurs
+3. **Quelle est votre charge ?** Beaucoup d’applications n’atteindront jamais les limites de PHP
+4. **Avez-vous besoin de temps réel ou de traitements lourds ?** C’est là que Go et Rust brillent
+5. **Quelle est la maturité des paquets dont vous dépendez ?** L’écosystème PHP est aujourd’hui bien plus mature
+6. **Pouvez-vous accepter le risque de la bêta ?** Les deux frameworks sont nouveaux et peuvent changer avant la 1.0
+
+---
+
+## 📊 Un tableau de décision simple
+
+| Situation | Suggestion |
+|-----------|------------|
+| Tableaux de bord, systèmes de gestion, applications CRUD | PHP avec Laravel |
+| API à forte charge ou service sensible à la latence | Essayez Laravel Go |
+| Service critique avec davantage de garanties à la compilation | Essayez Laravel Rust |
+| Projet existant qui fonctionne bien | Ne le réécrivez pas sans raison solide |
+
+---
+
+## 🔀 L’approche hybride
+
+Vous n’avez pas à choisir un seul langage. Vous pouvez :
+
+- Garder PHP pour le panneau d’administration et la logique métier complexe
+- Écrire en Go ou Rust les services sensibles à la performance
+- Tout déployer sur une seule plateforme, ce que propose le nouveau Laravel Cloud
+
+⚠️ Mais l’hybride augmente la complexité de maintenance : ne l’utilisez que pour une raison claire.
+
+---
+
+## 🧪 Comment expérimenter sans risque
+
+1. Choisissez un petit service séparé (un webhook, par exemple)
+2. Réécrivez-le avec Laravel Go dans un projet de test
+3. Comparez performance et complexité avec la version actuelle
+4. Décidez sur la base de vos propres chiffres
+
+---
+
+## ✅ Conclusion
+
+Il n’existe pas de « meilleur » framework dans l’absolu. Choisissez l’outil qui résout votre problème avec le moins de complexité, et essayez le nouveau par petites doses.
+
+## 📚 Sources
+
+- laravel.com/blog/laravel-rust-and-laravel-cloud-for-every-framework
+- laravel.com/blog/introducing-laravel-for-go
+`,
+    },
 ];
 
 // Sort by updatedAt (descending: newest first)
@@ -7324,11 +9820,11 @@ const todayStr = `${yyyy}-${mm}-${dd}`;
 // Set NUXT_PUBLIC_USE_ALL_POSTS=true to display all posts even if scheduled for the future.
 const useAllPosts = process.env.NUXT_PUBLIC_USE_ALL_POSTS === 'true';
 
-const posts = useAllPosts
-    ? postsList
-    : postsList.filter(
-          (post) => new Date(post.updatedAt) <= new Date(todayStr),
-      );
+const posts = useAllPosts ?
+    postsList :
+    postsList.filter(
+        (post) => new Date(post.updatedAt) <= new Date(todayStr),
+    );
 
 const privates = postsList.filter(
     (post) => new Date(post.updatedAt) > new Date(todayStr),
