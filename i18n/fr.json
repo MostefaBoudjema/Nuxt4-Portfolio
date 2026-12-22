@@ -914,5 +914,6 @@
   "Optimized touch targets, clean typography, and full cross-device adaptation.": "Cibles tactiles optimisées, typographie propre et adaptation complète sur tous les appareils.",
   "Comprehensive oversight for records, user permissions, and batch data operations.": "Supervision complète des enregistrements, permissions utilisateurs et opérations de données par lots.",
   "Transparent workflows with real-time feedback and state validation at every step.": "Flux de travail transparents avec retours en temps réel et validation d'état à chaque étape.",
-  "Connected to robust API endpoints with automated validation, logging, and security auditing.": "Connecté à des endpoints API robustes avec validation automatisée, journalisation et audit de sécurité."
+  "Connected to robust API endpoints with automated validation, logging, and security auditing.": "Connecté à des endpoints API robustes avec validation automatisée, journalisation et audit de sécurité.",
+  "ask_a_question": "Poser une question"
 }

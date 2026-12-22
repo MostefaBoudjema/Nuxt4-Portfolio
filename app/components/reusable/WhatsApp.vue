@@ -1,6 +1,27 @@
 <template>
-    <a id="whatsapp" :href=whatsappLink data-aos="fade-up" target="_blank">
-        <NuxtImg :src="whatsappImag" width="90" height="90" alt="Icon" />
+    <a
+        id="whatsapp"
+        :href="whatsappLink"
+        data-aos="fade-up"
+        target="_blank"
+        class="flex items-center gap-2.5 sm:gap-3 rounded-full transition-all duration-300 bg-[#25D366] hover:bg-[#20bd5a] px-4 py-2 sm:px-5 sm:py-2.5 shadow-lg shadow-emerald-500/25"
+    >
+        <span class="text-white text-xs sm:text-sm font-medium whitespace-nowrap">
+            {{ t('ask_a_question') }}
+        </span>
+        <svg
+            class="w-5 h-5 sm:w-6 sm:h-6 text-white shrink-0"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
+            <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
+        </svg>
     </a>
 </template>
 
@@ -9,7 +30,7 @@ import settings from "~/configs";
 import { computed } from 'vue';
 import { useI18n } from 'vue-i18n';
 
-const { locale } = useI18n({ inheritLocale: true, useScope: 'global' });
+const { locale, t } = useI18n({ inheritLocale: true, useScope: 'global' });
 const whatsappNumber = settings.whatsappNumber; 
 
 const whatsappMessage = computed(() => {
@@ -26,31 +47,13 @@ const whatsappImag = settings.whatsapp;
 #whatsapp {
 	z-index: 99;
 	position: fixed;
-	bottom: 0px !important;
-	left: 5px !important;
+	bottom: 16px;
+	left: 16px;
+	will-change: transform;
+	transform: translateZ(0);
 }
 
-img {
-	width: 90px !important;
-}
-
-@media (max-width: 991px) {
-	#whatsapp {
-		bottom: 0px !important;
-		left: 5px !important;
-	}
-
-	img {
-		width: 95px !important;
-	}
-}
 #whatsapp:hover {
-    background: color-mix(in srgb, var(--green), transparent 20%);
-    transform: translateY(-10px);
-}
-
-#whatsapp {
-    will-change: transform;
-    transform: translateZ(0); /* Promote to compositor layer */
+    transform: translateY(-4px);
 }
 </style>
