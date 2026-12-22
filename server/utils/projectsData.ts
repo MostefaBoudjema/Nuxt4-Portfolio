@@ -156,15 +156,6 @@ const PROJECT_IMAGE_URLS={
     ],
   },
 
-  alphanex: {
-    img: '/images/projects/alphanex/0.webp',
-    projectImages: [
-      { id: 1, img: '/images/projects/alphanex/1.webp' },
-      { id: 2, img: '/images/projects/alphanex/2.webp' },
-      { id: 3, img: '/images/projects/alphanex/3.webp' },
-      { id: 4, img: '/images/projects/alphanex/4.webp' },
-    ],
-  },
 
   medicio: {
     img: '/images/projects/medicio/0.webp',
@@ -1197,101 +1188,7 @@ const allProjects=[
 
   },
 
-  {
-    id: 16,
-    title: 'Alphanex - Portfolio website',
-    hide: false,
-    category: 'Wordpress site',
-    link: 'Alphanex',
-    img: PROJECT_IMAGE_URLS.alphanex.img,
-    smallImages: [
-      { id: 1, ...SMALL_IMAGE_URLS.wordpress },
-      { id: 2, ...SMALL_IMAGE_URLS.php },
-      { id: 3, ...SMALL_IMAGE_URLS.jquery },
-    ],
-    singleProjectHeader: {
-      singleProjectTitle: "Alphanex - Portfolio website",
-      singleProjectDate: "16 Jan 2023",
-      singleProjectTag: "UI / Frontend",
-    },
-    projectImages: PROJECT_IMAGE_URLS.alphanex.projectImages,
-    projectInfo: {
-      clientHeading: "About Client",
-      companyInfos: [{
-        id: 1,
-        title: "Name",
-        details: "Alphanex",
-      },
-      {
-        id: 2,
-        title: "Services",
-        details: "UI Design & Frontend Development",
-      },
-      {
-        id: 3,
-        title: "Website",
-        details: "https://alphanex.fr/",
-      },
-
-      ],
-      objectivesHeading: "Objective",
-      objectivesDetails: "Objective16",
-      technologies: [{
-        title: "Tools & Technologies",
-        techs: [
-          "Wordpress",
-          "CSS",
-          "JavaScript",
-          "PHP",
-        ],
-      },],
-      projectDetailsHeading: "Challenge",
-      projectDetails: [{
-        id: 1,
-        details: "details16A",
-      },
-      {
-        id: 2,
-        details: "details16B",
-      },
-      {
-        id: 3,
-        details: "details16C",
-      },
-      {
-        id: 4,
-        details: "details16D",
-      },
-      ],
-      socialSharingsHeading: "Share This",
-      socialSharings: [{
-        id: 1,
-        name: "Twitter",
-        icon: "twitter",
-        url: "#",
-      },
-      {
-        id: 2,
-        name: "Instagram",
-        icon: "instagram",
-        url: "#",
-      },
-      {
-        id: 3,
-        name: "Facebook",
-        icon: "facebook",
-        url: "#",
-      },
-      {
-        id: 4,
-        name: "LinkedIn",
-        icon: "linkedin",
-        url: "#",
-      },
-      ],
-    },
-
-  },
+ 
  
   {
     id: 18,
