@@ -43,9 +43,9 @@ const configs: Configs = {
   whatsappNumber: import.meta.env.VITE_WHATSAPP_NUMBER || '213793692289',
   full_list: JSON.parse(
     import.meta.env.VITE_FULL_LIST ||
-      '[30,3,9,29,32,33,19,31,27,18,10,26,15,24,22,14,12,11,5,23,4,6,28,7,24,8,2,25,1,13,21,16,17,20]'
+      '[1,15,16,18,19,2,20,0,1,2,17,3,4,5,6,7,8,9,10,11,12,13,14]'
   ) as number[],
-  home_list: JSON.parse(import.meta.env.VITE_HOME_LIST || '[30,3,9,29,32,33]') as number[],
+  home_list: JSON.parse(import.meta.env.VITE_HOME_LIST || '[1,15,16,18,19,2]') as number[],
   show_cv: import.meta.env.VITE_SHOW_CV === 'true',
   show_pricing: import.meta.env.VITE_SHOW_SHOW_PRICING === 'true',
   show_multi_lang: import.meta.env.SHOW_MULTI_LANG === 'true',

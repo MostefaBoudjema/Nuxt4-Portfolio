@@ -621,7 +621,7 @@ const allProjects=[
   },
   
   {
-    id: 3,
+    id: 1,
     title: 'iAuto Multi-Module Automotive SaaS Platform',
     hide: false,
     category: 'Laravel Vue Application',
@@ -861,7 +861,7 @@ const allProjects=[
   
  
   {
-    id: 9,
+    id: 2,
     title: 'eStore - Ecommerce smartphone Store',
     hide: false,
     category: 'Laravel Vue Application',
@@ -1099,7 +1099,7 @@ const allProjects=[
   },
 
   {
-    id: 10,
+    id: 3,
     title: 'AnnabaPhone - Phones Store',
     hide: false,
     category: 'Wordpress site',
@@ -1205,7 +1205,7 @@ const allProjects=[
  
  
   {
-    id: 18,
+    id: 4,
     title: 'Medicio - Clinic Landing Page',
     hide: false,
     category: 'Nuxt Vue Web App',
@@ -1300,7 +1300,7 @@ const allProjects=[
 
   },
   {
-    id: 19,
+    id: 5,
     title: 'MediLab - Clinic Landing Page',
     hide: false,
     category: 'Nuxt Vue Web App',
@@ -1395,7 +1395,7 @@ const allProjects=[
 
   },
   {
-    id: 20,
+    id: 6,
     title: 'DentistCare - Dental Clinic Landing Page',
     hide: false,
     category: 'Nuxt Vue Web App',
@@ -1492,7 +1492,7 @@ const allProjects=[
     },
   },
   {
-    id: 21,
+    id: 7,
     title: 'Mellow - Hotel Landing Page',
     hide: false,
     category: 'Nuxt Vue Web App',
@@ -1588,7 +1588,7 @@ const allProjects=[
       ],
     }
   }, {
-    id: 22,
+    id: 8,
     title: 'Novara - Private School Landing Page',
     hide: false,
     category: 'Nuxt Vue Web App',
@@ -1685,7 +1685,7 @@ const allProjects=[
     }
   }
   , {
-    id: 23,
+    id: 9,
     title: 'Restaurantly - Restaurant Landing Page',
     hide: false,
     category: 'Nuxt Vue Web App',
@@ -1782,7 +1782,7 @@ const allProjects=[
     }
   }
   , {
-    id: 24,
+    id: 10,
     title: 'Platia - Restaurant Landing Page',
     hide: false,
     category: 'Nuxt Vue Web App',
@@ -1879,7 +1879,7 @@ const allProjects=[
     }
   }
   , {
-    id: 25,
+    id: 11,
     title: 'PizzaLicious - Restaurant Landing Page',
     hide: false,
     category: 'Nuxt Vue Web App',
@@ -1975,7 +1975,7 @@ const allProjects=[
       ],
     }
   }, {
-    id: 26,
+    id: 12,
     title: 'Ortho Dental - Orthodontic Training & Clinic Landing page',
     hide: false,
     category: 'Nuxt Vue Web App',
@@ -2072,7 +2072,7 @@ const allProjects=[
     },
   },
   {
-    id: 27,
+    id: 13,
     title: 'Ta3limi - Kindergarten Landing Page',
     hide: false,
     category: 'Nuxt Vue Web App',
@@ -2170,7 +2170,7 @@ const allProjects=[
     },
   },
   {
-    id: 28,
+    id: 14,
     title: 'Medic People Academy - Course Landing Page',
     hide: false,
     category: 'Nuxt Vue Web App',
@@ -2268,7 +2268,7 @@ const allProjects=[
     },
   },
   {
-    id: 29,
+    id: 15,
     title: 'Shifaa Care - Medical cabinet App',
     hide: false,
     category: 'React Web App',
@@ -2498,7 +2498,7 @@ const allProjects=[
     },
   },
   {
-    id: 30,
+    id: 16,
     title: 'Nzidoo — Peer-to-Peer Marketplace & Bidding Platform',
     hide: false,
     category: 'Laravel Vue Web App',
@@ -2726,7 +2726,7 @@ const allProjects=[
     },
   },
   {
-    id: 31,
+    id: 17,
     title: 'Chahriya-dz - Human Resource and Payroll Management System',
     hide: false,
     category: 'Laravel Filament Web App',
@@ -2955,7 +2955,7 @@ const allProjects=[
     },
   },
   {
-    id: 32,
+    id: 18,
     title: 'Printiha - Print on Demand Website',
     hide: false,
     category: 'Laravel Filament Web App',
@@ -3184,7 +3184,7 @@ const allProjects=[
     },
   },
   {
-    id: 33,
+    id: 19,
     title: 'EduPay - Private School Management System',
     hide: false,
     video: '/videos/edupay/0.mp4',
@@ -3416,7 +3416,7 @@ const allProjects=[
     },
   },
   {
-  id: 34,
+  id: 20,
   title: 'tabour - Smart Waiting Management System',
   hide: false,
   video: '/videos/tabour/0.mp4',
