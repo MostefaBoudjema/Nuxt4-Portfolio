@@ -113,17 +113,17 @@ const PROJECT_IMAGE_URLS={
     ],
   },
 
-  eshop: {
-    img: '/images/projects/eshop/0.webp',
+  estore: {
+    img: '/images/projects/estore/0.webp',
     projectImages: [
-      { id: 1, img: '/images/projects/eshop/1.webp' },
-      { id: 2, img: '/images/projects/eshop/2.webp' },
-      { id: 3, img: '/images/projects/eshop/3.webp' },
-      { id: 4, img: '/images/projects/eshop/4.webp' },
-      { id: 5, img: '/images/projects/eshop/5.webp' },
-      { id: 6, img: '/images/projects/eshop/6.webp' },
-      { id: 7, img: '/images/projects/eshop/7.webp' },
-      { id: 8, img: '/images/projects/eshop/8.webp' },
+      { id: 1, img: '/images/projects/estore/1.webp' },
+      { id: 2, img: '/images/projects/estore/2.webp' },
+      { id: 3, img: '/images/projects/estore/3.webp' },
+      { id: 4, img: '/images/projects/estore/4.webp' },
+      { id: 5, img: '/images/projects/estore/5.webp' },
+      { id: 6, img: '/images/projects/estore/6.webp' },
+      { id: 7, img: '/images/projects/estore/7.webp' },
+      { id: 8, img: '/images/projects/estore/8.webp' },
     ],
   },
   phonesStore: {
@@ -848,11 +848,11 @@ const allProjects=[
  
   {
     id: 9,
-    title: 'eShop - Ecommerce smartphone Store',
+    title: 'eStore - Ecommerce smartphone Store',
     hide: false,
     category: 'Laravel Vue Application',
-    link: 'eshop',
-    img: PROJECT_IMAGE_URLS.eshop.img,
+    link: 'estore',
+    img: PROJECT_IMAGE_URLS.estore.img,
     smallImages: [
       { id: 1, ...SMALL_IMAGE_URLS.laravel },
       { id: 2, ...SMALL_IMAGE_URLS.php },
@@ -860,18 +860,18 @@ const allProjects=[
       { id: 4, ...SMALL_IMAGE_URLS.tailwind },
     ],
     singleProjectHeader: {
-      singleProjectTitle: "eShop - Ecommerce smartphone Store",
+      singleProjectTitle: "eStore - Ecommerce smartphone Store",
       singleProjectDate: "26 Jul 2021",
       singleProjectTag: " Frontend / Backend",
     },
-    projectImages: PROJECT_IMAGE_URLS.eshop.projectImages,
+    projectImages: PROJECT_IMAGE_URLS.estore.projectImages,
     caseStudy: {
       hero: {
-        title: "eShop — Modern Smartphone & Electronics Commerce",
+        title: "eStore — Modern Smartphone & Electronics Commerce",
         hook: "A high-conversion e-commerce platform built with Laravel and Vue.js featuring real-time product comparison, custom cart workflows, and interactive spec sheets.",
         role: "Full-Stack Dev",
         date: "Jul 2021",
-        slides: PROJECT_IMAGE_URLS.eshop.projectImages,
+        slides: PROJECT_IMAGE_URLS.estore.projectImages,
       },
       bentoGrid: {
         heading: "Core Features Bento Grid",
@@ -952,8 +952,8 @@ const allProjects=[
             title: "Smart Catalog & Tech Spec Inspector",
             badge: "Browsing Experience",
             icon: "bi bi-phone-flip",
-            img: "/images/projects/eshop/0.webp",
-            urlBar: "eshop.store/devices/flagships",
+            img: "/images/projects/estore/0.webp",
+            urlBar: "estore.store/devices/flagships",
             reverse: false,
             points: [
               {
@@ -975,8 +975,8 @@ const allProjects=[
             title: "Persistent Cart & Streamlined Checkout Flow",
             badge: "Conversion Engine",
             icon: "bi bi-cart3",
-            img: "/images/projects/eshop/2.webp",
-            urlBar: "eshop.store/cart",
+            img: "/images/projects/estore/2.webp",
+            urlBar: "estore.store/cart",
             reverse: true,
             points: [
               {
@@ -1001,7 +1001,7 @@ const allProjects=[
       companyInfos: [{
         id: 1,
         title: "Name",
-        details: "eShop",
+        details: "eStore",
       },
       {
         id: 2,
