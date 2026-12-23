@@ -1,19 +1,21 @@
 import { ref, onMounted } from 'vue';
 
+export type Theme = 'light' | 'dark';
+
 export default function useThemeSwitcher() {
-	const currentTheme = ref('dark');
+	const currentTheme = ref<Theme>('dark');
 
 	// Initialize theme on mount
 	onMounted(() => {
 		// Check for saved theme preference or default to dark
-		const savedTheme = localStorage.getItem('theme') || 'dark';
+		const savedTheme = (localStorage.getItem('theme') as Theme | null) || 'dark';
 		currentTheme.value = savedTheme;
-		
+
 		// Apply theme to document
 		applyTheme(savedTheme);
 	});
 
-	function toggleTheme() {
+	function toggleTheme(): void {
 		if (currentTheme.value === 'dark') {
 			setLightTheme();
 		} else {
@@ -22,21 +24,21 @@ export default function useThemeSwitcher() {
 	}
 
 	// Light Theme Function
-	function setLightTheme() {
+	function setLightTheme(): void {
 		currentTheme.value = 'light';
 		localStorage.setItem('theme', 'light');
 		applyTheme('light');
 	}
 
 	// Dark Theme Function
-	function setDarkTheme() {
+	function setDarkTheme(): void {
 		currentTheme.value = 'dark';
 		localStorage.setItem('theme', 'dark');
 		applyTheme('dark');
 	}
 
 	// Apply theme to document
-	function applyTheme(theme) {
+	function applyTheme(theme: Theme): void {
 		if (process.client) {
 			const html = document.documentElement;
 			if (theme === 'dark') {

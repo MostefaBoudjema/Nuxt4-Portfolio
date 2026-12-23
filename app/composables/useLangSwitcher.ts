@@ -1,12 +1,11 @@
-import { ref } from '@vue/reactivity';
+import { ref } from 'vue';
 import { useI18n } from 'vue-i18n';
 
 export default function useLangSwitcher() {
 	const { locale } = useI18n();
-    const i18n = useI18n();
-	const currentLang = ref(locale.value);
+	const currentLang = ref<string>(locale.value);
 
-	function toggleLang() {
+	function toggleLang(): void {
 		if (currentLang.value === 'en') {
 			setArabicLang();
 		} else {
@@ -15,7 +14,7 @@ export default function useLangSwitcher() {
 	}
 
 	// Arabic Lang Function
-	function setArabicLang() {
+	function setArabicLang(): void {
 		currentLang.value = 'ar';
 		locale.value = 'ar';
 
@@ -25,7 +24,7 @@ export default function useLangSwitcher() {
 	}
 
 	// English Lang Function
-	function setEnglishLang() {
+	function setEnglishLang(): void {
 		currentLang.value = 'en';
 		locale.value = 'en';
 
