@@ -119,10 +119,12 @@ gtag('config', 'G-L5HVZ2VCP7');`,
 
     ssr: true,
 
-    nitro: {
-        preset: 'vercel',
-    },
-
+    // nitro: {
+    //     preset: 'vercel',
+    // },
+  nitro: {
+    preset: 'netlify'
+  },
     site: {
         url: 'https://mostefawebdev.com',
         name: 'Mostefa Boudjema Portfolio',
