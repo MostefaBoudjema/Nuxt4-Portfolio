@@ -1,13 +1,10 @@
 <script setup>
-import ProjectHeader from "@/components/projects/ProjectHeader.vue";
-// import ProjectGallery from "@/components/projects/ProjectGallery.vue";
-import ProjectInfo from "@/components/projects/ProjectInfo.vue";
 import ProjectCaseStudy from "@/components/projects/ProjectCaseStudy.vue";
 import ProjectRelatedProjects from "@/components/projects/ProjectRelatedProjects.vue";
 import ProjectSkeleton from "@/components/projects/ProjectSkeleton.vue";
 import NotFoundState from "@/components/shared/NotFoundState.vue";
 
-import { ref, watch, onMounted } from "vue";
+import { computed } from "vue";
 import { useRoute } from 'vue-router';
 import { useI18n } from 'vue-i18n';
 import { useHead } from '#imports'
@@ -17,22 +14,24 @@ const route = useRoute();
 const { t } = useI18n();
 const { useProjectJsonLd } = useJsonLd();
 
-const { data: projectData, pending: projectPending } = await useFetch(`/api/v1/projects/${route.params.link}`, {
-  lazy: true
+const projectLink = computed(() => {
+  const param = route.params.link;
+  return Array.isArray(param) ? param[0] : param;
 });
+
+const { data: projectData, pending: projectPending } = await useFetch(
+  () => `/api/v1/projects/${projectLink.value}`,
+  {
+    lazy: true,
+    immediate: Boolean(projectLink.value),
+    watch: [projectLink],
+  }
+);
 const { data: relatedProject, pending: relatedPending } = await useFetch('/api/v1/related-projects', {
   lazy: true
 });
 
-const project = ref(null);
-
-watch(projectData, (newData) => {
-  if (newData) {
-    project.value = newData;
-  } else if (!projectPending.value) {
-    project.value = null;
-  }
-}, { immediate: true });
+const project = computed(() => projectData.value ?? null);
 
 useHead(() => ({
   title: project.value 
@@ -41,12 +40,6 @@ useHead(() => ({
 }));
 
 useProjectJsonLd(() => project.value);
-
-watch(() => route.params.link, () => {
-  if (projectData.value) {
-    project.value = projectData.value;
-  }
-});
 </script>
 
 <template>

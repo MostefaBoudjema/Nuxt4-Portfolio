@@ -48,22 +48,25 @@ export default defineNuxtConfig({
                 // Preload LCP hero image for faster discovery
                 { rel: 'preload', as: 'image', type: 'image/webp', href: '/images/me3.webp' },
             ],
-            script: [
-                {
-                    src: 'https://www.googletagmanager.com/gtag/js?id=G-L5HVZ2VCP7',
-                    async: true,
-                    defer: true,
-                    tagPosition: 'bodyClose',
-                },
-                {
-                    innerHTML: `window.dataLayer = window.dataLayer || [];
+            script:
+                process.env.NODE_ENV === 'production'
+                    ? [
+                          {
+                              src: 'https://www.googletagmanager.com/gtag/js?id=G-L5HVZ2VCP7',
+                              async: true,
+                              defer: true,
+                              tagPosition: 'bodyClose',
+                          },
+                          {
+                              innerHTML: `window.dataLayer = window.dataLayer || [];
 function gtag() { dataLayer.push(arguments); }
 gtag('js', new Date());
 gtag('config', 'G-L5HVZ2VCP7');`,
-                    type: 'text/javascript',
-                    tagPosition: 'bodyClose',
-                },
-            ],
+                              type: 'text/javascript',
+                              tagPosition: 'bodyClose',
+                          },
+                      ]
+                    : [],
         },
     },
 

@@ -95,6 +95,7 @@ const PROJECT_IMAGE_URLS={
       { id: 2, img: '/images/projects/iauto/2.webp' },
       { id: 3, img: '/images/projects/iauto/3.webp' },
       { id: 4, img: '/images/projects/iauto/4.webp' },
+      { id: 4, img: '/images/projects/iauto/4b.webp' },
       { id: 5, img: '/images/projects/iauto/5.webp' },
       { id: 6, img: '/images/projects/iauto/6.webp' },
       { id: 7, img: '/images/projects/iauto/7.webp' },
@@ -109,7 +110,6 @@ const PROJECT_IMAGE_URLS={
       { id: 16, img: '/images/projects/iauto/16.webp' },
       { id: 17, img: '/images/projects/iauto/17.webp' },
       { id: 18, img: '/images/projects/iauto/18.webp' },
-      { id: 19, img: '/images/projects/iauto/19.webp' },
     ],
   },
 
@@ -715,7 +715,7 @@ const allProjects=[
             title: "Showroom Discovery & Live Bidding Room",
             badge: "Showroom Experience",
             icon: "bi bi-car-front",
-            img: "/images/projects/iauto/0.webp",
+            img: "/images/projects/iauto/4b.webp",
             urlBar: "iauto.market/auctions/listing-204",
             reverse: false,
             points: [
@@ -738,7 +738,7 @@ const allProjects=[
             title: "Dealership Fleet Management & Analytics",
             badge: "Dealer Back-Office",
             icon: "bi bi-speedometer2",
-            img: "/images/projects/iauto/3.webp",
+            img: "/images/projects/iauto/10.webp",
             urlBar: "iauto.market/dealer/dashboard",
             reverse: true,
             points: [
@@ -1379,7 +1379,7 @@ const allProjects=[
       ],
     },
 
-  }, ,
+  },
   {
     id: 20,
     title: 'DentistCare - Dental Clinic Landing Page',
@@ -3642,7 +3642,7 @@ const allProjects=[
 ];
 
 // Filter to only include projects where hide is false
-const projects=allProjects.filter(project => !project.hide);
+const projects = allProjects.filter(project => project && !project.hide);
 
 
 

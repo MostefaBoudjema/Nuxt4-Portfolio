@@ -1,4 +1,3 @@
-
 import logoDarkAr from '/images/logo-dark-ar.svg';
 import logoLightAr from '/images/logo-light-ar.svg';
 import logoDark from '/images/logo-dark.svg';
