@@ -362,6 +362,21 @@ const PROJECT_IMAGE_URLS={
       { id: 2, img: '/images/projects/tabour/2.webp' },
     ],
   },
+  wakalapro: {
+    img: '/images/projects/wakala-pro/0.webp',
+    projectImages: [
+      { id: 0, img: '/images/projects/wakala-pro/0.webp' },
+      { id: 1, img: '/images/projects/wakala-pro/1.webp' },
+      { id: 2, img: '/images/projects/wakala-pro/2.webp' },
+      { id: 3, img: '/images/projects/wakala-pro/3.webp' },
+      { id: 4, img: '/images/projects/wakala-pro/4.webp' },
+      { id: 5, img: '/images/projects/wakala-pro/5.webp' },
+      { id: 6, img: '/images/projects/wakala-pro/6.webp' },
+      { id: 7, img: '/images/projects/wakala-pro/7.webp' },
+      { id: 8, img: '/images/projects/wakala-pro/8.webp' },
+      { id: 9, img: '/images/projects/wakala-pro/9.webp' },
+    ],
+  },
   edupay: {
     img: '/images/projects/edupay/0.webp',
     projectImages: [
@@ -3618,6 +3633,241 @@ const allProjects=[
       {
         id: 4,
         details: "Supporting Arabic, French, and English with correct right-to-left layouts.",
+      },
+    ],
+    socialSharingsHeading: "Share This",
+    socialSharings: [
+      {
+        id: 1,
+        name: "Twitter",
+        icon: "twitter",
+        url: "#",
+      },
+      {
+        id: 2,
+        name: "Instagram",
+        icon: "instagram",
+        url: "#",
+      },
+      {
+        id: 3,
+        name: "Facebook",
+        icon: "facebook",
+        url: "#",
+      },
+      {
+        id: 4,
+        name: "LinkedIn",
+        icon: "linkedin",
+        url: "#",
+      },
+    ],
+  },
+},
+  {
+  id: 21,
+  title: 'Wakala Pro - Real Estate Website & Management System',
+  hide: false,
+  // video: '/videos/wakala-pro/0.mp4',
+  category: 'Laravel Filament Web App',
+  link: 'wakala-pro',
+  img: PROJECT_IMAGE_URLS.wakalapro.img,
+  smallImages: [
+    { id: 1, ...SMALL_IMAGE_URLS.laravel },
+    { id: 2, ...SMALL_IMAGE_URLS.filament },
+    { id: 3, ...SMALL_IMAGE_URLS.php },
+    { id: 4, ...SMALL_IMAGE_URLS.tailwind },
+  ],
+  singleProjectHeader: {
+    singleProjectTitle: "Wakala Pro - Real Estate Website & Management System",
+    singleProjectDate: "10 December 2026",
+    singleProjectTag: "Full-Stack",
+  },
+  projectImages: PROJECT_IMAGE_URLS.wakalapro.projectImages,
+  caseStudy: {
+    hero: {
+      title: "Wakala Pro - Real Estate Website & Management System",
+      hook: "A real estate platform for Algerian agencies. Visitors browse properties and new projects online. Your team manages listings, client requests, visits, and contracts from one dashboard.",
+      role: "Full-Stack Dev",
+      date: "December 2026",
+      liveUrl: "#",
+      liveText: "View Live Demo",
+      slides: PROJECT_IMAGE_URLS.wakalapro.projectImages,
+    },
+    bentoGrid: {
+      heading: "Core Features",
+      subtitle: "One system for your public website and your daily agency work.",
+      cards: [
+        {
+          id: 1,
+          title: "Property Listings",
+          description: "Publish properties for sale or rent with photos, prices, features, and map locations. Visitors filter by property type or search by keyword.",
+          icon: "bi bi-houses",
+          badge: "Website",
+        },
+        {
+          id: 2,
+          title: "Project Tracking",
+          description: "Show new developments with photo galleries, dated construction updates, and a table of available units.",
+          icon: "bi bi-building",
+          badge: "Projects",
+        },
+        {
+          id: 3,
+          title: "Client CRM",
+          description: "Collect requests from the website, follow each status, track visits and reviews, and export requests to CSV.",
+          icon: "bi bi-people",
+          badge: "CRM",
+        },
+        {
+          id: 4,
+          title: "Property Management",
+          description: "Manage owners, agents, prices, availability, contracts, and administrative documents from the admin panel.",
+          icon: "bi bi-clipboard-data",
+          badge: "Back Office",
+        },
+      ],
+    },
+    highlights: {
+      heading: "Key Technical Highlights",
+      subtitle: "A Nuxt website connected to a Laravel and Filament back office.",
+      columns: [
+        {
+          id: "problem",
+          title: "The Problem (Challenge)",
+          summary: "Agencies spread listings and client details across social media, phone calls, and paper files. Leads get lost and availability goes out of date.",
+          points: [
+            "Buyers and tenants had no central place to browse properties.",
+            "Agents had no clear follow-up status for each request.",
+            "Managers had no single view of properties, projects, and contracts.",
+          ],
+        },
+        {
+          id: "solution",
+          title: "The Solution (Execution)",
+          summary: "A public real estate website and a management system that share the same data.",
+          points: [
+            "Property pages with price, area, rooms, description, and a request form.",
+            "Project pages with galleries, construction progress, and available units.",
+            "Admin panel for listings, requests, visits, reviews, and contracts.",
+          ],
+        },
+        {
+          id: "architecture",
+          title: "Technical Highlights",
+          summary: "Built with Nuxt, Laravel, Filament, Tailwind CSS, and MySQL.",
+          points: [
+            "Google Maps picker to set the latitude and longitude of each property and project.",
+            "Media management for photo galleries, 2D plans, 3D models, and video links.",
+            "Multilingual website in Arabic, French, and English.",
+          ],
+        },
+      ],
+    },
+    spotlight: {
+      heading: "Feature Spotlight",
+      subtitle: "The public website and the agency dashboard",
+      items: [
+        {
+          id: 1,
+          title: "Real Estate Website",
+          badge: "Visitors",
+          icon: "bi bi-globe",
+          img: "/images/projects/wakala-pro/0.webp",
+          urlBar: "#",
+          reverse: false,
+          points: [
+            {
+              title: "Search and Filters",
+              desc: "Find apartments, villas, studios, offices, land, and more by type or keyword.",
+            },
+            {
+              title: "Detailed Property Pages",
+              desc: "Check the price, area, rooms, bathrooms, and description before you contact the agency.",
+            },
+            {
+              title: "Information Requests",
+              desc: "Send your name, phone number, and message directly from the property or project page.",
+            },
+          ],
+        },
+        {
+          id: 2,
+          title: "Agency Dashboard",
+          badge: "Agents & Admin",
+          icon: "bi bi-speedometer2",
+          img: "/images/projects/wakala-pro/1.webp",
+          urlBar: "#s",
+          reverse: true,
+          points: [
+            {
+              title: "Listing Control",
+              desc: "Mark each property as available, reserved, sold, or rented.",
+            },
+            {
+              title: "Lead Follow-Up",
+              desc: "Track every request as new, contacted, or closed.",
+            },
+            {
+              title: "Construction Updates",
+              desc: "Add dated progress photos to each project and show them on the website.",
+            },
+          ],
+        },
+      ],
+    },
+  },
+  projectInfo: {
+    clientHeading: "About Client",
+    companyInfos: [
+      {
+        id: 1,
+        title: "Name",
+        details: "Wakala Pro - Real Estate Agency",
+      },
+      {
+        id: 2,
+        title: "Services",
+        details: "Web Design, Backend Development, UI/UX Design, Frontend Development",
+      },
+      {
+        id: 3,
+        title: "Website",
+        details: "#",
+      },
+    ],
+    objectivesHeading: "Objective",
+    objectivesDetails: "Give the agency one place to publish properties, collect client requests, and manage daily real estate work.",
+    technologies: [
+      {
+        title: "Tools & Technologies",
+        techs: [
+          "Nuxt",
+          "Laravel",
+          "Filament",
+          "PHP",
+          "MySQL",
+          "Tailwind",
+        ],
+      },
+    ],
+    projectDetailsHeading: "Challenge",
+    projectDetails: [
+      {
+        id: 1,
+        details: "Keeping website listings in sync with the admin panel.",
+      },
+      {
+        id: 2,
+        details: "Organizing projects, units, owners, and property types in a clear structure.",
+      },
+      {
+        id: 3,
+        details: "Linking each client request to the right property and project.",
+      },
+      {
+        id: 4,
+        details: "Supporting Arabic, French, and English with correct text direction.",
       },
     ],
     socialSharingsHeading: "Share This",
